@@ -24,6 +24,12 @@ def coeficientes(wb_tipo):
         elif tipo and a in FILA_METRICA:
             for j, d in enumerate(DIAS):
                 out[tipo][d][FILA_METRICA[a]] = num(ws.cell(r, 2 + j).value)
+    # MD-5 = objetivo MIXTO: media de los coeficientes de MD-4 y MD-3 (como el «Mixto» del
+    # microciclo 5; decisión del preparador, 01/12/2026). No tiene columna propia en el Excel.
+    for t in out.values():
+        a, b = t.get("MD-4", {}), t.get("MD-3", {})
+        t["MD-5"] = {m: (round((a[m] + b[m]) / 2, 4) if a.get(m) is not None and b.get(m) is not None
+                         else None) for m in a}
     return out
 
 
