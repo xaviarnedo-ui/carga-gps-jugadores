@@ -43,7 +43,9 @@ def localizar_por_fecha(fecha):
                 if m:
                     fechas.append(dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1))))
         wb.close()
-        if fechas and min(fechas) - dt.timedelta(days=min(fechas).weekday()) <= fecha <= max(fechas):
+        # semana completa, de lunes a domingo (el partido puede ser el sábado y el extra, el domingo)
+        if fechas and (min(fechas) - dt.timedelta(days=min(fechas).weekday()) <= fecha
+                       <= max(fechas) + dt.timedelta(days=6 - max(fechas).weekday())):
             return n, ruta
     raise ValueError(f"Ningún microciclo cubre el {fecha:%d/%m/%Y}")
 
