@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-01 11:42",
+  "generado": "2026-12-01 12:16",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-21)"
  },
  "refPartido": {
@@ -164,7 +164,7 @@ window.GPS_DATA_ALL = {
       "velMax": null
      }
     },
-    "dispo": "baja",
+    "dispo": "rehab",
     "primeraFecha": "2026-09-03"
    },
    {
@@ -206664,8 +206664,8 @@ window.GPS_DATA_ALL = {
    "tipo": "B",
    "semana": "MICROCICLO 21 (30 NOV-6 DIC)",
    "temporada": "2026-27",
-   "calculoISO": "2026-11-28",
-   "calculoFecha": "28/11",
+   "calculoISO": "2026-12-01",
+   "calculoFecha": "01/12",
    "estado": "activo",
    "completo": false
   },
@@ -206709,53 +206709,77 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 6280.2,
-       "real": null,
-       "dif": null
+       "real": 5074,
+       "dif": -1206.2
       },
       "hmld": {
        "obj": 1002.7,
-       "real": null,
-       "dif": null
+       "real": 611,
+       "dif": -391.7
       },
       "hsr": {
        "obj": 309.5,
-       "real": null,
-       "dif": null
+       "real": 143,
+       "dif": -166.5
       },
       "sprint": {
        "obj": 6.1,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -5.1
       },
       "acc": {
        "obj": 19.1,
-       "real": null,
-       "dif": null
+       "real": 4,
+       "dif": -15.1
       },
       "dec": {
        "obj": 28.7,
-       "real": null,
-       "dif": null
+       "real": 10,
+       "dif": -18.7
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 24.85,
+      "playerLoad": 521,
+      "duracion": "46"
      },
      {
       "dorsal": 3,
       "jugador": "Espiñeiro, A.",
       "grupo": "D",
-      "distancia": null,
-      "hmld": null,
-      "hsr": null,
-      "sprint": null,
-      "acc": null,
-      "dec": null,
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "distancia": {
+       "obj": null,
+       "real": 2662,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": 387,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": 0,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": 0,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": 18,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": 30,
+       "dif": null
+      },
+      "velMax": 19.2,
+      "playerLoad": 259,
+      "duracion": "39.8",
+      "distSprint": 0,
+      "estado": "rehab"
      },
      {
       "dorsal": 4,
@@ -206763,38 +206787,37 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 5798.7,
-       "real": null,
-       "dif": null
+       "real": 5166,
+       "dif": -632.7
       },
       "hmld": {
        "obj": 730.1,
-       "real": null,
-       "dif": null
+       "real": 428,
+       "dif": -302.1
       },
       "hsr": {
        "obj": 143.6,
-       "real": null,
-       "dif": null
+       "real": 18,
+       "dif": -125.6
       },
       "sprint": {
        "obj": 1.4,
-       "real": null,
-       "dif": null
+       "real": 0,
+       "dif": -1.4
       },
       "acc": {
        "obj": 15.1,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -14.1
       },
       "dec": {
        "obj": 13.3,
-       "real": null,
-       "dif": null
+       "real": 5,
+       "dif": -8.3
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 21.64,
+      "playerLoad": 477,
+      "duracion": "46"
      },
      {
       "dorsal": 5,
@@ -206802,38 +206825,37 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 6260.5,
-       "real": null,
-       "dif": null
+       "real": 5459,
+       "dif": -801.5
       },
       "hmld": {
        "obj": 854.3,
-       "real": null,
-       "dif": null
+       "real": 809,
+       "dif": -45.3
       },
       "hsr": {
        "obj": 195.1,
-       "real": null,
-       "dif": null
+       "real": 299,
+       "dif": 103.9
       },
       "sprint": {
        "obj": 3.2,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -2.2
       },
       "acc": {
        "obj": 18.4,
-       "real": null,
-       "dif": null
+       "real": 11,
+       "dif": -7.4
       },
       "dec": {
        "obj": 21,
-       "real": null,
-       "dif": null
+       "real": 8,
+       "dif": -13
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 28.91,
+      "playerLoad": 503,
+      "duracion": "46"
      },
      {
       "dorsal": 6,
@@ -206841,38 +206863,37 @@ window.GPS_DATA_ALL = {
       "grupo": "M",
       "distancia": {
        "obj": 7133.6,
-       "real": null,
-       "dif": null
+       "real": 5536,
+       "dif": -1597.6
       },
       "hmld": {
        "obj": 1266.8,
-       "real": null,
-       "dif": null
+       "real": 591,
+       "dif": -675.8
       },
       "hsr": {
        "obj": 283.6,
-       "real": null,
-       "dif": null
+       "real": 82,
+       "dif": -201.6
       },
       "sprint": {
        "obj": 3.6,
-       "real": null,
-       "dif": null
+       "real": 0,
+       "dif": -3.6
       },
       "acc": {
        "obj": 28.6,
-       "real": null,
-       "dif": null
+       "real": 3,
+       "dif": -25.6
       },
       "dec": {
        "obj": 34.1,
-       "real": null,
-       "dif": null
+       "real": 8,
+       "dif": -26.1
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 22.76,
+      "playerLoad": 559,
+      "duracion": "46"
      },
      {
       "dorsal": 7,
@@ -206880,38 +206901,37 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 6926.6,
-       "real": null,
-       "dif": null
+       "real": 5402,
+       "dif": -1524.6
       },
       "hmld": {
        "obj": 1201.5,
-       "real": null,
-       "dif": null
+       "real": 584,
+       "dif": -617.5
       },
       "hsr": {
        "obj": 392.6,
-       "real": null,
-       "dif": null
+       "real": 147,
+       "dif": -245.6
       },
       "sprint": {
        "obj": 6.9,
-       "real": null,
-       "dif": null
+       "real": 0,
+       "dif": -6.9
       },
       "acc": {
        "obj": 24.6,
-       "real": null,
-       "dif": null
+       "real": 7,
+       "dif": -17.6
       },
       "dec": {
        "obj": 30.4,
-       "real": null,
-       "dif": null
+       "real": 7,
+       "dif": -23.4
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 23.94,
+      "playerLoad": 579,
+      "duracion": "46"
      },
      {
       "dorsal": 8,
@@ -206919,38 +206939,37 @@ window.GPS_DATA_ALL = {
       "grupo": "M",
       "distancia": {
        "obj": 6926.9,
-       "real": null,
-       "dif": null
+       "real": 4685,
+       "dif": -2241.9
       },
       "hmld": {
        "obj": 1194.9,
-       "real": null,
-       "dif": null
+       "real": 534,
+       "dif": -660.9
       },
       "hsr": {
        "obj": 290.4,
-       "real": null,
-       "dif": null
+       "real": 175,
+       "dif": -115.4
       },
       "sprint": {
        "obj": 4.9,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -3.9
       },
       "acc": {
        "obj": 22.4,
-       "real": null,
-       "dif": null
+       "real": 8,
+       "dif": -14.4
       },
       "dec": {
        "obj": 28.4,
-       "real": null,
-       "dif": null
+       "real": 4,
+       "dif": -24.4
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 25.02,
+      "playerLoad": 556,
+      "duracion": "46"
      },
      {
       "dorsal": 9,
@@ -206958,73 +206977,48 @@ window.GPS_DATA_ALL = {
       "grupo": "DL",
       "distancia": {
        "obj": 6073.7,
-       "real": null,
-       "dif": null
+       "real": 4776,
+       "dif": -1297.7
       },
       "hmld": {
        "obj": 1036.2,
-       "real": null,
-       "dif": null
+       "real": 687,
+       "dif": -349.2
       },
       "hsr": {
        "obj": 306.7,
-       "real": null,
-       "dif": null
+       "real": 106,
+       "dif": -200.7
       },
       "sprint": {
        "obj": 5.9,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -4.9
       },
       "acc": {
        "obj": 25.2,
-       "real": null,
-       "dif": null
+       "real": 9,
+       "dif": -16.2
       },
       "dec": {
        "obj": 32.2,
-       "real": null,
-       "dif": null
+       "real": 16,
+       "dif": -16.2
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 25.14,
+      "playerLoad": 487,
+      "duracion": "46"
      },
      {
       "dorsal": 10,
       "jugador": "Andone, F.",
       "grupo": "DL",
-      "distancia": {
-       "obj": 6072.8,
-       "real": null,
-       "dif": null
-      },
-      "hmld": {
-       "obj": 959,
-       "real": null,
-       "dif": null
-      },
-      "hsr": {
-       "obj": 294.1,
-       "real": null,
-       "dif": null
-      },
-      "sprint": {
-       "obj": 5.6,
-       "real": null,
-       "dif": null
-      },
-      "acc": {
-       "obj": 25.8,
-       "real": null,
-       "dif": null
-      },
-      "dec": {
-       "obj": 34.1,
-       "real": null,
-       "dif": null
-      },
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
       "velMax": null,
       "playerLoad": null,
       "duracion": null,
@@ -207036,38 +207030,37 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 6709.1,
-       "real": null,
-       "dif": null
+       "real": 5071,
+       "dif": -1638.1
       },
       "hmld": {
        "obj": 1287.6,
-       "real": null,
-       "dif": null
+       "real": 706,
+       "dif": -581.6
       },
       "hsr": {
        "obj": 403.8,
-       "real": null,
-       "dif": null
+       "real": 232,
+       "dif": -171.8
       },
       "sprint": {
        "obj": 8.2,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -7.2
       },
       "acc": {
        "obj": 24.6,
-       "real": null,
-       "dif": null
+       "real": 6,
+       "dif": -18.6
       },
       "dec": {
        "obj": 30.5,
-       "real": null,
-       "dif": null
+       "real": 11,
+       "dif": -19.5
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 25.1,
+      "playerLoad": 555,
+      "duracion": "46"
      },
      {
       "dorsal": 14,
@@ -207075,38 +207068,37 @@ window.GPS_DATA_ALL = {
       "grupo": "M",
       "distancia": {
        "obj": 6372,
-       "real": null,
-       "dif": null
+       "real": 4809,
+       "dif": -1563
       },
       "hmld": {
        "obj": 969.8,
-       "real": null,
-       "dif": null
+       "real": 506,
+       "dif": -463.8
       },
       "hsr": {
        "obj": 194,
-       "real": null,
-       "dif": null
+       "real": 140,
+       "dif": -54
       },
       "sprint": {
        "obj": 3.5,
-       "real": null,
-       "dif": null
+       "real": 0,
+       "dif": -3.5
       },
       "acc": {
        "obj": 23.9,
-       "real": null,
-       "dif": null
+       "real": 6,
+       "dif": -17.9
       },
       "dec": {
        "obj": 26.3,
-       "real": null,
-       "dif": null
+       "real": 2,
+       "dif": -24.3
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 24.15,
+      "playerLoad": 464,
+      "duracion": "46"
      },
      {
       "dorsal": 16,
@@ -207114,38 +207106,37 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 6043,
-       "real": null,
-       "dif": null
+       "real": 5343,
+       "dif": -700
       },
       "hmld": {
        "obj": 744.9,
-       "real": null,
-       "dif": null
+       "real": 613,
+       "dif": -131.9
       },
       "hsr": {
        "obj": 157.1,
-       "real": null,
-       "dif": null
+       "real": 129,
+       "dif": -28.1
       },
       "sprint": {
        "obj": 2.8,
-       "real": null,
-       "dif": null
+       "real": 2,
+       "dif": -0.8
       },
       "acc": {
        "obj": 13.6,
-       "real": null,
-       "dif": null
+       "real": 5,
+       "dif": -8.6
       },
       "dec": {
        "obj": 18.5,
-       "real": null,
-       "dif": null
+       "real": 7,
+       "dif": -11.5
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 28.82,
+      "playerLoad": 520,
+      "duracion": "46"
      },
      {
       "dorsal": 17,
@@ -207153,38 +207144,37 @@ window.GPS_DATA_ALL = {
       "grupo": "DL",
       "distancia": {
        "obj": 6487.9,
-       "real": null,
-       "dif": null
+       "real": 5126,
+       "dif": -1361.9
       },
       "hmld": {
        "obj": 1096.1,
-       "real": null,
-       "dif": null
+       "real": 545,
+       "dif": -551.1
       },
       "hsr": {
        "obj": 321.1,
-       "real": null,
-       "dif": null
+       "real": 185,
+       "dif": -136.1
       },
       "sprint": {
        "obj": 5.8,
-       "real": null,
-       "dif": null
+       "real": 0,
+       "dif": -5.8
       },
       "acc": {
        "obj": 33.9,
-       "real": null,
-       "dif": null
+       "real": 3,
+       "dif": -30.9
       },
       "dec": {
        "obj": 28.6,
-       "real": null,
-       "dif": null
+       "real": 8,
+       "dif": -20.6
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 24.2,
+      "playerLoad": 437,
+      "duracion": "46"
      },
      {
       "dorsal": 18,
@@ -207192,38 +207182,37 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 5834.5,
-       "real": null,
-       "dif": null
+       "real": 4811,
+       "dif": -1023.5
       },
       "hmld": {
        "obj": 856.6,
-       "real": null,
-       "dif": null
+       "real": 573,
+       "dif": -283.6
       },
       "hsr": {
        "obj": 258.4,
-       "real": null,
-       "dif": null
+       "real": 35,
+       "dif": -223.4
       },
       "sprint": {
        "obj": 5,
-       "real": null,
-       "dif": null
+       "real": 0,
+       "dif": -5
       },
       "acc": {
        "obj": 18.3,
-       "real": null,
-       "dif": null
+       "real": 11,
+       "dif": -7.3
       },
       "dec": {
        "obj": 29.2,
-       "real": null,
-       "dif": null
+       "real": 14,
+       "dif": -15.2
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 22.19,
+      "playerLoad": 458,
+      "duracion": "46"
      },
      {
       "dorsal": 19,
@@ -207231,53 +207220,77 @@ window.GPS_DATA_ALL = {
       "grupo": "DL",
       "distancia": {
        "obj": 6872.4,
-       "real": null,
-       "dif": null
+       "real": 5043,
+       "dif": -1829.4
       },
       "hmld": {
        "obj": 1237.1,
-       "real": null,
-       "dif": null
+       "real": 569,
+       "dif": -668.1
       },
       "hsr": {
        "obj": 379.4,
-       "real": null,
-       "dif": null
+       "real": 119,
+       "dif": -260.4
       },
       "sprint": {
        "obj": 6.9,
-       "real": null,
-       "dif": null
+       "real": 0,
+       "dif": -6.9
       },
       "acc": {
        "obj": 28.8,
-       "real": null,
-       "dif": null
+       "real": 6,
+       "dif": -22.8
       },
       "dec": {
        "obj": 40.1,
-       "real": null,
-       "dif": null
+       "real": 17,
+       "dif": -23.1
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 23.17,
+      "playerLoad": 487,
+      "duracion": "46"
      },
      {
       "dorsal": 20,
       "jugador": "Bejarano, A.",
       "grupo": "DL",
-      "distancia": null,
-      "hmld": null,
-      "hsr": null,
-      "sprint": null,
-      "acc": null,
-      "dec": null,
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "distancia": {
+       "obj": null,
+       "real": 2619,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": 396,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": 0,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": 0,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": 19,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": 34,
+       "dif": null
+      },
+      "velMax": 19.39,
+      "playerLoad": 278,
+      "duracion": "39.8",
+      "distSprint": 0,
+      "estado": "rehab"
      },
      {
       "dorsal": 21,
@@ -207285,38 +207298,37 @@ window.GPS_DATA_ALL = {
       "grupo": "M",
       "distancia": {
        "obj": 6818.2,
-       "real": null,
-       "dif": null
+       "real": 4990,
+       "dif": -1828.2
       },
       "hmld": {
        "obj": 1032.6,
-       "real": null,
-       "dif": null
+       "real": 693,
+       "dif": -339.6
       },
       "hsr": {
        "obj": 280.8,
-       "real": null,
-       "dif": null
+       "real": 207,
+       "dif": -73.8
       },
       "sprint": {
        "obj": 4.1,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -3.1
       },
       "acc": {
        "obj": 9.1,
-       "real": null,
-       "dif": null
+       "real": 4,
+       "dif": -5.1
       },
       "dec": {
        "obj": 22.2,
-       "real": null,
-       "dif": null
+       "real": 11,
+       "dif": -11.2
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 24.8,
+      "playerLoad": 432,
+      "duracion": "46"
      },
      {
       "dorsal": 22,
@@ -207324,38 +207336,37 @@ window.GPS_DATA_ALL = {
       "grupo": "M",
       "distancia": {
        "obj": 6709.4,
-       "real": null,
-       "dif": null
+       "real": 5153,
+       "dif": -1556.4
       },
       "hmld": {
        "obj": 980.7,
-       "real": null,
-       "dif": null
+       "real": 667,
+       "dif": -313.7
       },
       "hsr": {
        "obj": 227,
-       "real": null,
-       "dif": null
+       "real": 247,
+       "dif": 20
       },
       "sprint": {
        "obj": 3.7,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -2.7
       },
       "acc": {
        "obj": 12.6,
-       "real": null,
-       "dif": null
+       "real": 2,
+       "dif": -10.6
       },
       "dec": {
        "obj": 24.9,
-       "real": null,
-       "dif": null
+       "real": 11,
+       "dif": -13.9
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 24.82,
+      "playerLoad": 543,
+      "duracion": "46"
      },
      {
       "dorsal": 23,
@@ -207363,38 +207374,37 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 6262.3,
-       "real": null,
-       "dif": null
+       "real": 5220,
+       "dif": -1042.3
       },
       "hmld": {
        "obj": 1044.8,
-       "real": null,
-       "dif": null
+       "real": 658,
+       "dif": -386.8
       },
       "hsr": {
        "obj": 261.1,
-       "real": null,
-       "dif": null
+       "real": 100,
+       "dif": -161.1
       },
       "sprint": {
        "obj": 4.9,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -3.9
       },
       "acc": {
        "obj": 28.1,
-       "real": null,
-       "dif": null
+       "real": 8,
+       "dif": -20.1
       },
       "dec": {
        "obj": 38.2,
-       "real": null,
-       "dif": null
+       "real": 20,
+       "dif": -18.2
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 27.03,
+      "playerLoad": 459,
+      "duracion": "46"
      },
      {
       "dorsal": 24,
@@ -207402,38 +207412,37 @@ window.GPS_DATA_ALL = {
       "grupo": "M",
       "distancia": {
        "obj": 6768.7,
-       "real": null,
-       "dif": null
+       "real": 5372,
+       "dif": -1396.7
       },
       "hmld": {
        "obj": 1311,
-       "real": null,
-       "dif": null
+       "real": 590,
+       "dif": -721
       },
       "hsr": {
        "obj": 401.2,
-       "real": null,
-       "dif": null
+       "real": 113,
+       "dif": -288.2
       },
       "sprint": {
        "obj": 7.2,
-       "real": null,
-       "dif": null
+       "real": 1,
+       "dif": -6.2
       },
       "acc": {
        "obj": 31.5,
-       "real": null,
-       "dif": null
+       "real": 14,
+       "dif": -17.5
       },
       "dec": {
        "obj": 43.2,
-       "real": null,
-       "dif": null
+       "real": 9,
+       "dif": -34.2
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 27.07,
+      "playerLoad": 518,
+      "duracion": "46"
      },
      {
       "dorsal": 26,
@@ -207441,75 +207450,74 @@ window.GPS_DATA_ALL = {
       "grupo": "D",
       "distancia": {
        "obj": 5513.4,
-       "real": null,
-       "dif": null
+       "real": 5067,
+       "dif": -446.4
       },
       "hmld": {
        "obj": 572.9,
-       "real": null,
-       "dif": null
+       "real": 419,
+       "dif": -153.9
       },
       "hsr": {
        "obj": 120.7,
-       "real": null,
-       "dif": null
+       "real": 55,
+       "dif": -65.7
       },
       "sprint": {
        "obj": 2.9,
-       "real": null,
-       "dif": null
+       "real": 0,
+       "dif": -2.9
       },
       "acc": {
        "obj": 14.6,
-       "real": null,
-       "dif": null
+       "real": 3,
+       "dif": -11.6
       },
       "dec": {
        "obj": 15.2,
-       "real": null,
-       "dif": null
+       "real": 6,
+       "dif": -9.2
       },
-      "velMax": null,
-      "playerLoad": null,
-      "duracion": null,
-      "estado": "na"
+      "velMax": 23.56,
+      "playerLoad": 401,
+      "duracion": "46"
      }
     ],
     "teamAvg": {
      "distancia": {
-      "obj": 6413.9,
-      "real": null,
-      "dif": null
+      "obj": 6432.8,
+      "real": 5116.8,
+      "dif": -1316
      },
      "hmld": {
-      "obj": 1020,
-      "real": null,
-      "dif": null
+      "obj": 1023.4,
+      "real": 599.1,
+      "dif": -424.3
      },
      "hsr": {
-      "obj": 274.7,
-      "real": null,
-      "dif": null
+      "obj": 273.7,
+      "real": 140.7,
+      "dif": -133
      },
      "sprint": {
-      "obj": 4.9,
-      "real": null,
-      "dif": null
+      "obj": 4.8,
+      "real": 0.6,
+      "dif": -4.2
      },
      "acc": {
-      "obj": 22,
-      "real": null,
-      "dif": null
+      "obj": 21.8,
+      "real": 6.2,
+      "dif": -15.6
      },
      "dec": {
-      "obj": 28.4,
-      "real": null,
-      "dif": null
+      "obj": 28.1,
+      "real": 9.7,
+      "dif": -18.4
      },
-     "velMax": null,
-     "playerLoad": null
+     "velMax": 24.84,
+     "playerLoad": 497.6
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Espiñeiro, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Espiñeiro, A. · Bejarano, A. Descanso / gestión de carga (sin sesión ni objetivo hoy, sigue disponible): Andone, F."
    },
    "S95": {
     "date": "2026-12-02",
@@ -208324,7 +208332,7 @@ window.GPS_DATA_ALL = {
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Espiñeiro, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Espiñeiro, A. · Bejarano, A."
    },
    "S96": {
     "date": "2026-12-03",
@@ -209139,7 +209147,7 @@ window.GPS_DATA_ALL = {
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Espiñeiro, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Espiñeiro, A. · Bejarano, A."
    },
    "S97": {
     "date": "2026-12-04",
@@ -209954,7 +209962,7 @@ window.GPS_DATA_ALL = {
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Espiñeiro, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Espiñeiro, A. · Bejarano, A."
    },
    "S98": {
     "date": "2026-12-05",
@@ -210693,7 +210701,7 @@ window.GPS_DATA_ALL = {
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Espiñeiro, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Espiñeiro, A. · Bejarano, A."
    }
   },
   "partidos": {
@@ -211571,39 +211579,39 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 24297.1,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5074,
+      "dif": -19223.1,
+      "objFecha": 6280.2
      },
      "hmld": {
       "obj": 3562.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 611,
+      "dif": -2951.5,
+      "objFecha": 1002.7
      },
      "hsr": {
       "obj": 1074.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 143,
+      "dif": -931.9,
+      "objFecha": 309.5
      },
      "sprint": {
       "obj": 18.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -17.9,
+      "objFecha": 6.1
      },
      "acc": {
       "obj": 69.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 4,
+      "dif": -65.5,
+      "objFecha": 19.1
      },
      "dec": {
       "obj": 99.6,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 10,
+      "dif": -89.6,
+      "objFecha": 28.7
      }
     },
     {
@@ -211612,37 +211620,37 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": null,
-      "real": null,
+      "real": 2662,
       "dif": null,
       "objFecha": null
      },
      "hmld": {
       "obj": null,
-      "real": null,
+      "real": 387,
       "dif": null,
       "objFecha": null
      },
      "hsr": {
       "obj": null,
-      "real": null,
+      "real": 0,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
       "obj": null,
-      "real": null,
+      "real": 0,
       "dif": null,
       "objFecha": null
      },
      "acc": {
       "obj": null,
-      "real": null,
+      "real": 18,
       "dif": null,
       "objFecha": null
      },
      "dec": {
       "obj": null,
-      "real": null,
+      "real": 30,
       "dif": null,
       "objFecha": null
      }
@@ -211653,39 +211661,39 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 22434.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5166,
+      "dif": -17268.2,
+      "objFecha": 5798.7
      },
      "hmld": {
       "obj": 2593.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 428,
+      "dif": -2165.8,
+      "objFecha": 730.1
      },
      "hsr": {
       "obj": 498.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 18,
+      "dif": -480.7,
+      "objFecha": 143.6
      },
      "sprint": {
       "obj": 4.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 0,
+      "dif": -4.3,
+      "objFecha": 1.4
      },
      "acc": {
       "obj": 55,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -54,
+      "objFecha": 15.1
      },
      "dec": {
       "obj": 46.1,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5,
+      "dif": -41.1,
+      "objFecha": 13.3
      }
     },
     {
@@ -211694,39 +211702,39 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 24221,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5459,
+      "dif": -18762,
+      "objFecha": 6260.5
      },
      "hmld": {
       "obj": 3035.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 809,
+      "dif": -2226.2,
+      "objFecha": 854.3
      },
      "hsr": {
       "obj": 677.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 299,
+      "dif": -378.7,
+      "objFecha": 195.1
      },
      "sprint": {
       "obj": 9.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -8.9,
+      "objFecha": 3.2
      },
      "acc": {
       "obj": 66.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 11,
+      "dif": -55.9,
+      "objFecha": 18.4
      },
      "dec": {
       "obj": 72.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 8,
+      "dif": -64.9,
+      "objFecha": 21
      }
     },
     {
@@ -211735,39 +211743,39 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 27598.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5536,
+      "dif": -22062.9,
+      "objFecha": 7133.6
      },
      "hmld": {
       "obj": 4500.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 591,
+      "dif": -3909.9,
+      "objFecha": 1266.8
      },
      "hsr": {
       "obj": 984.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 82,
+      "dif": -902.9,
+      "objFecha": 283.6
      },
      "sprint": {
       "obj": 11.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 0,
+      "dif": -11.3,
+      "objFecha": 3.6
      },
      "acc": {
       "obj": 104.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 3,
+      "dif": -101.2,
+      "objFecha": 28.6
      },
      "dec": {
       "obj": 118.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 8,
+      "dif": -110.3,
+      "objFecha": 34.1
      }
     },
     {
@@ -211776,39 +211784,39 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 26798.1,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5402,
+      "dif": -21396.1,
+      "objFecha": 6926.6
      },
      "hmld": {
       "obj": 4268.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 584,
+      "dif": -3684.8,
+      "objFecha": 1201.5
      },
      "hsr": {
       "obj": 1363.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 147,
+      "dif": -1216.3,
+      "objFecha": 392.6
      },
      "sprint": {
       "obj": 21.4,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 0,
+      "dif": -21.4,
+      "objFecha": 6.9
      },
      "acc": {
       "obj": 89.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 7,
+      "dif": -82.5,
+      "objFecha": 24.6
      },
      "dec": {
       "obj": 105.4,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 7,
+      "dif": -98.4,
+      "objFecha": 30.4
      }
     },
     {
@@ -211817,39 +211825,39 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 26799.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 4685,
+      "dif": -22114.2,
+      "objFecha": 6926.9
      },
      "hmld": {
       "obj": 4245.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 534,
+      "dif": -3711.3,
+      "objFecha": 1194.9
      },
      "hsr": {
       "obj": 1008.4,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 175,
+      "dif": -833.4,
+      "objFecha": 290.4
      },
      "sprint": {
       "obj": 15.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -14.2,
+      "objFecha": 4.9
      },
      "acc": {
       "obj": 81.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 8,
+      "dif": -73.7,
+      "objFecha": 22.4
      },
      "dec": {
       "obj": 98.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 4,
+      "dif": -94.7,
+      "objFecha": 28.4
      }
     },
     {
@@ -211858,39 +211866,39 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": 23498.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 4776,
+      "dif": -18722.2,
+      "objFecha": 6073.7
      },
      "hmld": {
       "obj": 3681.6,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 687,
+      "dif": -2994.6,
+      "objFecha": 1036.2
      },
      "hsr": {
       "obj": 1065.1,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 106,
+      "dif": -959.1,
+      "objFecha": 306.7
      },
      "sprint": {
       "obj": 18.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -17.2,
+      "objFecha": 5.9
      },
      "acc": {
       "obj": 91.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 9,
+      "dif": -82.8,
+      "objFecha": 25.2
      },
      "dec": {
       "obj": 111.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 16,
+      "dif": -95.7,
+      "objFecha": 32.2
      }
     },
     {
@@ -211898,37 +211906,37 @@ window.GPS_DATA_ALL = {
      "jugador": "Andone, F.",
      "grupo": "DL",
      "distancia": {
-      "obj": 23494.7,
+      "obj": 17421.9,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "hmld": {
-      "obj": 3407.2,
+      "obj": 2448.2,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "hsr": {
-      "obj": 1021.3,
+      "obj": 727.2,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 17.3,
+      "obj": 11.7,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "acc": {
-      "obj": 94.1,
+      "obj": 68.3,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "dec": {
-      "obj": 118.3,
+      "obj": 84.2,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -211940,39 +211948,39 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 25956.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5071,
+      "dif": -20885.7,
+      "objFecha": 6709.1
      },
      "hmld": {
       "obj": 4574.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 706,
+      "dif": -3868.5,
+      "objFecha": 1287.6
      },
      "hsr": {
       "obj": 1402.1,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 232,
+      "dif": -1170.1,
+      "objFecha": 403.8
      },
      "sprint": {
       "obj": 25.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -24.5,
+      "objFecha": 8.2
      },
      "acc": {
       "obj": 89.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 6,
+      "dif": -83.5,
+      "objFecha": 24.6
      },
      "dec": {
       "obj": 105.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 11,
+      "dif": -94.9,
+      "objFecha": 30.5
      }
     },
     {
@@ -211981,39 +211989,39 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 24652.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 4809,
+      "dif": -19843.3,
+      "objFecha": 6372
      },
      "hmld": {
       "obj": 3445.6,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 506,
+      "dif": -2939.6,
+      "objFecha": 969.8
      },
      "hsr": {
       "obj": 673.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 140,
+      "dif": -533.8,
+      "objFecha": 194
      },
      "sprint": {
       "obj": 10.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 0,
+      "dif": -10.8,
+      "objFecha": 3.5
      },
      "acc": {
       "obj": 87.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 6,
+      "dif": -81.2,
+      "objFecha": 23.9
      },
      "dec": {
       "obj": 91.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 2,
+      "dif": -89.3,
+      "objFecha": 26.3
      }
     },
     {
@@ -212022,39 +212030,39 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 23379.6,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5343,
+      "dif": -18036.6,
+      "objFecha": 6043
      },
      "hmld": {
       "obj": 2646.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 613,
+      "dif": -2033.5,
+      "objFecha": 744.9
      },
      "hsr": {
       "obj": 545.6,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 129,
+      "dif": -416.6,
+      "objFecha": 157.1
      },
      "sprint": {
       "obj": 8.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 2,
+      "dif": -6.8,
+      "objFecha": 2.8
      },
      "acc": {
       "obj": 49.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5,
+      "dif": -44.5,
+      "objFecha": 13.6
      },
      "dec": {
       "obj": 64.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 7,
+      "dif": -57.3,
+      "objFecha": 18.5
      }
     },
     {
@@ -212063,39 +212071,39 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": 25100.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5126,
+      "dif": -19974.7,
+      "objFecha": 6487.9
      },
      "hmld": {
       "obj": 3894.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 545,
+      "dif": -3349.2,
+      "objFecha": 1096.1
      },
      "hsr": {
       "obj": 1115,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 185,
+      "dif": -930,
+      "objFecha": 321.1
      },
      "sprint": {
       "obj": 18,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 0,
+      "dif": -18,
+      "objFecha": 5.8
      },
      "acc": {
       "obj": 123.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 3,
+      "dif": -120.7,
+      "objFecha": 33.9
      },
      "dec": {
       "obj": 99.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 8,
+      "dif": -91.2,
+      "objFecha": 28.6
      }
     },
     {
@@ -212104,39 +212112,39 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 22572.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 4811,
+      "dif": -17761.8,
+      "objFecha": 5834.5
      },
      "hmld": {
       "obj": 3043.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 573,
+      "dif": -2470.3,
+      "objFecha": 856.6
      },
      "hsr": {
       "obj": 897.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 35,
+      "dif": -862.5,
+      "objFecha": 258.4
      },
      "sprint": {
       "obj": 15.6,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 0,
+      "dif": -15.6,
+      "objFecha": 5
      },
      "acc": {
       "obj": 66.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 11,
+      "dif": -55.7,
+      "objFecha": 18.3
      },
      "dec": {
       "obj": 101.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 14,
+      "dif": -87.3,
+      "objFecha": 29.2
      }
     },
     {
@@ -212145,39 +212153,39 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": 26588.4,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5043,
+      "dif": -21545.4,
+      "objFecha": 6872.4
      },
      "hmld": {
       "obj": 4395.1,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 569,
+      "dif": -3826.1,
+      "objFecha": 1237.1
      },
      "hsr": {
       "obj": 1317.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 119,
+      "dif": -1198.7,
+      "objFecha": 379.4
      },
      "sprint": {
       "obj": 21.4,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 0,
+      "dif": -21.4,
+      "objFecha": 6.9
      },
      "acc": {
       "obj": 104.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 6,
+      "dif": -98.9,
+      "objFecha": 28.8
      },
      "dec": {
       "obj": 139,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 17,
+      "dif": -122,
+      "objFecha": 40.1
      }
     },
     {
@@ -212186,37 +212194,37 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": null,
-      "real": null,
+      "real": 2619,
       "dif": null,
       "objFecha": null
      },
      "hmld": {
       "obj": null,
-      "real": null,
+      "real": 396,
       "dif": null,
       "objFecha": null
      },
      "hsr": {
       "obj": null,
-      "real": null,
+      "real": 0,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
       "obj": null,
-      "real": null,
+      "real": 0,
       "dif": null,
       "objFecha": null
      },
      "acc": {
       "obj": null,
-      "real": null,
+      "real": 19,
       "dif": null,
       "objFecha": null
      },
      "dec": {
       "obj": null,
-      "real": null,
+      "real": 34,
       "dif": null,
       "objFecha": null
      }
@@ -212227,39 +212235,39 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 26378.6,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 4990,
+      "dif": -21388.6,
+      "objFecha": 6818.2
      },
      "hmld": {
       "obj": 3668.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 693,
+      "dif": -2975.8,
+      "objFecha": 1032.6
      },
      "hsr": {
       "obj": 975,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 207,
+      "dif": -768,
+      "objFecha": 280.8
      },
      "sprint": {
       "obj": 12.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -11.7,
+      "objFecha": 4.1
      },
      "acc": {
       "obj": 33,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 4,
+      "dif": -29,
+      "objFecha": 9.1
      },
      "dec": {
       "obj": 77.1,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 11,
+      "dif": -66.1,
+      "objFecha": 22.2
      }
     },
     {
@@ -212268,39 +212276,39 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 25957.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5153,
+      "dif": -20804.7,
+      "objFecha": 6709.4
      },
      "hmld": {
       "obj": 3484.1,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 667,
+      "dif": -2817.1,
+      "objFecha": 980.7
      },
      "hsr": {
       "obj": 788.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 247,
+      "dif": -541.3,
+      "objFecha": 227
      },
      "sprint": {
       "obj": 11.4,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -10.4,
+      "objFecha": 3.7
      },
      "acc": {
       "obj": 45.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 2,
+      "dif": -43.8,
+      "objFecha": 12.6
      },
      "dec": {
       "obj": 86.5,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 11,
+      "dif": -75.5,
+      "objFecha": 24.9
      }
     },
     {
@@ -212309,39 +212317,39 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 24228,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5220,
+      "dif": -19008,
+      "objFecha": 6262.3
      },
      "hmld": {
       "obj": 3711.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 658,
+      "dif": -3053.9,
+      "objFecha": 1044.8
      },
      "hsr": {
       "obj": 906.9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 100,
+      "dif": -806.9,
+      "objFecha": 261.1
      },
      "sprint": {
       "obj": 15.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -14.2,
+      "objFecha": 4.9
      },
      "acc": {
       "obj": 102.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 8,
+      "dif": -94.3,
+      "objFecha": 28.1
      },
      "dec": {
       "obj": 132.6,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 20,
+      "dif": -112.6,
+      "objFecha": 38.2
      }
     },
     {
@@ -212350,39 +212358,39 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 26187.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5372,
+      "dif": -20815.2,
+      "objFecha": 6768.7
      },
      "hmld": {
       "obj": 4657.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 590,
+      "dif": -4067.7,
+      "objFecha": 1311
      },
      "hsr": {
       "obj": 1393.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 113,
+      "dif": -1280.2,
+      "objFecha": 401.2
      },
      "sprint": {
       "obj": 22.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 1,
+      "dif": -21.3,
+      "objFecha": 7.2
      },
      "acc": {
       "obj": 114.7,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 14,
+      "dif": -100.7,
+      "objFecha": 31.5
      },
      "dec": {
       "obj": 150,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 9,
+      "dif": -141,
+      "objFecha": 43.2
      }
     },
     {
@@ -212391,78 +212399,78 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 21330.4,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 5067,
+      "dif": -16263.4,
+      "objFecha": 5513.4
      },
      "hmld": {
       "obj": 2035.3,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 419,
+      "dif": -1616.3,
+      "objFecha": 572.9
      },
      "hsr": {
       "obj": 419.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 55,
+      "dif": -364.2,
+      "objFecha": 120.7
      },
      "sprint": {
       "obj": 9,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 0,
+      "dif": -9,
+      "objFecha": 2.9
      },
      "acc": {
       "obj": 53.2,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 3,
+      "dif": -50.2,
+      "objFecha": 14.6
      },
      "dec": {
       "obj": 52.8,
-      "real": null,
-      "dif": null,
-      "objFecha": null
+      "real": 6,
+      "dif": -46.8,
+      "objFecha": 15.2
      }
     }
    ],
    "teamAvg": {
     "distancia": {
-     "obj": 24814.4,
-     "real": 0.0,
-     "dif": -24814.4,
-     "objFecha": 0.0
+     "obj": 24494.8,
+     "real": 4847.5,
+     "dif": -19647.3,
+     "objFecha": 6094.3
     },
     "hmld": {
-     "obj": 3623.8,
-     "real": 0.0,
-     "dif": -3623.8,
-     "objFecha": 0.0
+     "obj": 3573.3,
+     "real": 567.5,
+     "dif": -3005.8,
+     "objFecha": 969.5
     },
     "hsr": {
-     "obj": 954.1,
-     "real": 0.0,
-     "dif": -954.1,
-     "objFecha": 0.0
+     "obj": 938.7,
+     "real": 133.3,
+     "dif": -805.4,
+     "objFecha": 259.3
     },
     "sprint": {
-     "obj": 15.1,
-     "real": 0.0,
-     "dif": -15.1,
-     "objFecha": 0.0
+     "obj": 14.8,
+     "real": 0.6,
+     "dif": -14.2,
+     "objFecha": 4.6
     },
     "acc": {
-     "obj": 80.2,
-     "real": 0.0,
-     "dif": -80.2,
-     "objFecha": 0.0
+     "obj": 78.8,
+     "real": 5.8,
+     "dif": -73.0,
+     "objFecha": 20.7
     },
     "dec": {
-     "obj": 98.5,
-     "real": 0.0,
-     "dif": -98.5,
-     "objFecha": 0.0
+     "obj": 96.7,
+     "real": 9.2,
+     "dif": -87.5,
+     "objFecha": 26.6
     }
    },
    "nota": "Objetivo acumulado de las sesiones de entrenamiento de la semana (sin partido)."
@@ -212475,33 +212483,33 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 24297.1,
-      "real": null,
-      "dif": null
+      "real": 5074,
+      "dif": -19223.1
      },
      "hmld": {
       "obj": 3562.5,
-      "real": null,
-      "dif": null
+      "real": 611,
+      "dif": -2951.5
      },
      "hsr": {
       "obj": 1074.9,
-      "real": null,
-      "dif": null
+      "real": 143,
+      "dif": -931.9
      },
      "sprint": {
       "obj": 18.9,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -17.9
      },
      "acc": {
       "obj": 69.5,
-      "real": null,
-      "dif": null
+      "real": 4,
+      "dif": -65.5
      },
      "dec": {
       "obj": 99.6,
-      "real": null,
-      "dif": null
+      "real": 10,
+      "dif": -89.6
      }
     },
     {
@@ -212510,32 +212518,32 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": null,
-      "real": null,
+      "real": 2662,
       "dif": null
      },
      "hmld": {
       "obj": null,
-      "real": null,
+      "real": 387,
       "dif": null
      },
      "hsr": {
       "obj": null,
-      "real": null,
+      "real": 0,
       "dif": null
      },
      "sprint": {
       "obj": null,
-      "real": null,
+      "real": 0,
       "dif": null
      },
      "acc": {
       "obj": null,
-      "real": null,
+      "real": 18,
       "dif": null
      },
      "dec": {
       "obj": null,
-      "real": null,
+      "real": 30,
       "dif": null
      }
     },
@@ -212545,33 +212553,33 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 22434.2,
-      "real": null,
-      "dif": null
+      "real": 5166,
+      "dif": -17268.2
      },
      "hmld": {
       "obj": 2593.8,
-      "real": null,
-      "dif": null
+      "real": 428,
+      "dif": -2165.8
      },
      "hsr": {
       "obj": 498.7,
-      "real": null,
-      "dif": null
+      "real": 18,
+      "dif": -480.7
      },
      "sprint": {
       "obj": 4.3,
-      "real": null,
-      "dif": null
+      "real": 0,
+      "dif": -4.3
      },
      "acc": {
       "obj": 55,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -54
      },
      "dec": {
       "obj": 46.1,
-      "real": null,
-      "dif": null
+      "real": 5,
+      "dif": -41.1
      }
     },
     {
@@ -212580,33 +212588,33 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 24221,
-      "real": null,
-      "dif": null
+      "real": 5459,
+      "dif": -18762
      },
      "hmld": {
       "obj": 3035.2,
-      "real": null,
-      "dif": null
+      "real": 809,
+      "dif": -2226.2
      },
      "hsr": {
       "obj": 677.7,
-      "real": null,
-      "dif": null
+      "real": 299,
+      "dif": -378.7
      },
      "sprint": {
       "obj": 9.9,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -8.9
      },
      "acc": {
       "obj": 66.9,
-      "real": null,
-      "dif": null
+      "real": 11,
+      "dif": -55.9
      },
      "dec": {
       "obj": 72.9,
-      "real": null,
-      "dif": null
+      "real": 8,
+      "dif": -64.9
      }
     },
     {
@@ -212615,33 +212623,33 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 27598.9,
-      "real": null,
-      "dif": null
+      "real": 5536,
+      "dif": -22062.9
      },
      "hmld": {
       "obj": 4500.9,
-      "real": null,
-      "dif": null
+      "real": 591,
+      "dif": -3909.9
      },
      "hsr": {
       "obj": 984.9,
-      "real": null,
-      "dif": null
+      "real": 82,
+      "dif": -902.9
      },
      "sprint": {
       "obj": 11.3,
-      "real": null,
-      "dif": null
+      "real": 0,
+      "dif": -11.3
      },
      "acc": {
       "obj": 104.2,
-      "real": null,
-      "dif": null
+      "real": 3,
+      "dif": -101.2
      },
      "dec": {
       "obj": 118.3,
-      "real": null,
-      "dif": null
+      "real": 8,
+      "dif": -110.3
      }
     },
     {
@@ -212650,33 +212658,33 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 26798.1,
-      "real": null,
-      "dif": null
+      "real": 5402,
+      "dif": -21396.1
      },
      "hmld": {
       "obj": 4268.8,
-      "real": null,
-      "dif": null
+      "real": 584,
+      "dif": -3684.8
      },
      "hsr": {
       "obj": 1363.3,
-      "real": null,
-      "dif": null
+      "real": 147,
+      "dif": -1216.3
      },
      "sprint": {
       "obj": 21.4,
-      "real": null,
-      "dif": null
+      "real": 0,
+      "dif": -21.4
      },
      "acc": {
       "obj": 89.5,
-      "real": null,
-      "dif": null
+      "real": 7,
+      "dif": -82.5
      },
      "dec": {
       "obj": 105.4,
-      "real": null,
-      "dif": null
+      "real": 7,
+      "dif": -98.4
      }
     },
     {
@@ -212685,33 +212693,33 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 26799.2,
-      "real": null,
-      "dif": null
+      "real": 4685,
+      "dif": -22114.2
      },
      "hmld": {
       "obj": 4245.3,
-      "real": null,
-      "dif": null
+      "real": 534,
+      "dif": -3711.3
      },
      "hsr": {
       "obj": 1008.4,
-      "real": null,
-      "dif": null
+      "real": 175,
+      "dif": -833.4
      },
      "sprint": {
       "obj": 15.2,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -14.2
      },
      "acc": {
       "obj": 81.7,
-      "real": null,
-      "dif": null
+      "real": 8,
+      "dif": -73.7
      },
      "dec": {
       "obj": 98.7,
-      "real": null,
-      "dif": null
+      "real": 4,
+      "dif": -94.7
      }
     },
     {
@@ -212720,33 +212728,33 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": 23498.2,
-      "real": null,
-      "dif": null
+      "real": 4776,
+      "dif": -18722.2
      },
      "hmld": {
       "obj": 3681.6,
-      "real": null,
-      "dif": null
+      "real": 687,
+      "dif": -2994.6
      },
      "hsr": {
       "obj": 1065.1,
-      "real": null,
-      "dif": null
+      "real": 106,
+      "dif": -959.1
      },
      "sprint": {
       "obj": 18.2,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -17.2
      },
      "acc": {
       "obj": 91.8,
-      "real": null,
-      "dif": null
+      "real": 9,
+      "dif": -82.8
      },
      "dec": {
       "obj": 111.7,
-      "real": null,
-      "dif": null
+      "real": 16,
+      "dif": -95.7
      }
     },
     {
@@ -212754,32 +212762,32 @@ window.GPS_DATA_ALL = {
      "jugador": "Andone, F.",
      "grupo": "DL",
      "distancia": {
-      "obj": 23494.7,
+      "obj": 17421.9,
       "real": null,
       "dif": null
      },
      "hmld": {
-      "obj": 3407.2,
+      "obj": 2448.2,
       "real": null,
       "dif": null
      },
      "hsr": {
-      "obj": 1021.3,
+      "obj": 727.2,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 17.3,
+      "obj": 11.7,
       "real": null,
       "dif": null
      },
      "acc": {
-      "obj": 94.1,
+      "obj": 68.3,
       "real": null,
       "dif": null
      },
      "dec": {
-      "obj": 118.3,
+      "obj": 84.2,
       "real": null,
       "dif": null
      }
@@ -212790,33 +212798,33 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 25956.7,
-      "real": null,
-      "dif": null
+      "real": 5071,
+      "dif": -20885.7
      },
      "hmld": {
       "obj": 4574.5,
-      "real": null,
-      "dif": null
+      "real": 706,
+      "dif": -3868.5
      },
      "hsr": {
       "obj": 1402.1,
-      "real": null,
-      "dif": null
+      "real": 232,
+      "dif": -1170.1
      },
      "sprint": {
       "obj": 25.5,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -24.5
      },
      "acc": {
       "obj": 89.5,
-      "real": null,
-      "dif": null
+      "real": 6,
+      "dif": -83.5
      },
      "dec": {
       "obj": 105.9,
-      "real": null,
-      "dif": null
+      "real": 11,
+      "dif": -94.9
      }
     },
     {
@@ -212825,33 +212833,33 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 24652.3,
-      "real": null,
-      "dif": null
+      "real": 4809,
+      "dif": -19843.3
      },
      "hmld": {
       "obj": 3445.6,
-      "real": null,
-      "dif": null
+      "real": 506,
+      "dif": -2939.6
      },
      "hsr": {
       "obj": 673.8,
-      "real": null,
-      "dif": null
+      "real": 140,
+      "dif": -533.8
      },
      "sprint": {
       "obj": 10.8,
-      "real": null,
-      "dif": null
+      "real": 0,
+      "dif": -10.8
      },
      "acc": {
       "obj": 87.2,
-      "real": null,
-      "dif": null
+      "real": 6,
+      "dif": -81.2
      },
      "dec": {
       "obj": 91.3,
-      "real": null,
-      "dif": null
+      "real": 2,
+      "dif": -89.3
      }
     },
     {
@@ -212860,33 +212868,33 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 23379.6,
-      "real": null,
-      "dif": null
+      "real": 5343,
+      "dif": -18036.6
      },
      "hmld": {
       "obj": 2646.5,
-      "real": null,
-      "dif": null
+      "real": 613,
+      "dif": -2033.5
      },
      "hsr": {
       "obj": 545.6,
-      "real": null,
-      "dif": null
+      "real": 129,
+      "dif": -416.6
      },
      "sprint": {
       "obj": 8.8,
-      "real": null,
-      "dif": null
+      "real": 2,
+      "dif": -6.8
      },
      "acc": {
       "obj": 49.5,
-      "real": null,
-      "dif": null
+      "real": 5,
+      "dif": -44.5
      },
      "dec": {
       "obj": 64.3,
-      "real": null,
-      "dif": null
+      "real": 7,
+      "dif": -57.3
      }
     },
     {
@@ -212895,33 +212903,33 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": 25100.7,
-      "real": null,
-      "dif": null
+      "real": 5126,
+      "dif": -19974.7
      },
      "hmld": {
       "obj": 3894.2,
-      "real": null,
-      "dif": null
+      "real": 545,
+      "dif": -3349.2
      },
      "hsr": {
       "obj": 1115,
-      "real": null,
-      "dif": null
+      "real": 185,
+      "dif": -930
      },
      "sprint": {
       "obj": 18,
-      "real": null,
-      "dif": null
+      "real": 0,
+      "dif": -18
      },
      "acc": {
       "obj": 123.7,
-      "real": null,
-      "dif": null
+      "real": 3,
+      "dif": -120.7
      },
      "dec": {
       "obj": 99.2,
-      "real": null,
-      "dif": null
+      "real": 8,
+      "dif": -91.2
      }
     },
     {
@@ -212930,33 +212938,33 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 22572.8,
-      "real": null,
-      "dif": null
+      "real": 4811,
+      "dif": -17761.8
      },
      "hmld": {
       "obj": 3043.3,
-      "real": null,
-      "dif": null
+      "real": 573,
+      "dif": -2470.3
      },
      "hsr": {
       "obj": 897.5,
-      "real": null,
-      "dif": null
+      "real": 35,
+      "dif": -862.5
      },
      "sprint": {
       "obj": 15.6,
-      "real": null,
-      "dif": null
+      "real": 0,
+      "dif": -15.6
      },
      "acc": {
       "obj": 66.7,
-      "real": null,
-      "dif": null
+      "real": 11,
+      "dif": -55.7
      },
      "dec": {
       "obj": 101.3,
-      "real": null,
-      "dif": null
+      "real": 14,
+      "dif": -87.3
      }
     },
     {
@@ -212965,33 +212973,33 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": 26588.4,
-      "real": null,
-      "dif": null
+      "real": 5043,
+      "dif": -21545.4
      },
      "hmld": {
       "obj": 4395.1,
-      "real": null,
-      "dif": null
+      "real": 569,
+      "dif": -3826.1
      },
      "hsr": {
       "obj": 1317.7,
-      "real": null,
-      "dif": null
+      "real": 119,
+      "dif": -1198.7
      },
      "sprint": {
       "obj": 21.4,
-      "real": null,
-      "dif": null
+      "real": 0,
+      "dif": -21.4
      },
      "acc": {
       "obj": 104.9,
-      "real": null,
-      "dif": null
+      "real": 6,
+      "dif": -98.9
      },
      "dec": {
       "obj": 139,
-      "real": null,
-      "dif": null
+      "real": 17,
+      "dif": -122
      }
     },
     {
@@ -213000,32 +213008,32 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": null,
-      "real": null,
+      "real": 2619,
       "dif": null
      },
      "hmld": {
       "obj": null,
-      "real": null,
+      "real": 396,
       "dif": null
      },
      "hsr": {
       "obj": null,
-      "real": null,
+      "real": 0,
       "dif": null
      },
      "sprint": {
       "obj": null,
-      "real": null,
+      "real": 0,
       "dif": null
      },
      "acc": {
       "obj": null,
-      "real": null,
+      "real": 19,
       "dif": null
      },
      "dec": {
       "obj": null,
-      "real": null,
+      "real": 34,
       "dif": null
      }
     },
@@ -213035,33 +213043,33 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 26378.6,
-      "real": null,
-      "dif": null
+      "real": 4990,
+      "dif": -21388.6
      },
      "hmld": {
       "obj": 3668.8,
-      "real": null,
-      "dif": null
+      "real": 693,
+      "dif": -2975.8
      },
      "hsr": {
       "obj": 975,
-      "real": null,
-      "dif": null
+      "real": 207,
+      "dif": -768
      },
      "sprint": {
       "obj": 12.7,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -11.7
      },
      "acc": {
       "obj": 33,
-      "real": null,
-      "dif": null
+      "real": 4,
+      "dif": -29
      },
      "dec": {
       "obj": 77.1,
-      "real": null,
-      "dif": null
+      "real": 11,
+      "dif": -66.1
      }
     },
     {
@@ -213070,33 +213078,33 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 25957.7,
-      "real": null,
-      "dif": null
+      "real": 5153,
+      "dif": -20804.7
      },
      "hmld": {
       "obj": 3484.1,
-      "real": null,
-      "dif": null
+      "real": 667,
+      "dif": -2817.1
      },
      "hsr": {
       "obj": 788.3,
-      "real": null,
-      "dif": null
+      "real": 247,
+      "dif": -541.3
      },
      "sprint": {
       "obj": 11.4,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -10.4
      },
      "acc": {
       "obj": 45.8,
-      "real": null,
-      "dif": null
+      "real": 2,
+      "dif": -43.8
      },
      "dec": {
       "obj": 86.5,
-      "real": null,
-      "dif": null
+      "real": 11,
+      "dif": -75.5
      }
     },
     {
@@ -213105,33 +213113,33 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 24228,
-      "real": null,
-      "dif": null
+      "real": 5220,
+      "dif": -19008
      },
      "hmld": {
       "obj": 3711.9,
-      "real": null,
-      "dif": null
+      "real": 658,
+      "dif": -3053.9
      },
      "hsr": {
       "obj": 906.9,
-      "real": null,
-      "dif": null
+      "real": 100,
+      "dif": -806.9
      },
      "sprint": {
       "obj": 15.2,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -14.2
      },
      "acc": {
       "obj": 102.3,
-      "real": null,
-      "dif": null
+      "real": 8,
+      "dif": -94.3
      },
      "dec": {
       "obj": 132.6,
-      "real": null,
-      "dif": null
+      "real": 20,
+      "dif": -112.6
      }
     },
     {
@@ -213140,33 +213148,33 @@ window.GPS_DATA_ALL = {
      "grupo": "M",
      "distancia": {
       "obj": 26187.2,
-      "real": null,
-      "dif": null
+      "real": 5372,
+      "dif": -20815.2
      },
      "hmld": {
       "obj": 4657.7,
-      "real": null,
-      "dif": null
+      "real": 590,
+      "dif": -4067.7
      },
      "hsr": {
       "obj": 1393.2,
-      "real": null,
-      "dif": null
+      "real": 113,
+      "dif": -1280.2
      },
      "sprint": {
       "obj": 22.3,
-      "real": null,
-      "dif": null
+      "real": 1,
+      "dif": -21.3
      },
      "acc": {
       "obj": 114.7,
-      "real": null,
-      "dif": null
+      "real": 14,
+      "dif": -100.7
      },
      "dec": {
       "obj": 150,
-      "real": null,
-      "dif": null
+      "real": 9,
+      "dif": -141
      }
     },
     {
@@ -213175,66 +213183,66 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 21330.4,
-      "real": null,
-      "dif": null
+      "real": 5067,
+      "dif": -16263.4
      },
      "hmld": {
       "obj": 2035.3,
-      "real": null,
-      "dif": null
+      "real": 419,
+      "dif": -1616.3
      },
      "hsr": {
       "obj": 419.2,
-      "real": null,
-      "dif": null
+      "real": 55,
+      "dif": -364.2
      },
      "sprint": {
       "obj": 9,
-      "real": null,
-      "dif": null
+      "real": 0,
+      "dif": -9
      },
      "acc": {
       "obj": 53.2,
-      "real": null,
-      "dif": null
+      "real": 3,
+      "dif": -50.2
      },
      "dec": {
       "obj": 52.8,
-      "real": null,
-      "dif": null
+      "real": 6,
+      "dif": -46.8
      }
     }
    ],
    "teamAvg": {
     "distancia": {
-     "obj": 24814.4,
-     "real": 0,
-     "dif": -24814.4
+     "obj": 24494.8,
+     "real": 4847.5,
+     "dif": -19647.3
     },
     "hmld": {
-     "obj": 3623.8,
-     "real": 0,
-     "dif": -3623.8
+     "obj": 3573.3,
+     "real": 567.5,
+     "dif": -3005.8
     },
     "hsr": {
-     "obj": 954.1,
-     "real": 0,
-     "dif": -954.1
+     "obj": 938.7,
+     "real": 133.3,
+     "dif": -805.4
     },
     "sprint": {
-     "obj": 15.1,
-     "real": 0,
-     "dif": -15.1
+     "obj": 14.8,
+     "real": 0.6,
+     "dif": -14.2
     },
     "acc": {
-     "obj": 80.2,
-     "real": 0,
-     "dif": -80.2
+     "obj": 78.8,
+     "real": 5.8,
+     "dif": -73
     },
     "dec": {
-     "obj": 98.5,
-     "real": 0,
-     "dif": -98.5
+     "obj": 96.7,
+     "real": 9.2,
+     "dif": -87.5
     }
    },
    "nota": "Acumulado de toda la semana: sesiones de entrenamiento + partido(s). Objetivo de la semana completa de Microciclo 21 (Martes MD-5 + Miércoles MD-4 + Jueves MD-3 + Viernes MD-2 + Sábado MD-1). Acumulado (Real) pendiente de cargar sesión a sesión."
@@ -213245,26 +213253,23 @@ window.GPS_DATA_ALL = {
      "dorsal": 2,
      "jugador": "Montcheu, F.",
      "grupo": "D",
-     "acwr": 0.85,
-     "cargaAguda": 291.4,
-     "cargaCronica": 344.7,
-     "plS94": null,
+     "acwr": 0.75,
+     "cargaAguda": 273.4,
+     "cargaCronica": 363.3,
+     "plS94": 521,
      "plS95": null,
      "plS96": null,
      "plS97": null,
      "plS98": null,
      "plJ14": null,
-     "acwrHsr": 0.87,
-     "cargaAgudaHsr": 150.4,
-     "cargaCronicaHsr": 173,
-     "acwrSprint": 0.78,
-     "cargaAgudaSprint": 2.9,
+     "acwrHsr": 0.59,
+     "cargaAgudaHsr": 105,
+     "cargaCronicaHsr": 178.1,
+     "acwrSprint": 0.54,
+     "cargaAgudaSprint": 2,
      "cargaCronicaSprint": 3.7,
      "serie": {
       "pl": [
-       0,
-       0,
-       0,
        444,
        767,
        389,
@@ -213289,12 +213294,12 @@ window.GPS_DATA_ALL = {
        699,
        348,
        346,
-       0
+       0,
+       0,
+       0,
+       521
       ],
       "aguda": [
-       423,
-       328,
-       284,
        282,
        263,
        273,
@@ -213319,12 +213324,12 @@ window.GPS_DATA_ALL = {
        411,
        340,
        338,
-       291
+       291,
+       274,
+       274,
+       273
       ],
       "cronica": [
-       398,
-       382,
-       382,
        379,
        379,
        380,
@@ -213349,12 +213354,12 @@ window.GPS_DATA_ALL = {
        375,
        355,
        356,
-       345
+       345,
+       345,
+       345,
+       363
       ],
       "acwr": [
-       1.06,
-       0.86,
-       0.74,
        0.74,
        0.69,
        0.72,
@@ -213379,6 +213384,1213 @@ window.GPS_DATA_ALL = {
        1.1,
        0.96,
        0.95,
+       0.84,
+       0.79,
+       0.79,
+       0.75
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 3,
+     "jugador": "Espiñeiro, A.",
+     "grupo": "D",
+     "acwr": 0.32,
+     "cargaAguda": 74.1,
+     "cargaCronica": 229.3,
+     "plS94": 259,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.18,
+     "cargaAgudaHsr": 17,
+     "cargaCronicaHsr": 95.8,
+     "acwrSprint": 0.07,
+     "cargaAgudaSprint": 0.1,
+     "cargaCronicaSprint": 2.1,
+     "serie": {
+      "pl": [
+       0,
+       273,
+       361,
+       596,
+       0,
+       262,
+       366,
+       0,
+       317,
+       295,
+       584,
+       0,
+       622,
+       0,
+       475,
+       669,
+       249,
+       220,
+       121.8,
+       0,
+       491,
+       172,
+       0,
+       0,
+       88,
+       0,
+       0,
+       259
+      ],
+      "aguda": [
+       219,
+       258,
+       248,
+       237,
+       237,
+       274,
+       265,
+       265,
+       272,
+       262,
+       261,
+       261,
+       312,
+       260,
+       328,
+       378,
+       371,
+       319,
+       337,
+       248,
+       318,
+       275,
+       179,
+       144,
+       125,
+       107,
+       107,
+       74
+      ],
+      "cronica": [
+       127,
+       136,
+       149,
+       168,
+       168,
+       173,
+       186,
+       186,
+       198,
+       208,
+       229,
+       229,
+       243,
+       243,
+       248,
+       272,
+       265,
+       273,
+       277,
+       265,
+       266,
+       272,
+       272,
+       256,
+       235,
+       235,
+       235,
+       229
+      ],
+      "acwr": [
+       1.72,
+       1.9,
+       1.66,
+       1.41,
+       1.41,
+       1.58,
+       1.42,
+       1.42,
+       1.37,
+       1.26,
+       1.14,
+       1.14,
+       1.28,
+       1.07,
+       1.32,
+       1.39,
+       1.4,
+       1.17,
+       1.22,
+       0.94,
+       1.2,
+       1.01,
+       0.66,
+       0.56,
+       0.53,
+       0.46,
+       0.46,
+       0.32
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 4,
+     "jugador": "Payeras, M.",
+     "grupo": "D",
+     "acwr": 1.03,
+     "cargaAguda": 283.7,
+     "cargaCronica": 275.5,
+     "plS94": 477,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.88,
+     "cargaAgudaHsr": 78,
+     "cargaCronicaHsr": 88.9,
+     "acwrSprint": 0.31,
+     "cargaAgudaSprint": 0.4,
+     "cargaCronicaSprint": 1.4,
+     "serie": {
+      "pl": [
+       0,
+       266,
+       302,
+       557,
+       0,
+       187,
+       335,
+       325,
+       522,
+       286,
+       487,
+       0,
+       504,
+       0,
+       441,
+       548,
+       252,
+       216,
+       121.8,
+       0,
+       379,
+       566,
+       291,
+       268,
+       50,
+       0,
+       0,
+       477
+      ],
+      "aguda": [
+       193,
+       231,
+       220,
+       213,
+       213,
+       240,
+       235,
+       282,
+       318,
+       316,
+       306,
+       306,
+       351,
+       303,
+       320,
+       324,
+       319,
+       280,
+       298,
+       226,
+       280,
+       298,
+       261,
+       263,
+       239,
+       222,
+       222,
+       284
+      ],
+      "cronica": [
+       129,
+       132,
+       143,
+       154,
+       154,
+       154,
+       166,
+       178,
+       196,
+       206,
+       213,
+       213,
+       231,
+       231,
+       237,
+       256,
+       249,
+       257,
+       261,
+       251,
+       253,
+       273,
+       283,
+       279,
+       260,
+       260,
+       260,
+       276
+      ],
+      "acwr": [
+       1.5,
+       1.75,
+       1.54,
+       1.38,
+       1.38,
+       1.56,
+       1.42,
+       1.58,
+       1.62,
+       1.53,
+       1.44,
+       1.44,
+       1.52,
+       1.31,
+       1.35,
+       1.27,
+       1.28,
+       1.09,
+       1.14,
+       0.9,
+       1.11,
+       1.09,
+       0.92,
+       0.94,
+       0.92,
+       0.85,
+       0.85,
+       1.03
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 5,
+     "jugador": "Martín, A.",
+     "grupo": "D",
+     "acwr": 1.01,
+     "cargaAguda": 390.1,
+     "cargaCronica": 387.6,
+     "plS94": 503,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.97,
+     "cargaAgudaHsr": 149.9,
+     "cargaCronicaHsr": 154.9,
+     "acwrSprint": 0.83,
+     "cargaAgudaSprint": 2.3,
+     "cargaCronicaSprint": 2.8,
+     "serie": {
+      "pl": [
+       428,
+       598,
+       350,
+       316,
+       1055,
+       0,
+       0,
+       360,
+       0,
+       312,
+       318,
+       910,
+       319,
+       0,
+       560,
+       706,
+       346,
+       274,
+       973,
+       0,
+       298,
+       625,
+       295,
+       361,
+       947,
+       0,
+       0,
+       503
+      ],
+      "aguda": [
+       426,
+       360,
+       373,
+       380,
+       392,
+       392,
+       392,
+       383,
+       297,
+       292,
+       292,
+       271,
+       317,
+       317,
+       346,
+       446,
+       451,
+       445,
+       454,
+       408,
+       451,
+       460,
+       402,
+       404,
+       500,
+       361,
+       361,
+       390
+      ],
+      "cronica": [
+       436,
+       436,
+       437,
+       436,
+       438,
+       430,
+       430,
+       422,
+       394,
+       398,
+       398,
+       393,
+       399,
+       399,
+       399,
+       406,
+       407,
+       404,
+       402,
+       393,
+       395,
+       404,
+       376,
+       380,
+       404,
+       370,
+       370,
+       388
+      ],
+      "acwr": [
+       0.98,
+       0.83,
+       0.85,
+       0.87,
+       0.89,
+       0.91,
+       0.91,
+       0.91,
+       0.75,
+       0.73,
+       0.73,
+       0.69,
+       0.79,
+       0.79,
+       0.87,
+       1.1,
+       1.11,
+       1.1,
+       1.13,
+       1.04,
+       1.14,
+       1.14,
+       1.07,
+       1.06,
+       1.24,
+       0.98,
+       0.98,
+       1.01
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 6,
+     "jugador": "Bonet, G.",
+     "grupo": "M",
+     "acwr": 0.94,
+     "cargaAguda": 468.9,
+     "cargaCronica": 496.5,
+     "plS94": 559,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.87,
+     "cargaAgudaHsr": 155.4,
+     "cargaCronicaHsr": 179.6,
+     "acwrSprint": 0.7,
+     "cargaAgudaSprint": 1.9,
+     "cargaCronicaSprint": 2.6,
+     "serie": {
+      "pl": [
+       428,
+       764,
+       355,
+       366,
+       1228,
+       343,
+       0,
+       573,
+       798,
+       348,
+       366,
+       1154,
+       324,
+       0,
+       614,
+       777,
+       364,
+       289,
+       1173,
+       0,
+       356,
+       840,
+       364,
+       366,
+       1153,
+       0,
+       0,
+       559
+      ],
+      "aguda": [
+       454,
+       417,
+       428,
+       438,
+       449,
+       498,
+       498,
+       518,
+       523,
+       522,
+       522,
+       512,
+       509,
+       509,
+       515,
+       512,
+       514,
+       503,
+       506,
+       460,
+       510,
+       543,
+       484,
+       484,
+       607,
+       440,
+       440,
+       469
+      ],
+      "cronica": [
+       402,
+       405,
+       405,
+       418,
+       462,
+       456,
+       456,
+       457,
+       457,
+       463,
+       458,
+       499,
+       491,
+       491,
+       492,
+       500,
+       502,
+       498,
+       498,
+       490,
+       493,
+       508,
+       484,
+       487,
+       518,
+       477,
+       477,
+       496
+      ],
+      "acwr": [
+       1.13,
+       1.03,
+       1.06,
+       1.05,
+       0.97,
+       1.09,
+       1.09,
+       1.13,
+       1.14,
+       1.13,
+       1.14,
+       1.03,
+       1.04,
+       1.04,
+       1.05,
+       1.02,
+       1.02,
+       1.01,
+       1.02,
+       0.94,
+       1.03,
+       1.07,
+       1.0,
+       0.99,
+       1.17,
+       0.92,
+       0.92,
+       0.94
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 7,
+     "jugador": "Riera, N.",
+     "grupo": "D",
+     "acwr": 0.96,
+     "cargaAguda": 433.1,
+     "cargaCronica": 451.1,
+     "plS94": 579,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.89,
+     "cargaAgudaHsr": 213.7,
+     "cargaCronicaHsr": 240.4,
+     "acwrSprint": 0.96,
+     "cargaAgudaSprint": 4.3,
+     "cargaCronicaSprint": 4.5,
+     "serie": {
+      "pl": [
+       437,
+       637,
+       415,
+       434,
+       0,
+       612,
+       0,
+       644,
+       745,
+       370,
+       355,
+       1170,
+       282,
+       0,
+       585,
+       746,
+       338,
+       314,
+       1173,
+       0,
+       342,
+       668,
+       322,
+       338,
+       1125,
+       0,
+       0,
+       579
+      ],
+      "aguda": [
+       202,
+       288,
+       322,
+       343,
+       275,
+       362,
+       362,
+       392,
+       407,
+       401,
+       389,
+       557,
+       509,
+       509,
+       501,
+       501,
+       497,
+       491,
+       491,
+       451,
+       500,
+       512,
+       451,
+       451,
+       567,
+       399,
+       399,
+       433
+      ],
+      "cronica": [
+       393,
+       397,
+       400,
+       404,
+       362,
+       377,
+       377,
+       375,
+       372,
+       378,
+       378,
+       380,
+       390,
+       390,
+       390,
+       396,
+       396,
+       395,
+       396,
+       388,
+       391,
+       402,
+       412,
+       418,
+       448,
+       430,
+       430,
+       451
+      ],
+      "acwr": [
+       0.51,
+       0.73,
+       0.81,
+       0.85,
+       0.76,
+       0.96,
+       0.96,
+       1.05,
+       1.09,
+       1.06,
+       1.03,
+       1.47,
+       1.31,
+       1.31,
+       1.28,
+       1.27,
+       1.26,
+       1.24,
+       1.24,
+       1.16,
+       1.28,
+       1.27,
+       1.09,
+       1.08,
+       1.27,
+       0.93,
+       0.93,
+       0.96
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 8,
+     "jugador": "Cherta, J.",
+     "grupo": "M",
+     "acwr": 1.01,
+     "cargaAguda": 489.9,
+     "cargaCronica": 485.6,
+     "plS94": 556,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.91,
+     "cargaAgudaHsr": 146.1,
+     "cargaCronicaHsr": 160.7,
+     "acwrSprint": 0.66,
+     "cargaAgudaSprint": 1.9,
+     "cargaCronicaSprint": 2.8,
+     "serie": {
+      "pl": [
+       473,
+       754,
+       352,
+       353,
+       338,
+       673,
+       0,
+       693,
+       874,
+       357,
+       315,
+       1093,
+       346,
+       0,
+       660,
+       844,
+       372,
+       308,
+       1078,
+       0,
+       286,
+       759,
+       364,
+       368,
+       1382,
+       0,
+       0,
+       556
+      ],
+      "aguda": [
+       408,
+       311,
+       320,
+       331,
+       324,
+       420,
+       420,
+       452,
+       469,
+       470,
+       464,
+       572,
+       525,
+       525,
+       521,
+       516,
+       519,
+       518,
+       515,
+       466,
+       507,
+       521,
+       452,
+       452,
+       605,
+       451,
+       451,
+       490
+      ],
+      "cronica": [
+       458,
+       458,
+       457,
+       457,
+       425,
+       440,
+       440,
+       442,
+       437,
+       443,
+       442,
+       455,
+       445,
+       445,
+       447,
+       454,
+       458,
+       458,
+       489,
+       463,
+       464,
+       476,
+       437,
+       440,
+       480,
+       466,
+       466,
+       486
+      ],
+      "acwr": [
+       0.89,
+       0.68,
+       0.7,
+       0.72,
+       0.76,
+       0.95,
+       0.95,
+       1.02,
+       1.07,
+       1.06,
+       1.05,
+       1.26,
+       1.18,
+       1.18,
+       1.17,
+       1.14,
+       1.13,
+       1.13,
+       1.05,
+       1.01,
+       1.09,
+       1.09,
+       1.03,
+       1.03,
+       1.26,
+       0.97,
+       0.97,
+       1.01
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 9,
+     "jugador": "Caballero, R.",
+     "grupo": "DL",
+     "acwr": 0.85,
+     "cargaAguda": 304.6,
+     "cargaCronica": 359.4,
+     "plS94": 487,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.96,
+     "cargaAgudaHsr": 145.1,
+     "cargaCronicaHsr": 150.6,
+     "acwrSprint": 0.85,
+     "cargaAgudaSprint": 2.4,
+     "cargaCronicaSprint": 2.9,
+     "serie": {
+      "pl": [
+       379,
+       587,
+       299,
+       301,
+       892,
+       321,
+       0,
+       521,
+       699,
+       323,
+       290,
+       358,
+       605,
+       0,
+       545,
+       724,
+       0,
+       253,
+       110,
+       0,
+       483,
+       668,
+       309,
+       306,
+       39,
+       0,
+       0,
+       487
+      ],
+      "aguda": [
+       239,
+       318,
+       324,
+       332,
+       351,
+       397,
+       397,
+       417,
+       433,
+       437,
+       435,
+       359,
+       399,
+       399,
+       403,
+       406,
+       360,
+       355,
+       320,
+       233,
+       302,
+       320,
+       260,
+       304,
+       274,
+       258,
+       258,
+       305
+      ],
+      "cronica": [
+       347,
+       348,
+       347,
+       347,
+       353,
+       357,
+       357,
+       357,
+       357,
+       361,
+       361,
+       354,
+       359,
+       359,
+       360,
+       367,
+       358,
+       356,
+       331,
+       323,
+       333,
+       345,
+       355,
+       356,
+       349,
+       322,
+       322,
+       359
+      ],
+      "acwr": [
+       0.69,
+       0.91,
+       0.93,
+       0.96,
+       0.99,
+       1.11,
+       1.11,
+       1.17,
+       1.21,
+       1.21,
+       1.2,
+       1.01,
+       1.11,
+       1.11,
+       1.12,
+       1.11,
+       1.01,
+       1.0,
+       0.97,
+       0.72,
+       0.91,
+       0.93,
+       0.73,
+       0.85,
+       0.79,
+       0.8,
+       0.8,
        0.85
       ],
       "ses": [
@@ -213409,1211 +214621,7 @@ window.GPS_DATA_ALL = {
        "",
        "",
        "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 3,
-     "jugador": "Espiñeiro, A.",
-     "grupo": "D",
-     "acwr": 0.53,
-     "cargaAguda": 124.7,
-     "cargaCronica": 235.4,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 0.75,
-     "cargaAgudaHsr": 82.8,
-     "cargaCronicaHsr": 110.2,
-     "acwrSprint": 0.57,
-     "cargaAgudaSprint": 1.3,
-     "cargaCronicaSprint": 2.3,
-     "serie": {
-      "pl": [
-       0,
-       0,
-       429,
-       0,
-       273,
-       361,
-       596,
-       0,
-       262,
-       366,
-       0,
-       317,
-       295,
-       584,
-       0,
-       622,
-       0,
-       475,
-       669,
-       249,
-       220,
-       121.8,
-       0,
-       491,
-       172,
-       0,
-       0,
-       88
-      ],
-      "aguda": [
-       274,
-       227,
-       219,
-       219,
-       258,
-       248,
-       237,
-       237,
-       274,
-       265,
-       265,
-       272,
-       262,
-       261,
-       261,
-       312,
-       260,
-       328,
-       378,
-       371,
-       319,
-       337,
-       248,
-       318,
-       275,
-       179,
-       144,
-       125
-      ],
-      "cronica": [
-       111,
-       111,
-       127,
-       127,
-       136,
-       149,
-       168,
-       168,
-       173,
-       186,
-       186,
-       198,
-       208,
-       229,
-       229,
-       243,
-       243,
-       248,
-       272,
-       265,
-       273,
-       277,
-       265,
-       266,
-       272,
-       272,
-       256,
-       235
-      ],
-      "acwr": [
-       2.47,
-       2.05,
-       1.72,
-       1.72,
-       1.9,
-       1.66,
-       1.41,
-       1.41,
-       1.58,
-       1.42,
-       1.42,
-       1.37,
-       1.26,
-       1.14,
-       1.14,
-       1.28,
-       1.07,
-       1.32,
-       1.39,
-       1.4,
-       1.17,
-       1.22,
-       0.94,
-       1.2,
-       1.01,
-       0.66,
-       0.56,
-       0.53
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 4,
-     "jugador": "Payeras, M.",
-     "grupo": "D",
-     "acwr": 1.06,
-     "cargaAguda": 287.1,
-     "cargaCronica": 271.7,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.35,
-     "cargaAgudaHsr": 131.7,
-     "cargaCronicaHsr": 97.8,
-     "acwrSprint": 0.92,
-     "cargaAgudaSprint": 1.3,
-     "cargaCronicaSprint": 1.4,
-     "serie": {
-      "pl": [
-       0,
-       0,
-       369,
-       0,
-       266,
-       302,
-       557,
-       0,
-       187,
-       335,
-       325,
-       522,
-       286,
-       487,
-       0,
-       504,
-       0,
-       441,
-       548,
-       252,
-       216,
-       121.8,
-       0,
-       379,
-       566,
-       291,
-       268,
-       50
-      ],
-      "aguda": [
-       227,
-       188,
-       193,
-       193,
-       231,
-       220,
-       213,
-       213,
-       240,
-       235,
-       282,
-       318,
-       316,
-       306,
-       306,
-       351,
-       303,
-       320,
-       324,
-       319,
-       280,
-       298,
-       226,
-       280,
-       298,
-       261,
-       263,
-       287
-      ],
-      "cronica": [
-       140,
-       124,
-       137,
-       129,
-       132,
-       143,
-       154,
-       154,
-       154,
-       166,
-       178,
-       196,
-       206,
-       213,
-       213,
-       231,
-       231,
-       237,
-       256,
-       249,
-       257,
-       261,
-       251,
-       253,
-       273,
-       283,
-       279,
-       272
-      ],
-      "acwr": [
-       1.62,
-       1.52,
-       1.41,
-       1.5,
-       1.75,
-       1.54,
-       1.38,
-       1.38,
-       1.56,
-       1.42,
-       1.58,
-       1.62,
-       1.53,
-       1.44,
-       1.44,
-       1.52,
-       1.31,
-       1.35,
-       1.27,
-       1.28,
-       1.09,
-       1.14,
-       0.9,
-       1.11,
-       1.09,
-       0.92,
-       0.94,
-       1.06
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 5,
-     "jugador": "Martín, A.",
-     "grupo": "D",
-     "acwr": 1.24,
-     "cargaAguda": 499.9,
-     "cargaCronica": 404.4,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.22,
-     "cargaAgudaHsr": 188,
-     "cargaCronicaHsr": 153.6,
-     "acwrSprint": 1.3,
-     "cargaAgudaSprint": 3.7,
-     "cargaCronicaSprint": 2.9,
-     "serie": {
-      "pl": [
-       971,
-       0,
-       0,
-       428,
-       598,
-       350,
-       316,
-       1055,
-       0,
-       0,
-       360,
-       0,
-       312,
-       318,
-       910,
-       319,
-       0,
-       560,
-       706,
-       346,
-       274,
-       973,
-       0,
-       298,
-       625,
-       295,
-       361,
-       947
-      ],
-      "aguda": [
-       489,
-       455,
-       421,
-       426,
-       360,
-       373,
-       380,
-       392,
-       392,
-       392,
-       383,
-       297,
-       292,
-       292,
-       271,
-       317,
-       317,
-       346,
-       446,
-       451,
-       445,
-       454,
-       408,
-       451,
-       460,
-       402,
-       404,
-       500
-      ],
-      "cronica": [
-       451,
-       440,
-       440,
-       436,
-       436,
-       437,
-       436,
-       438,
-       430,
-       430,
-       422,
-       394,
-       398,
-       398,
-       393,
-       399,
-       399,
-       399,
-       406,
-       407,
-       404,
-       402,
-       393,
-       395,
-       404,
-       376,
-       380,
-       404
-      ],
-      "acwr": [
-       1.08,
-       1.03,
-       0.96,
-       0.98,
-       0.83,
-       0.85,
-       0.87,
-       0.89,
-       0.91,
-       0.91,
-       0.91,
-       0.75,
-       0.73,
-       0.73,
-       0.69,
-       0.79,
-       0.79,
-       0.87,
-       1.1,
-       1.11,
-       1.1,
-       1.13,
-       1.04,
-       1.14,
-       1.14,
-       1.07,
-       1.06,
-       1.24
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 6,
-     "jugador": "Bonet, G.",
-     "grupo": "M",
-     "acwr": 1.17,
-     "cargaAguda": 607.4,
-     "cargaCronica": 517.8,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.33,
-     "cargaAgudaHsr": 260.4,
-     "cargaCronicaHsr": 196,
-     "acwrSprint": 1.27,
-     "cargaAgudaSprint": 3.7,
-     "cargaCronicaSprint": 2.9,
-     "serie": {
-      "pl": [
-       1156,
-       0,
-       0,
-       428,
-       764,
-       355,
-       366,
-       1228,
-       343,
-       0,
-       573,
-       798,
-       348,
-       366,
-       1154,
-       324,
-       0,
-       614,
-       777,
-       364,
-       289,
-       1173,
-       0,
-       356,
-       840,
-       364,
-       366,
-       1153
-      ],
-      "aguda": [
-       527,
-       492,
-       454,
-       454,
-       417,
-       428,
-       438,
-       449,
-       498,
-       498,
-       518,
-       523,
-       522,
-       522,
-       512,
-       509,
-       509,
-       515,
-       512,
-       514,
-       503,
-       506,
-       460,
-       510,
-       543,
-       484,
-       484,
-       607
-      ],
-      "cronica": [
-       414,
-       400,
-       400,
-       402,
-       405,
-       405,
-       418,
-       462,
-       456,
-       456,
-       457,
-       457,
-       463,
-       458,
-       499,
-       491,
-       491,
-       492,
-       500,
-       502,
-       498,
-       498,
-       490,
-       493,
-       508,
-       484,
-       487,
-       518
-      ],
-      "acwr": [
-       1.27,
-       1.23,
-       1.14,
-       1.13,
-       1.03,
-       1.06,
-       1.05,
-       0.97,
-       1.09,
-       1.09,
-       1.13,
-       1.14,
-       1.13,
-       1.14,
-       1.03,
-       1.04,
-       1.04,
-       1.05,
-       1.02,
-       1.02,
-       1.01,
-       1.02,
-       0.94,
-       1.03,
-       1.07,
-       1.0,
-       0.99,
-       1.17
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 7,
-     "jugador": "Riera, N.",
-     "grupo": "D",
-     "acwr": 1.27,
-     "cargaAguda": 566.9,
-     "cargaCronica": 447.6,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.55,
-     "cargaAgudaHsr": 378.3,
-     "cargaCronicaHsr": 244.3,
-     "acwrSprint": 1.68,
-     "cargaAgudaSprint": 7.9,
-     "cargaCronicaSprint": 4.7,
-     "serie": {
-      "pl": [
-       481,
-       0,
-       0,
-       437,
-       637,
-       415,
-       434,
-       0,
-       612,
-       0,
-       644,
-       745,
-       370,
-       355,
-       1170,
-       282,
-       0,
-       585,
-       746,
-       338,
-       314,
-       1173,
-       0,
-       342,
-       668,
-       322,
-       338,
-       1125
-      ],
-      "aguda": [
-       263,
-       231,
-       194,
-       202,
-       288,
-       322,
-       343,
-       275,
-       362,
-       362,
-       392,
-       407,
-       401,
-       389,
-       557,
-       509,
-       509,
-       501,
-       501,
-       497,
-       491,
-       491,
-       451,
-       500,
-       512,
-       451,
-       451,
-       567
-      ],
-      "cronica": [
-       393,
-       393,
-       393,
-       393,
-       397,
-       400,
-       404,
-       362,
-       377,
-       377,
-       375,
-       372,
-       378,
-       378,
-       380,
-       390,
-       390,
-       390,
-       396,
-       396,
-       395,
-       396,
-       388,
-       391,
-       402,
-       412,
-       418,
-       448
-      ],
-      "acwr": [
-       0.67,
-       0.59,
-       0.49,
-       0.51,
-       0.73,
-       0.81,
-       0.85,
-       0.76,
-       0.96,
-       0.96,
-       1.05,
-       1.09,
-       1.06,
-       1.03,
-       1.47,
-       1.31,
-       1.31,
-       1.28,
-       1.27,
-       1.26,
-       1.24,
-       1.24,
-       1.16,
-       1.28,
-       1.27,
-       1.09,
-       1.08,
-       1.27
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 8,
-     "jugador": "Cherta, J.",
-     "grupo": "M",
-     "acwr": 1.26,
-     "cargaAguda": 605.3,
-     "cargaCronica": 479.5,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.29,
-     "cargaAgudaHsr": 205.6,
-     "cargaCronicaHsr": 160,
-     "acwrSprint": 1.23,
-     "cargaAgudaSprint": 3.6,
-     "cargaCronicaSprint": 2.9,
-     "serie": {
-      "pl": [
-       385,
-       0,
-       0,
-       473,
-       754,
-       352,
-       353,
-       338,
-       673,
-       0,
-       693,
-       874,
-       357,
-       315,
-       1093,
-       346,
-       0,
-       660,
-       844,
-       372,
-       308,
-       1078,
-       0,
-       286,
-       759,
-       364,
-       368,
-       1382
-      ],
-      "aguda": [
-       545,
-       442,
-       403,
-       408,
-       311,
-       320,
-       331,
-       324,
-       420,
-       420,
-       452,
-       469,
-       470,
-       464,
-       572,
-       525,
-       525,
-       521,
-       516,
-       519,
-       518,
-       515,
-       466,
-       507,
-       521,
-       452,
-       452,
-       605
-      ],
-      "cronica": [
-       472,
-       460,
-       460,
-       458,
-       458,
-       457,
-       457,
-       425,
-       440,
-       440,
-       442,
-       437,
-       443,
-       442,
-       455,
-       445,
-       445,
-       447,
-       454,
-       458,
-       458,
-       489,
-       463,
-       464,
-       476,
-       437,
-       440,
-       480
-      ],
-      "acwr": [
-       1.15,
-       0.96,
-       0.88,
-       0.89,
-       0.68,
-       0.7,
-       0.72,
-       0.76,
-       0.95,
-       0.95,
-       1.02,
-       1.07,
-       1.06,
-       1.05,
-       1.26,
-       1.18,
-       1.18,
-       1.17,
-       1.14,
-       1.13,
-       1.13,
-       1.05,
-       1.01,
-       1.09,
-       1.09,
-       1.03,
-       1.03,
-       1.26
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 9,
-     "jugador": "Caballero, R.",
-     "grupo": "DL",
-     "acwr": 0.96,
-     "cargaAguda": 354.1,
-     "cargaCronica": 369,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.23,
-     "cargaAgudaHsr": 200,
-     "cargaCronicaHsr": 163.1,
-     "acwrSprint": 1.09,
-     "cargaAgudaSprint": 3.4,
-     "cargaCronicaSprint": 3.1,
-     "serie": {
-      "pl": [
-       755,
-       0,
-       0,
-       379,
-       587,
-       299,
-       301,
-       892,
-       321,
-       0,
-       521,
-       699,
-       323,
-       290,
-       358,
-       605,
-       0,
-       545,
-       724,
-       0,
-       253,
-       110,
-       0,
-       483,
-       668,
-       309,
-       306,
-       39
-      ],
-      "aguda": [
-       296,
-       264,
-       233,
-       239,
-       318,
-       324,
-       332,
-       351,
-       397,
-       397,
-       417,
-       433,
-       437,
-       435,
-       359,
-       399,
-       399,
-       403,
-       406,
-       360,
-       355,
-       320,
-       233,
-       302,
-       320,
-       260,
-       304,
-       354
-      ],
-      "cronica": [
-       363,
-       351,
-       351,
-       347,
-       348,
-       347,
-       347,
-       353,
-       357,
-       357,
-       357,
-       357,
-       361,
-       361,
-       354,
-       359,
-       359,
-       360,
-       367,
-       358,
-       356,
-       331,
-       323,
-       333,
-       345,
-       355,
-       356,
-       369
-      ],
-      "acwr": [
-       0.82,
-       0.75,
-       0.66,
-       0.69,
-       0.91,
-       0.93,
-       0.96,
-       0.99,
-       1.11,
-       1.11,
-       1.17,
-       1.21,
-       1.21,
-       1.2,
-       1.01,
-       1.11,
-       1.11,
-       1.12,
-       1.11,
-       1.01,
-       1.0,
-       0.97,
-       0.72,
-       0.91,
-       0.93,
-       0.73,
-       0.85,
-       0.96
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "S94"
       ]
      }
     },
@@ -214621,26 +214629,23 @@ window.GPS_DATA_ALL = {
      "dorsal": 10,
      "jugador": "Andone, F.",
      "grupo": "DL",
-     "acwr": 0.91,
-     "cargaAguda": 333.6,
-     "cargaCronica": 366.8,
-     "plS94": null,
+     "acwr": 0.51,
+     "cargaAguda": 171,
+     "cargaCronica": 337.5,
+     "plS94": 0,
      "plS95": null,
      "plS96": null,
      "plS97": null,
      "plS98": null,
      "plJ14": null,
-     "acwrHsr": 1.05,
-     "cargaAgudaHsr": 184.3,
-     "cargaCronicaHsr": 175,
-     "acwrSprint": 1.35,
-     "cargaAgudaSprint": 3.7,
-     "cargaCronicaSprint": 2.8,
+     "acwrHsr": 0.55,
+     "cargaAgudaHsr": 87.3,
+     "cargaCronicaHsr": 157.6,
+     "acwrSprint": 0.7,
+     "cargaAgudaSprint": 1.7,
+     "cargaCronicaSprint": 2.5,
      "serie": {
       "pl": [
-       818,
-       0,
-       0,
        389,
        643,
        309,
@@ -214665,12 +214670,12 @@ window.GPS_DATA_ALL = {
        504,
        0,
        0,
-       693
+       693,
+       0,
+       0,
+       0
       ],
       "aguda": [
-       324,
-       289,
-       254,
        258,
        343,
        348,
@@ -214695,12 +214700,12 @@ window.GPS_DATA_ALL = {
        421,
        324,
        274,
-       334
+       334,
+       217,
+       217,
+       171
       ],
       "cronica": [
-       373,
-       357,
-       357,
        363,
        364,
        364,
@@ -214725,12 +214730,12 @@ window.GPS_DATA_ALL = {
        363,
        362,
        352,
-       367
+       367,
+       338,
+       338,
+       338
       ],
       "acwr": [
-       0.87,
-       0.81,
-       0.71,
        0.71,
        0.94,
        0.96,
@@ -214755,7 +214760,10 @@ window.GPS_DATA_ALL = {
        1.16,
        0.9,
        0.78,
-       0.91
+       0.91,
+       0.64,
+       0.64,
+       0.51
       ],
       "ses": [
        "",
@@ -214793,26 +214801,23 @@ window.GPS_DATA_ALL = {
      "dorsal": 11,
      "jugador": "Martín, M.",
      "grupo": "D",
-     "acwr": 0.95,
-     "cargaAguda": 378.6,
-     "cargaCronica": 398.7,
-     "plS94": null,
+     "acwr": 0.76,
+     "cargaAguda": 317.1,
+     "cargaCronica": 418.5,
+     "plS94": 555,
      "plS95": null,
      "plS96": null,
      "plS97": null,
      "plS98": null,
      "plJ14": null,
-     "acwrHsr": 1.19,
-     "cargaAgudaHsr": 258.6,
-     "cargaCronicaHsr": 217.6,
-     "acwrSprint": 1.15,
-     "cargaAgudaSprint": 4.9,
+     "acwrHsr": 0.77,
+     "cargaAgudaHsr": 175,
+     "cargaCronicaHsr": 225.9,
+     "acwrSprint": 0.57,
+     "cargaAgudaSprint": 2.4,
      "cargaCronicaSprint": 4.2,
      "serie": {
       "pl": [
-       0,
-       0,
-       0,
        424,
        808,
        406,
@@ -214837,12 +214842,12 @@ window.GPS_DATA_ALL = {
        725,
        343,
        354,
-       59
+       59,
+       0,
+       0,
+       555
       ],
       "aguda": [
-       439,
-       344,
-       304,
        294,
        263,
        276,
@@ -214867,12 +214872,12 @@ window.GPS_DATA_ALL = {
        404,
        336,
        335,
-       379
+       300,
+       282,
+       282,
+       317
       ],
       "cronica": [
-       425,
-       408,
-       408,
        403,
        405,
        406,
@@ -214897,12 +214902,12 @@ window.GPS_DATA_ALL = {
        410,
        386,
        388,
-       399
+       379,
+       379,
+       379,
+       418
       ],
       "acwr": [
-       1.03,
-       0.84,
-       0.75,
        0.73,
        0.65,
        0.68,
@@ -214927,7 +214932,10 @@ window.GPS_DATA_ALL = {
        0.99,
        0.87,
        0.86,
-       0.95
+       0.79,
+       0.74,
+       0.74,
+       0.76
       ],
       "ses": [
        "",
@@ -214957,7 +214965,7 @@ window.GPS_DATA_ALL = {
        "",
        "",
        "",
-       ""
+       "S94"
       ]
      }
     },
@@ -214965,26 +214973,23 @@ window.GPS_DATA_ALL = {
      "dorsal": 14,
      "jugador": "Hernández, P.",
      "grupo": "M",
-     "acwr": 0.89,
-     "cargaAguda": 291.4,
-     "cargaCronica": 326.5,
-     "plS94": null,
+     "acwr": 0.7,
+     "cargaAguda": 235.7,
+     "cargaCronica": 337.5,
+     "plS94": 464,
      "plS95": null,
      "plS96": null,
      "plS97": null,
      "plS98": null,
      "plJ14": null,
-     "acwrHsr": 1.17,
-     "cargaAgudaHsr": 143.3,
-     "cargaCronicaHsr": 122.2,
-     "acwrSprint": 1.26,
-     "cargaAgudaSprint": 2.6,
+     "acwrHsr": 0.57,
+     "cargaAgudaHsr": 71.3,
+     "cargaCronicaHsr": 125.6,
+     "acwrSprint": 0.36,
+     "cargaAgudaSprint": 0.7,
      "cargaCronicaSprint": 2,
      "serie": {
       "pl": [
-       156,
-       0,
-       0,
        387,
        685,
        269,
@@ -215009,12 +215014,12 @@ window.GPS_DATA_ALL = {
        609,
        277,
        300,
-       0
+       0,
+       0,
+       0,
+       464
       ],
       "aguda": [
-       260,
-       197,
-       160,
        161,
        254,
        250,
@@ -215039,12 +215044,12 @@ window.GPS_DATA_ALL = {
        349,
        288,
        293,
-       291
+       257,
+       240,
+       240,
+       236
       ],
       "cronica": [
-       336,
-       325,
-       325,
        323,
        326,
        325,
@@ -215069,12 +215074,12 @@ window.GPS_DATA_ALL = {
        318,
        327,
        327,
-       326
+       318,
+       312,
+       312,
+       338
       ],
       "acwr": [
-       0.77,
-       0.61,
-       0.49,
        0.5,
        0.78,
        0.77,
@@ -215099,7 +215104,10 @@ window.GPS_DATA_ALL = {
        1.1,
        0.88,
        0.9,
-       0.89
+       0.81,
+       0.77,
+       0.77,
+       0.7
       ],
       "ses": [
        "",
@@ -215129,7 +215137,7 @@ window.GPS_DATA_ALL = {
        "",
        "",
        "",
-       ""
+       "S94"
       ]
      }
     },
@@ -215137,26 +215145,23 @@ window.GPS_DATA_ALL = {
      "dorsal": 16,
      "jugador": "Anglada, H.",
      "grupo": "D",
-     "acwr": 1.08,
-     "cargaAguda": 367.7,
-     "cargaCronica": 340.6,
-     "plS94": null,
+     "acwr": 0.73,
+     "cargaAguda": 261.7,
+     "cargaCronica": 359.1,
+     "plS94": 520,
      "plS95": null,
      "plS96": null,
      "plS97": null,
      "plS98": null,
      "plJ14": null,
-     "acwrHsr": 1.28,
-     "cargaAgudaHsr": 168.7,
-     "cargaCronicaHsr": 131.9,
-     "acwrSprint": 1.46,
-     "cargaAgudaSprint": 3.2,
-     "cargaCronicaSprint": 2.2,
+     "acwrHsr": 0.79,
+     "cargaAgudaHsr": 108,
+     "cargaCronicaHsr": 136.5,
+     "acwrSprint": 0.72,
+     "cargaAgudaSprint": 1.6,
+     "cargaCronicaSprint": 2.3,
      "serie": {
       "pl": [
-       0,
-       0,
-       0,
        407,
        582,
        347,
@@ -215181,12 +215186,12 @@ window.GPS_DATA_ALL = {
        639,
        298,
        327,
-       47.8
+       47.8,
+       0,
+       0,
+       520
       ],
       "aguda": [
-       357,
-       318,
-       282,
        278,
        213,
        227,
@@ -215211,12 +215216,12 @@ window.GPS_DATA_ALL = {
        448,
        396,
        398,
-       368
+       368,
+       231,
+       231,
+       262
       ],
       "cronica": [
-       405,
-       393,
-       393,
        391,
        390,
        391,
@@ -215241,12 +215246,12 @@ window.GPS_DATA_ALL = {
        372,
        345,
        348,
-       341
+       341,
+       341,
+       341,
+       359
       ],
       "acwr": [
-       0.88,
-       0.81,
-       0.72,
        0.71,
        0.55,
        0.58,
@@ -215271,7 +215276,10 @@ window.GPS_DATA_ALL = {
        1.2,
        1.15,
        1.14,
-       1.08
+       1.08,
+       0.68,
+       0.68,
+       0.73
       ],
       "ses": [
        "",
@@ -215301,7 +215309,7 @@ window.GPS_DATA_ALL = {
        "",
        "",
        "",
-       ""
+       "S94"
       ]
      }
     },
@@ -215309,26 +215317,23 @@ window.GPS_DATA_ALL = {
      "dorsal": 17,
      "jugador": "Catalá, R.",
      "grupo": "DL",
-     "acwr": 0.84,
-     "cargaAguda": 262.6,
-     "cargaCronica": 311.8,
-     "plS94": null,
+     "acwr": 0.72,
+     "cargaAguda": 231.3,
+     "cargaCronica": 321.1,
+     "plS94": 437,
      "plS95": null,
      "plS96": null,
      "plS97": null,
      "plS98": null,
      "plJ14": null,
-     "acwrHsr": 0.93,
-     "cargaAgudaHsr": 153.6,
-     "cargaCronicaHsr": 165.2,
-     "acwrSprint": 0.82,
-     "cargaAgudaSprint": 2.4,
-     "cargaCronicaSprint": 3,
+     "acwrHsr": 0.58,
+     "cargaAgudaHsr": 96.4,
+     "cargaCronicaHsr": 165.6,
+     "acwrSprint": 0.46,
+     "cargaAgudaSprint": 1.3,
+     "cargaCronicaSprint": 2.8,
      "serie": {
       "pl": [
-       177,
-       0,
-       0,
        335,
        616,
        295,
@@ -215353,12 +215358,12 @@ window.GPS_DATA_ALL = {
        582,
        314,
        286,
-       0
+       0,
+       0,
+       0,
+       437
       ],
       "aguda": [
-       377,
-       300,
-       266,
        260,
        235,
        239,
@@ -215383,12 +215388,12 @@ window.GPS_DATA_ALL = {
        322,
        279,
        277,
-       263
+       242,
+       224,
+       224,
+       231
       ],
       "cronica": [
-       335,
-       321,
-       321,
        317,
        319,
        320,
@@ -215413,12 +215418,12 @@ window.GPS_DATA_ALL = {
        332,
        315,
        316,
-       312
+       307,
+       300,
+       300,
+       321
       ],
       "acwr": [
-       1.13,
-       0.93,
-       0.83,
        0.82,
        0.74,
        0.75,
@@ -215443,1382 +215448,9 @@ window.GPS_DATA_ALL = {
        0.97,
        0.89,
        0.88,
-       0.84
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 18,
-     "jugador": "López, I.",
-     "grupo": "D",
-     "acwr": 0.97,
-     "cargaAguda": 354.7,
-     "cargaCronica": 364.9,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.08,
-     "cargaAgudaHsr": 166.9,
-     "cargaCronicaHsr": 155,
-     "acwrSprint": 1.15,
-     "cargaAgudaSprint": 3.6,
-     "cargaCronicaSprint": 3.1,
-     "serie": {
-      "pl": [
-       840,
-       0,
-       0,
-       365,
-       537,
-       270,
-       236,
-       933,
-       243,
-       0,
-       496,
-       606,
-       307,
-       260,
-       808,
-       269,
-       0,
-       500,
-       597,
-       274,
-       192,
-       0,
-       0,
-       435,
-       585,
-       294,
-       252,
-       917
-      ],
-      "aguda": [
-       495,
-       418,
-       381,
-       381,
-       316,
-       322,
-       321,
-       334,
-       369,
-       369,
-       388,
-       398,
-       403,
-       406,
-       389,
-       392,
-       392,
-       393,
-       392,
-       387,
-       377,
-       262,
-       223,
-       285,
-       298,
-       254,
-       251,
-       355
-      ],
-      "cronica": [
-       349,
-       349,
-       349,
-       352,
-       351,
-       351,
-       351,
-       350,
-       350,
-       350,
-       351,
-       347,
-       353,
-       354,
-       350,
-       356,
-       356,
-       358,
-       361,
-       363,
-       370,
-       370,
-       351,
-       357,
-       365,
-       340,
-       341,
-       365
-      ],
-      "acwr": [
-       1.42,
-       1.2,
-       1.09,
-       1.08,
-       0.9,
-       0.92,
-       0.91,
-       0.95,
-       1.05,
-       1.05,
-       1.11,
-       1.15,
-       1.14,
-       1.15,
-       1.11,
-       1.1,
-       1.1,
-       1.1,
-       1.09,
-       1.07,
-       1.02,
-       0.71,
-       0.64,
-       0.8,
-       0.82,
-       0.75,
-       0.74,
-       0.97
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 19,
-     "jugador": "Catalá, A.",
-     "grupo": "DL",
-     "acwr": 1.11,
-     "cargaAguda": 500.9,
-     "cargaCronica": 451.1,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.04,
-     "cargaAgudaHsr": 246.9,
-     "cargaCronicaHsr": 237.2,
-     "acwrSprint": 0.89,
-     "cargaAgudaSprint": 4.3,
-     "cargaCronicaSprint": 4.8,
-     "serie": {
-      "pl": [
-       858,
-       0,
-       0,
-       413,
-       650,
-       362,
-       337,
-       1067,
-       298,
-       0,
-       576,
-       788,
-       360,
-       301,
-       978,
-       257,
-       0,
-       532,
-       744,
-       321,
-       284,
-       866,
-       0,
-       295,
-       720,
-       312,
-       346,
-       967
-      ],
-      "aguda": [
-       540,
-       458,
-       416,
-       416,
-       348,
-       365,
-       374,
-       404,
-       447,
-       447,
-       470,
-       490,
-       489,
-       484,
-       472,
-       466,
-       466,
-       459,
-       453,
-       448,
-       445,
-       429,
-       392,
-       435,
-       461,
-       400,
-       403,
-       501
-      ],
-      "cronica": [
-       432,
-       422,
-       422,
-       420,
-       419,
-       421,
-       421,
-       429,
-       432,
-       432,
-       432,
-       432,
-       437,
-       436,
-       440,
-       444,
-       444,
-       444,
-       449,
-       450,
-       446,
-       461,
-       441,
-       441,
-       452,
-       423,
-       426,
-       451
-      ],
-      "acwr": [
-       1.25,
-       1.09,
-       0.99,
-       0.99,
-       0.83,
-       0.87,
-       0.89,
-       0.94,
-       1.03,
-       1.03,
-       1.09,
-       1.13,
-       1.12,
-       1.11,
-       1.07,
-       1.05,
-       1.05,
-       1.03,
-       1.01,
-       1.0,
-       1.0,
-       0.93,
-       0.89,
-       0.99,
-       1.02,
-       0.95,
-       0.95,
-       1.11
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 20,
-     "jugador": "Bejarano, A.",
-     "grupo": "DL",
-     "acwr": 2.17,
-     "cargaAguda": 227.7,
-     "cargaCronica": 104.7,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 4,
-     "cargaAgudaHsr": 1.1,
-     "cargaCronicaHsr": 0.3,
-     "acwrSprint": 0,
-     "cargaAgudaSprint": 0,
-     "cargaCronicaSprint": 0,
-     "serie": {
-      "pl": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       208,
-       0,
-       425,
-       0,
-       473,
-       0,
-       232,
-       0,
-       0,
-       317,
-       356,
-       0,
-       224,
-       449,
-       248
-      ],
-      "aguda": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       30,
-       30,
-       90,
-       90,
-       158,
-       158,
-       191,
-       161,
-       161,
-       146,
-       197,
-       129,
-       161,
-       192,
-       228
-      ],
-      "cronica": [
-       102,
-       90,
-       90,
-       73,
-       57,
-       57,
-       41,
-       41,
-       41,
-       41,
-       15,
-       0,
-       0,
-       7,
-       7,
-       23,
-       23,
-       40,
-       40,
-       48,
-       48,
-       48,
-       59,
-       72,
-       72,
-       80,
-       96,
-       105
-      ],
-      "acwr": [
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       0.0,
-       4.29,
-       4.29,
-       3.91,
-       3.91,
-       3.95,
-       3.95,
-       3.98,
-       3.35,
-       3.35,
-       2.47,
-       2.74,
-       1.79,
-       2.01,
-       2.0,
-       2.17
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 21,
-     "jugador": "Bover, R.",
-     "grupo": "M",
-     "acwr": 0.95,
-     "cargaAguda": 365.1,
-     "cargaCronica": 383.4,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.03,
-     "cargaAgudaHsr": 192.6,
-     "cargaCronicaHsr": 186.8,
-     "acwrSprint": 1.02,
-     "cargaAgudaSprint": 3.1,
-     "cargaCronicaSprint": 3.1,
-     "serie": {
-      "pl": [
-       851,
-       0,
-       0,
-       378,
-       646,
-       338,
-       298,
-       795,
-       262,
-       0,
-       528,
-       732,
-       341,
-       293,
-       747,
-       253,
-       0,
-       478,
-       646,
-       326,
-       268,
-       700,
-       0,
-       277,
-       602,
-       317,
-       307,
-       353
-      ],
-      "aguda": [
-       324,
-       291,
-       256,
-       253,
-       338,
-       353,
-       359,
-       351,
-       388,
-       388,
-       410,
-       422,
-       422,
-       422,
-       415,
-       413,
-       413,
-       406,
-       394,
-       392,
-       388,
-       382,
-       345,
-       385,
-       403,
-       356,
-       353,
-       365
-      ],
-      "cronica": [
-       370,
-       357,
-       357,
-       354,
-       356,
-       357,
-       357,
-       379,
-       376,
-       376,
-       373,
-       372,
-       377,
-       376,
-       367,
-       368,
-       368,
-       364,
-       369,
-       372,
-       371,
-       368,
-       359,
-       361,
-       368,
-       377,
-       380,
-       383
-      ],
-      "acwr": [
-       0.88,
-       0.82,
-       0.72,
-       0.71,
-       0.95,
-       0.99,
-       1.01,
-       0.93,
-       1.03,
-       1.03,
-       1.1,
-       1.13,
-       1.12,
-       1.12,
-       1.13,
-       1.12,
-       1.12,
-       1.12,
-       1.07,
-       1.05,
-       1.05,
-       1.04,
-       0.96,
-       1.07,
-       1.1,
-       0.94,
-       0.93,
-       0.95
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 22,
-     "jugador": "Soler, M.",
-     "grupo": "M",
-     "acwr": 0.96,
-     "cargaAguda": 417.1,
-     "cargaCronica": 433.6,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.14,
-     "cargaAgudaHsr": 186.1,
-     "cargaCronicaHsr": 162.9,
-     "acwrSprint": 1.22,
-     "cargaAgudaSprint": 3.1,
-     "cargaCronicaSprint": 2.6,
-     "serie": {
-      "pl": [
-       1084,
-       0,
-       0,
-       425,
-       745,
-       315,
-       337,
-       691,
-       478,
-       0,
-       608,
-       852,
-       331,
-       356,
-       303,
-       670,
-       0,
-       556,
-       825,
-       357,
-       287,
-       137,
-       268,
-       464,
-       744,
-       360,
-       334,
-       43
-      ],
-      "aguda": [
-       536,
-       452,
-       413,
-       420,
-       399,
-       406,
-       415,
-       359,
-       427,
-       427,
-       453,
-       469,
-       471,
-       474,
-       418,
-       446,
-       446,
-       438,
-       434,
-       438,
-       428,
-       405,
-       347,
-       413,
-       440,
-       374,
-       371,
-       417
-      ],
-      "cronica": [
-       438,
-       428,
-       428,
-       427,
-       427,
-       426,
-       428,
-       410,
-       427,
-       427,
-       426,
-       425,
-       429,
-       430,
-       408,
-       432,
-       432,
-       431,
-       440,
-       443,
-       442,
-       430,
-       418,
-       425,
-       438,
-       419,
-       421,
-       434
-      ],
-      "acwr": [
-       1.22,
-       1.06,
-       0.96,
-       0.98,
-       0.93,
-       0.95,
-       0.97,
-       0.88,
-       1.0,
-       1.0,
-       1.06,
-       1.1,
-       1.1,
-       1.1,
-       1.02,
-       1.03,
-       1.03,
-       1.02,
-       0.99,
-       0.99,
-       0.97,
-       0.94,
-       0.83,
-       0.97,
-       1.0,
-       0.89,
-       0.88,
-       0.96
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 23,
-     "jugador": "Bah, A.",
-     "grupo": "D",
-     "acwr": 1.09,
-     "cargaAguda": 412.1,
-     "cargaCronica": 376.9,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.15,
-     "cargaAgudaHsr": 229.3,
-     "cargaCronicaHsr": 199.7,
-     "acwrSprint": 1.44,
-     "cargaAgudaSprint": 5.9,
-     "cargaCronicaSprint": 4.1,
-     "serie": {
-      "pl": [
-       896,
-       0,
-       0,
-       342,
-       554,
-       319,
-       275,
-       669,
-       274,
-       0,
-       516,
-       590,
-       272,
-       273,
-       842,
-       263,
-       0,
-       492,
-       614,
-       242,
-       234,
-       882,
-       0,
-       300,
-       574,
-       260,
-       295,
-       574
-      ],
-      "aguda": [
-       322,
-       291,
-       255,
-       250,
-       319,
-       332,
-       341,
-       308,
-       348,
-       348,
-       372,
-       378,
-       371,
-       371,
-       395,
-       394,
-       394,
-       390,
-       394,
-       389,
-       384,
-       390,
-       352,
-       395,
-       407,
-       356,
-       364,
-       412
-      ],
-      "cronica": [
-       337,
-       322,
-       322,
-       318,
-       318,
-       320,
-       320,
-       344,
-       339,
-       339,
-       339,
-       342,
-       343,
-       343,
-       357,
-       350,
-       350,
-       351,
-       355,
-       355,
-       353,
-       354,
-       346,
-       348,
-       355,
-       362,
-       364,
-       377
-      ],
-      "acwr": [
-       0.96,
-       0.9,
        0.79,
-       0.79,
-       1.0,
-       1.04,
-       1.07,
-       0.9,
-       1.03,
-       1.03,
-       1.1,
-       1.11,
-       1.08,
-       1.08,
-       1.11,
-       1.13,
-       1.13,
-       1.11,
-       1.11,
-       1.1,
-       1.09,
-       1.1,
-       1.02,
-       1.14,
-       1.15,
-       0.98,
-       1.0,
-       1.09
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 24,
-     "jugador": "Llinares, I.",
-     "grupo": "M",
-     "acwr": 1.1,
-     "cargaAguda": 436.7,
-     "cargaCronica": 398.7,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 1.2,
-     "cargaAgudaHsr": 261.4,
-     "cargaCronicaHsr": 218.4,
-     "acwrSprint": 1.08,
-     "cargaAgudaSprint": 4.4,
-     "cargaCronicaSprint": 4.1,
-     "serie": {
-      "pl": [
-       319,
-       0,
-       0,
-       432,
-       677,
-       358,
-       305,
-       446,
-       558,
-       0,
-       535,
-       750,
-       329,
-       310,
-       770,
-       297,
-       0,
-       605,
-       755,
-       380,
-       281,
-       795,
-       0,
-       257,
-       652,
-       300,
-       316,
-       737
-      ],
-      "aguda": [
-       259,
-       226,
-       189,
-       194,
-       281,
-       294,
-       299,
-       317,
-       397,
-       397,
-       411,
-       422,
-       418,
-       418,
-       465,
-       427,
-       427,
-       437,
-       438,
-       445,
-       441,
-       445,
-       402,
-       439,
-       446,
-       381,
-       372,
-       437
-      ],
-      "cronica": [
-       360,
-       349,
-       349,
-       347,
-       347,
-       347,
-       346,
-       350,
-       356,
-       356,
-       353,
-       351,
-       355,
-       354,
-       362,
-       355,
-       355,
-       359,
-       367,
-       369,
-       367,
-       371,
-       363,
-       363,
-       372,
-       380,
-       382,
-       399
-      ],
-      "acwr": [
-       0.72,
-       0.65,
-       0.54,
-       0.56,
-       0.81,
-       0.85,
-       0.86,
-       0.91,
-       1.12,
-       1.12,
-       1.16,
-       1.2,
-       1.18,
-       1.18,
-       1.28,
-       1.2,
-       1.2,
-       1.22,
-       1.19,
-       1.21,
-       1.2,
-       1.2,
-       1.11,
-       1.21,
-       1.2,
-       1.0,
-       0.97,
-       1.1
-      ],
-      "ses": [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     }
-    },
-    {
-     "dorsal": 26,
-     "jugador": "Fontanet, B.",
-     "grupo": "D",
-     "acwr": 0.72,
-     "cargaAguda": 200.9,
-     "cargaCronica": 277.3,
-     "plS94": null,
-     "plS95": null,
-     "plS96": null,
-     "plS97": null,
-     "plS98": null,
-     "plJ14": null,
-     "acwrHsr": 0.82,
-     "cargaAgudaHsr": 100.7,
-     "cargaCronicaHsr": 122.2,
-     "acwrSprint": 0.68,
-     "cargaAgudaSprint": 1.7,
-     "cargaCronicaSprint": 2.5,
-     "serie": {
-      "pl": [
-       48,
-       0,
-       0,
-       321,
-       520,
-       313,
-       263,
-       725,
-       286,
-       0,
-       492,
-       625,
-       0,
-       248,
-       0,
-       538,
-       0,
-       521,
-       598,
-       226,
-       635,
-       0,
-       0,
-       405,
-       486,
-       261,
-       254,
-       0
-      ],
-      "aguda": [
-       213,
-       180,
-       143,
-       135,
-       199,
-       206,
-       209,
-       306,
-       347,
-       347,
-       371,
-       386,
-       342,
-       339,
-       236,
-       272,
-       272,
-       276,
-       272,
-       304,
-       360,
-       360,
-       283,
-       341,
-       336,
-       288,
-       292,
-       201
-      ],
-      "cronica": [
-       278,
-       264,
-       264,
-       248,
-       267,
-       270,
-       268,
-       266,
-       269,
-       269,
-       268,
-       268,
-       260,
-       259,
-       259,
-       278,
-       278,
-       280,
-       285,
-       293,
-       304,
-       279,
-       270,
-       276,
-       279,
-       286,
-       286,
-       277
-      ],
-      "acwr": [
-       0.77,
-       0.68,
-       0.54,
-       0.54,
        0.75,
-       0.76,
-       0.78,
-       1.15,
-       1.29,
-       1.29,
-       1.38,
-       1.44,
-       1.32,
-       1.31,
-       0.91,
-       0.98,
-       0.98,
-       0.99,
-       0.95,
-       1.04,
-       1.18,
-       1.29,
-       1.05,
-       1.24,
-       1.2,
-       1.01,
-       1.02,
+       0.75,
        0.72
       ],
       "ses": [
@@ -216849,33 +215481,1406 @@ window.GPS_DATA_ALL = {
        "",
        "",
        "",
-       ""
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 18,
+     "jugador": "López, I.",
+     "grupo": "D",
+     "acwr": 1.02,
+     "cargaAguda": 358,
+     "cargaCronica": 351.2,
+     "plS94": 458,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.97,
+     "cargaAgudaHsr": 140.3,
+     "cargaCronicaHsr": 145.3,
+     "acwrSprint": 1.05,
+     "cargaAgudaSprint": 3,
+     "cargaCronicaSprint": 2.9,
+     "serie": {
+      "pl": [
+       365,
+       537,
+       270,
+       236,
+       933,
+       243,
+       0,
+       496,
+       606,
+       307,
+       260,
+       808,
+       269,
+       0,
+       500,
+       597,
+       274,
+       192,
+       0,
+       0,
+       435,
+       585,
+       294,
+       252,
+       917,
+       0,
+       0,
+       458
+      ],
+      "aguda": [
+       381,
+       316,
+       322,
+       321,
+       334,
+       369,
+       369,
+       388,
+       398,
+       403,
+       406,
+       389,
+       392,
+       392,
+       393,
+       392,
+       387,
+       377,
+       262,
+       223,
+       285,
+       298,
+       254,
+       251,
+       355,
+       355,
+       355,
+       358
+      ],
+      "cronica": [
+       352,
+       351,
+       351,
+       351,
+       350,
+       350,
+       350,
+       351,
+       347,
+       353,
+       354,
+       350,
+       356,
+       356,
+       358,
+       361,
+       363,
+       370,
+       370,
+       351,
+       357,
+       365,
+       340,
+       341,
+       365,
+       335,
+       335,
+       351
+      ],
+      "acwr": [
+       1.08,
+       0.9,
+       0.92,
+       0.91,
+       0.95,
+       1.05,
+       1.05,
+       1.11,
+       1.15,
+       1.14,
+       1.15,
+       1.11,
+       1.1,
+       1.1,
+       1.1,
+       1.09,
+       1.07,
+       1.02,
+       0.71,
+       0.64,
+       0.8,
+       0.82,
+       0.75,
+       0.74,
+       0.97,
+       1.06,
+       1.06,
+       1.02
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 19,
+     "jugador": "Catalá, A.",
+     "grupo": "DL",
+     "acwr": 0.92,
+     "cargaAguda": 404.6,
+     "cargaCronica": 437.9,
+     "plS94": 487,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.75,
+     "cargaAgudaHsr": 165.1,
+     "cargaCronicaHsr": 220.8,
+     "acwrSprint": 0.56,
+     "cargaAgudaSprint": 2.4,
+     "cargaCronicaSprint": 4.4,
+     "serie": {
+      "pl": [
+       413,
+       650,
+       362,
+       337,
+       1067,
+       298,
+       0,
+       576,
+       788,
+       360,
+       301,
+       978,
+       257,
+       0,
+       532,
+       744,
+       321,
+       284,
+       866,
+       0,
+       295,
+       720,
+       312,
+       346,
+       967,
+       0,
+       0,
+       487
+      ],
+      "aguda": [
+       416,
+       348,
+       365,
+       374,
+       404,
+       447,
+       447,
+       470,
+       490,
+       489,
+       484,
+       472,
+       466,
+       466,
+       459,
+       453,
+       448,
+       445,
+       429,
+       392,
+       435,
+       461,
+       400,
+       403,
+       501,
+       377,
+       377,
+       405
+      ],
+      "cronica": [
+       420,
+       419,
+       421,
+       421,
+       429,
+       432,
+       432,
+       432,
+       432,
+       437,
+       436,
+       440,
+       444,
+       444,
+       444,
+       449,
+       450,
+       446,
+       461,
+       441,
+       441,
+       452,
+       423,
+       426,
+       451,
+       420,
+       420,
+       438
+      ],
+      "acwr": [
+       0.99,
+       0.83,
+       0.87,
+       0.89,
+       0.94,
+       1.03,
+       1.03,
+       1.09,
+       1.13,
+       1.12,
+       1.11,
+       1.07,
+       1.05,
+       1.05,
+       1.03,
+       1.01,
+       1.0,
+       1.0,
+       0.93,
+       0.89,
+       0.99,
+       1.02,
+       0.95,
+       0.95,
+       1.11,
+       0.9,
+       0.9,
+       0.92
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 20,
+     "jugador": "Bejarano, A.",
+     "grupo": "DL",
+     "acwr": 1.49,
+     "cargaAguda": 171.3,
+     "cargaCronica": 114.6,
+     "plS94": 278,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 4,
+     "cargaAgudaHsr": 1.1,
+     "cargaCronicaHsr": 0.3,
+     "acwrSprint": 0,
+     "cargaAgudaSprint": 0,
+     "cargaCronicaSprint": 0,
+     "serie": {
+      "pl": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       208,
+       0,
+       425,
+       0,
+       473,
+       0,
+       232,
+       0,
+       0,
+       317,
+       356,
+       0,
+       224,
+       449,
+       248,
+       0,
+       0,
+       278
+      ],
+      "aguda": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       30,
+       30,
+       90,
+       90,
+       158,
+       158,
+       191,
+       161,
+       161,
+       146,
+       197,
+       129,
+       161,
+       192,
+       228,
+       228,
+       182,
+       171
+      ],
+      "cronica": [
+       73,
+       57,
+       57,
+       41,
+       41,
+       41,
+       41,
+       15,
+       0,
+       0,
+       7,
+       7,
+       23,
+       23,
+       40,
+       40,
+       48,
+       48,
+       48,
+       59,
+       72,
+       72,
+       80,
+       96,
+       105,
+       105,
+       105,
+       115
+      ],
+      "acwr": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       4.29,
+       4.29,
+       3.91,
+       3.91,
+       3.95,
+       3.95,
+       3.98,
+       3.35,
+       3.35,
+       2.47,
+       2.74,
+       1.79,
+       2.01,
+       2.0,
+       2.17,
+       2.17,
+       1.73,
+       1.49
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 21,
+     "jugador": "Bover, R.",
+     "grupo": "M",
+     "acwr": 0.78,
+     "cargaAguda": 287.3,
+     "cargaCronica": 368.5,
+     "plS94": 432,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.76,
+     "cargaAgudaHsr": 135.1,
+     "cargaCronicaHsr": 177.5,
+     "acwrSprint": 0.71,
+     "cargaAgudaSprint": 2,
+     "cargaCronicaSprint": 2.8,
+     "serie": {
+      "pl": [
+       378,
+       646,
+       338,
+       298,
+       795,
+       262,
+       0,
+       528,
+       732,
+       341,
+       293,
+       747,
+       253,
+       0,
+       478,
+       646,
+       326,
+       268,
+       700,
+       0,
+       277,
+       602,
+       317,
+       307,
+       353,
+       0,
+       0,
+       432
+      ],
+      "aguda": [
+       253,
+       338,
+       353,
+       359,
+       351,
+       388,
+       388,
+       410,
+       422,
+       422,
+       422,
+       415,
+       413,
+       413,
+       406,
+       394,
+       392,
+       388,
+       382,
+       345,
+       385,
+       403,
+       356,
+       353,
+       365,
+       265,
+       265,
+       287
+      ],
+      "cronica": [
+       354,
+       356,
+       357,
+       357,
+       379,
+       376,
+       376,
+       373,
+       372,
+       377,
+       376,
+       367,
+       368,
+       368,
+       364,
+       369,
+       372,
+       371,
+       368,
+       359,
+       361,
+       368,
+       377,
+       380,
+       383,
+       353,
+       353,
+       368
+      ],
+      "acwr": [
+       0.71,
+       0.95,
+       0.99,
+       1.01,
+       0.93,
+       1.03,
+       1.03,
+       1.1,
+       1.13,
+       1.12,
+       1.12,
+       1.13,
+       1.12,
+       1.12,
+       1.12,
+       1.07,
+       1.05,
+       1.05,
+       1.04,
+       0.96,
+       1.07,
+       1.1,
+       0.94,
+       0.93,
+       0.95,
+       0.75,
+       0.75,
+       0.78
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 22,
+     "jugador": "Soler, M.",
+     "grupo": "M",
+     "acwr": 0.85,
+     "cargaAguda": 351.1,
+     "cargaCronica": 414.2,
+     "plS94": 543,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.88,
+     "cargaAgudaHsr": 139.7,
+     "cargaCronicaHsr": 158.9,
+     "acwrSprint": 0.76,
+     "cargaAgudaSprint": 1.9,
+     "cargaCronicaSprint": 2.4,
+     "serie": {
+      "pl": [
+       425,
+       745,
+       315,
+       337,
+       691,
+       478,
+       0,
+       608,
+       852,
+       331,
+       356,
+       303,
+       670,
+       0,
+       556,
+       825,
+       357,
+       287,
+       137,
+       268,
+       464,
+       744,
+       360,
+       334,
+       43,
+       0,
+       0,
+       543
+      ],
+      "aguda": [
+       420,
+       399,
+       406,
+       415,
+       359,
+       427,
+       427,
+       453,
+       469,
+       471,
+       474,
+       418,
+       446,
+       446,
+       438,
+       434,
+       438,
+       428,
+       405,
+       347,
+       413,
+       440,
+       374,
+       371,
+       336,
+       316,
+       278,
+       351
+      ],
+      "cronica": [
+       427,
+       427,
+       426,
+       428,
+       410,
+       427,
+       427,
+       426,
+       425,
+       429,
+       430,
+       408,
+       432,
+       432,
+       431,
+       440,
+       443,
+       442,
+       430,
+       418,
+       425,
+       438,
+       419,
+       421,
+       413,
+       374,
+       374,
+       414
+      ],
+      "acwr": [
+       0.98,
+       0.93,
+       0.95,
+       0.97,
+       0.88,
+       1.0,
+       1.0,
+       1.06,
+       1.1,
+       1.1,
+       1.1,
+       1.02,
+       1.03,
+       1.03,
+       1.02,
+       0.99,
+       0.99,
+       0.97,
+       0.94,
+       0.83,
+       0.97,
+       1.0,
+       0.89,
+       0.88,
+       0.81,
+       0.84,
+       0.74,
+       0.85
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 23,
+     "jugador": "Bah, A.",
+     "grupo": "D",
+     "acwr": 0.85,
+     "cargaAguda": 308.9,
+     "cargaCronica": 361.2,
+     "plS94": 459,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.7,
+     "cargaAgudaHsr": 132.9,
+     "cargaCronicaHsr": 190.8,
+     "acwrSprint": 0.63,
+     "cargaAgudaSprint": 2.4,
+     "cargaCronicaSprint": 3.9,
+     "serie": {
+      "pl": [
+       342,
+       554,
+       319,
+       275,
+       669,
+       274,
+       0,
+       516,
+       590,
+       272,
+       273,
+       842,
+       263,
+       0,
+       492,
+       614,
+       242,
+       234,
+       882,
+       0,
+       300,
+       574,
+       260,
+       295,
+       574,
+       0,
+       0,
+       459
+      ],
+      "aguda": [
+       250,
+       319,
+       332,
+       341,
+       308,
+       348,
+       348,
+       372,
+       378,
+       371,
+       371,
+       395,
+       394,
+       394,
+       390,
+       394,
+       389,
+       384,
+       390,
+       352,
+       395,
+       407,
+       356,
+       364,
+       412,
+       286,
+       286,
+       309
+      ],
+      "cronica": [
+       318,
+       318,
+       320,
+       320,
+       344,
+       339,
+       339,
+       339,
+       342,
+       343,
+       343,
+       357,
+       350,
+       350,
+       351,
+       355,
+       355,
+       353,
+       354,
+       346,
+       348,
+       355,
+       362,
+       364,
+       377,
+       345,
+       345,
+       361
+      ],
+      "acwr": [
+       0.79,
+       1.0,
+       1.04,
+       1.07,
+       0.9,
+       1.03,
+       1.03,
+       1.1,
+       1.11,
+       1.08,
+       1.08,
+       1.11,
+       1.13,
+       1.13,
+       1.11,
+       1.11,
+       1.1,
+       1.09,
+       1.1,
+       1.02,
+       1.14,
+       1.15,
+       0.98,
+       1.0,
+       1.09,
+       0.83,
+       0.83,
+       0.85
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 24,
+     "jugador": "Llinares, I.",
+     "grupo": "M",
+     "acwr": 0.89,
+     "cargaAguda": 360.4,
+     "cargaCronica": 405.8,
+     "plS94": 518,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.79,
+     "cargaAgudaHsr": 165.9,
+     "cargaCronicaHsr": 209.1,
+     "acwrSprint": 0.75,
+     "cargaAgudaSprint": 2.9,
+     "cargaCronicaSprint": 3.8,
+     "serie": {
+      "pl": [
+       432,
+       677,
+       358,
+       305,
+       446,
+       558,
+       0,
+       535,
+       750,
+       329,
+       310,
+       770,
+       297,
+       0,
+       605,
+       755,
+       380,
+       281,
+       795,
+       0,
+       257,
+       652,
+       300,
+       316,
+       737,
+       0,
+       0,
+       518
+      ],
+      "aguda": [
+       194,
+       281,
+       294,
+       299,
+       317,
+       397,
+       397,
+       411,
+       422,
+       418,
+       418,
+       465,
+       427,
+       427,
+       437,
+       438,
+       445,
+       441,
+       445,
+       402,
+       439,
+       446,
+       381,
+       372,
+       437,
+       323,
+       323,
+       360
+      ],
+      "cronica": [
+       347,
+       347,
+       347,
+       346,
+       350,
+       356,
+       356,
+       353,
+       351,
+       355,
+       354,
+       362,
+       355,
+       355,
+       359,
+       367,
+       369,
+       367,
+       371,
+       363,
+       363,
+       372,
+       380,
+       382,
+       399,
+       387,
+       387,
+       406
+      ],
+      "acwr": [
+       0.56,
+       0.81,
+       0.85,
+       0.86,
+       0.91,
+       1.12,
+       1.12,
+       1.16,
+       1.2,
+       1.18,
+       1.18,
+       1.28,
+       1.2,
+       1.2,
+       1.22,
+       1.19,
+       1.21,
+       1.2,
+       1.2,
+       1.11,
+       1.21,
+       1.2,
+       1.0,
+       0.97,
+       1.1,
+       0.83,
+       0.83,
+       0.89
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
+      ]
+     }
+    },
+    {
+     "dorsal": 26,
+     "jugador": "Fontanet, B.",
+     "grupo": "D",
+     "acwr": 0.95,
+     "cargaAguda": 300.9,
+     "cargaCronica": 315.1,
+     "plS94": 401,
+     "plS95": null,
+     "plS96": null,
+     "plS97": null,
+     "plS98": null,
+     "plJ14": null,
+     "acwrHsr": 0.71,
+     "cargaAgudaHsr": 92.1,
+     "cargaCronicaHsr": 130.2,
+     "acwrSprint": 0.59,
+     "cargaAgudaSprint": 1.6,
+     "cargaCronicaSprint": 2.6,
+     "serie": {
+      "pl": [
+       321,
+       520,
+       313,
+       263,
+       725,
+       286,
+       0,
+       492,
+       625,
+       0,
+       248,
+       0,
+       538,
+       0,
+       521,
+       598,
+       226,
+       635,
+       0,
+       0,
+       405,
+       486,
+       261,
+       254,
+       0,
+       704,
+       0,
+       401
+      ],
+      "aguda": [
+       135,
+       199,
+       206,
+       209,
+       306,
+       347,
+       347,
+       371,
+       386,
+       342,
+       339,
+       236,
+       272,
+       272,
+       276,
+       272,
+       304,
+       360,
+       360,
+       283,
+       341,
+       336,
+       288,
+       292,
+       201,
+       301,
+       301,
+       301
+      ],
+      "cronica": [
+       248,
+       267,
+       270,
+       268,
+       266,
+       269,
+       269,
+       268,
+       268,
+       260,
+       259,
+       259,
+       278,
+       278,
+       280,
+       285,
+       293,
+       304,
+       279,
+       270,
+       276,
+       279,
+       286,
+       286,
+       277,
+       301,
+       301,
+       315
+      ],
+      "acwr": [
+       0.54,
+       0.75,
+       0.76,
+       0.78,
+       1.15,
+       1.29,
+       1.29,
+       1.38,
+       1.44,
+       1.32,
+       1.31,
+       0.91,
+       0.98,
+       0.98,
+       0.99,
+       0.95,
+       1.04,
+       1.18,
+       1.29,
+       1.05,
+       1.24,
+       1.2,
+       1.01,
+       1.02,
+       0.73,
+       1.0,
+       1.0,
+       0.95
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "S94"
       ]
      }
     }
    ],
    "teamAvg": {
-    "acwr": 1.05,
-    "cargaAguda": 375.5,
-    "cargaCronica": 362.1,
+    "acwr": 0.86,
+    "cargaAguda": 308.4,
+    "cargaCronica": 361.5,
     "plS94": null,
     "plS95": null,
     "plS96": null,
     "plS97": null,
     "plS98": null,
     "plJ14": null,
-    "acwrHsr": 1.27,
-    "cargaAgudaHsr": 185.3,
-    "cargaCronicaHsr": 161.5,
-    "acwrSprint": 1.12,
-    "cargaAgudaSprint": 3.5,
-    "cargaCronicaSprint": 3.1
+    "acwrHsr": 0.91,
+    "cargaAgudaHsr": 120,
+    "cargaCronicaHsr": 156.8,
+    "acwrSprint": 0.64,
+    "cargaAgudaSprint": 2,
+    "cargaCronicaSprint": 3
    },
-   "nota": "Carga aguda = Σ métrica de los últimos 7 días naturales ÷ 7 · Carga crónica = Σ últimos 28 días ÷ 28 · ACWR = aguda ÷ crónica (sobre totales sin redondear). Los días sin sesión cuentan como 0. La media del equipo excluye a jugadores con ACWR = 0,00 (normalmente lesión/baja prolongada). Microciclo 21 EN CURSO (fecha de cálculo 28/11/2026). LEYENDA ACWR: AZUL < 0,80 (infracarga) · VERDE 0,80-1,30 (zona óptima) · AMARILLO 1,31-1,50 (precaución) · ROJO > 1,50 (riesgo de sobrecarga).",
+   "nota": "Carga aguda = Σ métrica de los últimos 7 días naturales ÷ 7 · Carga crónica = Σ últimos 28 días ÷ 28 · ACWR = aguda ÷ crónica (sobre totales sin redondear). Los días sin sesión cuentan como 0. La media del equipo excluye a jugadores con ACWR = 0,00 (normalmente lesión/baja prolongada). Microciclo 21 EN CURSO (fecha de cálculo 01/12/2026). LEYENDA ACWR: AZUL < 0,80 (infracarga) · VERDE 0,80-1,30 (zona óptima) · AMARILLO 1,31-1,50 (precaución) · ROJO > 1,50 (riesgo de sobrecarga).",
    "serieDias": [
-    "2026-11-01",
-    "2026-11-02",
-    "2026-11-03",
     "2026-11-04",
     "2026-11-05",
     "2026-11-06",
@@ -216900,13 +216905,13 @@ window.GPS_DATA_ALL = {
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01"
    ],
    "serieTeam": {
     "pl": [
-     653,
-     0,
-     399,
      400,
      615,
      336,
@@ -216931,12 +216936,12 @@ window.GPS_DATA_ALL = {
      621,
      308,
      325,
-     554
+     554,
+     704,
+     0,
+     475
     ],
     "aguda": [
-     374,
-     320,
-     286,
      286,
      298,
      306,
@@ -216961,12 +216966,12 @@ window.GPS_DATA_ALL = {
      391,
      334,
      334,
-     376
+     359,
+     293,
+     289,
+     308
     ],
     "cronica": [
-     347,
-     336,
-     337,
      334,
      335,
      337,
@@ -216991,12 +216996,12 @@ window.GPS_DATA_ALL = {
      360,
      351,
      352,
+     358,
+     343,
+     343,
      362
     ],
     "acwr": [
-     1.08,
-     0.95,
-     0.85,
      0.86,
      0.89,
      0.91,
@@ -217021,7 +217026,10 @@ window.GPS_DATA_ALL = {
      1.09,
      0.95,
      0.95,
-     1.05
+     1.0,
+     0.85,
+     0.84,
+     0.86
     ],
     "ses": [
      "",
@@ -217051,7 +217059,7 @@ window.GPS_DATA_ALL = {
      "",
      "",
      "",
-     ""
+     "S94"
     ]
    }
   }
