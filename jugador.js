@@ -850,6 +850,11 @@
         var s = m.partidos[k];
         if (/^(J|COPA)\d+$/.test(k) && isCompleted(s)) out.push({ key: k, mk: mk, s: s });
       });
+      // partidos con el juvenil/filial (hojas Extra que cuentan para su REF): solo los ve quien jugó
+      Object.keys(m.extras || {}).forEach(function (k) {
+        var s = m.extras[k];
+        if ((s.partidoFilial || []).indexOf(DORSAL) >= 0) out.push({ key: k, mk: mk, s: s, filial: true });
+      });
     });
     return out.sort(function (a, b) { return a.s.date < b.s.date ? 1 : -1; });
   }
@@ -867,7 +872,7 @@
 
   function screenPartido() {
     var ms = ligaMatches();
-    if (!ms.length) return '<div class="card"><p class="muted">Aún no hay partidos de Liga con datos.</p></div>';
+    if (!ms.length) return '<div class="card"><p class="muted">Aún no hay partidos con datos.</p></div>';
     if (!state.partido || !ms.some(function (x) { return x.key === state.partido; })) state.partido = ms[0].key;
     state.pmet = state.pmet || "distancia";
     state.pmodo = state.pmodo || "total";
@@ -894,8 +899,8 @@
 
     var pills = '<div class="pills">' + ms.map(function (x) {
       return '<button class="pill is-match' + (x.key === state.partido ? " is-active" : "") + '" data-partido="' + x.key + '">' +
-        (x.key.indexOf("COPA") === 0 ? "Copa" : x.key) +
-        '<small>' + esc(("vs " + (x.s.rival || "")).slice(0, 14)) + '</small></button>';
+        (x.filial ? "Juvenil" : x.key.indexOf("COPA") === 0 ? "Copa" : x.key) +
+        '<small>' + esc((x.s.rival ? "vs " + x.s.rival : fdate(x.s.date)).slice(0, 14)) + '</small></button>';
     }).join("") + '</div>';
 
     var jug = (s.players || []).filter(function (p) { return p.distancia && p.distancia.real != null; }).map(function (p) {
@@ -963,11 +968,12 @@
     if (fuera) notaModo += 'Fuera quien jugó menos de ' + MINMIN + '′ (' + fuera + '). ';
 
     return pills +
-      '<div class="card pm-card"><div class="card__title">' + (cur.key.indexOf("COPA") === 0 ? "Copa" : "Partido " + esc(cur.key)) +
-      ' <span class="count">vs ' + esc(s.rival || "—") + ' · ' + esc(fdate(s.date)) + '</span></div>' +
+      '<div class="card pm-card"><div class="card__title">' + (cur.filial ? "Partido con el juvenil" : cur.key.indexOf("COPA") === 0 ? "Copa" : "Partido " + esc(cur.key)) +
+      ' <span class="count">' + (s.rival ? 'vs ' + esc(s.rival) + ' · ' : '') + esc(fdate(s.date)) + '</span></div>' +
+      (cur.filial ? '<div class="muted" style="margin-bottom:8px">Partido con el juvenil: solo tus datos (cuenta para tu referencia de partido y tu carga).</div>' : '') +
       (s.estimado ? '<div class="alert alert--info" style="margin-bottom:8px">' + iconWarn() + '<div><b>Datos estimados.</b> No hay GPS real de este partido.</div></div>' : '') +
       chips + modos +
-      '<div class="pm-sub">' + esc(met.label) + ' · ' + esc(unidad) + ' · media equipo <b>' + fv(media, met.key) + '</b> (línea vertical)</div>' +
+      '<div class="pm-sub">' + esc(met.label) + ' · ' + esc(unidad) + (cur.filial ? '' : ' · media equipo <b>' + fv(media, met.key) + '</b> (línea vertical)') + '</div>' +
       '<div class="pm-rank">' + (rank || '<p class="muted">Sin datos.</p>') + '</div>' +
       '</div>' +
       '<div class="card pm-card"><div class="card__title">Todos los datos <span class="count">' +

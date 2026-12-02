@@ -414,6 +414,32 @@ def parse_extra(ws):
                players=players, soloJugadores=[p["dorsal"] for p in players])
 
 
+_PARTIDOS_REF = None
+
+
+def marcar_partido_filial(key, ex):
+    """Un Extra que cuenta como partido para la REF de alguno de sus jugadores (partido con el
+    juvenil/filial, `procesar --extra --ref-duracion`) sale también en la pestaña Partidos de
+    ese jugador: partidoFilial = [dorsales] + rival sacado del título."""
+    global _PARTIDOS_REF
+    if _PARTIDOS_REF is None:
+        try:
+            with open(os.path.join(GPS_DIR, "ref_componentes.json"), encoding="utf-8") as f:
+                comp = json.load(f)
+            _PARTIDOS_REF = {int(d): set((v.get("partidos") or {}).keys()) for d, v in comp.items()}
+        except (OSError, ValueError):
+            _PARTIDOS_REF = {}
+    dors = [d for d in ex.get("soloJugadores", []) if key in _PARTIDOS_REF.get(d, ())]
+    if not dors:
+        return
+    t = ex.get("titulo", "").split("—", 1)[-1].strip()
+    t = re.sub(r"^(partido\s+)?(juvenil|juv)\.?\s*(vs\.?\s*)?", "", t, flags=re.I).strip()
+    if re.fullmatch(r"\d*", t):
+        t = ""
+    ex["partidoFilial"] = dors
+    ex["rival"] = t.title() if t.isupper() else t
+
+
 def parse_acumulado(ws):
     hi, hdr = header_row(ws)
     prows, media = player_rows(ws, hi)
@@ -512,6 +538,7 @@ def load_microcycle(path):
         if not re.match(r"(S\d+|PT\d+|J\d+|COPA\d+)\w*$", key):
             if key.lower().startswith("extra"):
                 extras[key] = parse_extra(wb[name])
+                marcar_partido_filial(key, extras[key])
             continue
         a1 = str(wb[name].cell(1, 1).value or "").upper()
         # hoja de partido: PTx_GPS (pretemporada) o Jx_GPS (liga); A1 empieza por "PARTIDO"
