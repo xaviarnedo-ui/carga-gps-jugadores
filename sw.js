@@ -1,5 +1,5 @@
 /* Service worker — cache básico para uso offline en el campo + notificaciones push. */
-var CACHE = "carga-gps-v81";
+var CACHE = "carga-gps-v82";
 var ASSETS = [
   "./",
   "./index.html",
@@ -8,7 +8,7 @@ var ASSETS = [
   "./styles.css?v=57",
   "./app.js?v=65",
   "./reglas.js?v=2",
-  "./jugador.js?v=65",
+  "./jugador.js?v=66",
   "./data.js?v=53",
   "./manifest.json",
   "./manifest.jugador.json",

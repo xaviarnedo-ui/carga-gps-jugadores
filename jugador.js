@@ -856,6 +856,14 @@
         if ((s.partidoFilial || []).indexOf(DORSAL) >= 0) out.push({ key: k, mk: mk, s: s, filial: true });
       });
     });
+    // quien juega con el juvenil ve solo los partidos que jugó (Liga + juvenil); el resto, todos los de Liga
+    if (out.some(function (x) { return x.filial; })) {
+      out = out.filter(function (x) {
+        return x.filial || (x.s.players || []).some(function (p) {
+          return p.dorsal === DORSAL && p.distancia && p.distancia.real != null;
+        });
+      });
+    }
     return out.sort(function (a, b) { return a.s.date < b.s.date ? 1 : -1; });
   }
   function minutos(d) {
