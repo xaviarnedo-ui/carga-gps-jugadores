@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-02 12:37",
+  "generado": "2026-12-02 12:44",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-21)"
  },
  "refPartido": {
@@ -106929,7 +106929,11 @@ window.GPS_DATA_ALL = {
     ],
     "soloJugadores": [
      26
-    ]
+    ],
+    "partidoFilial": [
+     26
+    ],
+    "rival": "La Salle"
    }
   },
   "cargasObjetivo": {
@@ -127654,7 +127658,11 @@ window.GPS_DATA_ALL = {
     ],
     "soloJugadores": [
      26
-    ]
+    ],
+    "partidoFilial": [
+     26
+    ],
+    "rival": ""
    },
    "Extra_11-10": {
     "date": "2026-10-11",
@@ -127702,7 +127710,11 @@ window.GPS_DATA_ALL = {
     ],
     "soloJugadores": [
      26
-    ]
+    ],
+    "partidoFilial": [
+     26
+    ],
+    "rival": "Playas de Calvià"
    }
   },
   "cargasObjetivo": {
@@ -148346,7 +148358,11 @@ window.GPS_DATA_ALL = {
     ],
     "soloJugadores": [
      26
-    ]
+    ],
+    "partidoFilial": [
+     26
+    ],
+    "rival": "Palma"
    }
   },
   "cargasObjetivo": {
@@ -169748,7 +169764,11 @@ window.GPS_DATA_ALL = {
     ],
     "soloJugadores": [
      26
-    ]
+    ],
+    "partidoFilial": [
+     26
+    ],
+    "rival": "Andratx"
    }
   },
   "cargasObjetivo": {
@@ -191132,7 +191152,11 @@ window.GPS_DATA_ALL = {
     ],
     "soloJugadores": [
      26
-    ]
+    ],
+    "partidoFilial": [
+     26
+    ],
+    "rival": "Penya Deportiva"
    }
   },
   "cargasObjetivo": {
@@ -201192,7 +201216,11 @@ window.GPS_DATA_ALL = {
     ],
     "soloJugadores": [
      26
-    ]
+    ],
+    "partidoFilial": [
+     26
+    ],
+    "rival": "Manacor"
    }
   },
   "cargasObjetivo": {
