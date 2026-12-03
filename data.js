@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-03 12:51",
+  "generado": "2026-12-03 12:53",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-21)"
  },
  "refPartido": {
@@ -164,7 +164,7 @@ window.GPS_DATA_ALL = {
       "velMax": null
      }
     },
-    "dispo": "rehab",
+    "dispo": "ok",
     "primeraFecha": "2026-09-03"
    },
    {
@@ -4071,7 +4071,7 @@ window.GPS_DATA_ALL = {
    "dorsal": 3,
    "tipo": "Esguince grado I",
    "baja": "2026-11-25",
-   "alta": null,
+   "alta": "2026-12-03",
    "nota": "",
    "jugador": "Espiñeiro, A."
   },
@@ -208454,40 +208454,38 @@ window.GPS_DATA_ALL = {
       "jugador": "Espiñeiro, A.",
       "grupo": "D",
       "distancia": {
-       "obj": null,
+       "obj": 7009.1,
        "real": 7210,
-       "dif": null
+       "dif": 200.9
       },
       "hmld": {
-       "obj": null,
+       "obj": 1096.9,
        "real": 1113,
-       "dif": null
+       "dif": 16.1
       },
       "hsr": {
-       "obj": null,
+       "obj": 393.9,
        "real": 446,
-       "dif": null
+       "dif": 52.1
       },
       "sprint": {
-       "obj": null,
+       "obj": 8.8,
        "real": 11,
-       "dif": null
+       "dif": 2.2
       },
       "acc": {
-       "obj": null,
+       "obj": 16.8,
        "real": 21,
-       "dif": null
+       "dif": 4.2
       },
       "dec": {
-       "obj": null,
+       "obj": 21.6,
        "real": 30,
-       "dif": null
+       "dif": 8.4
       },
       "velMax": 29.12,
       "playerLoad": 676,
-      "duracion": "86.2",
-      "distSprint": 174,
-      "estado": "rehab"
+      "duracion": "86.2"
      },
      {
       "dorsal": 4,
@@ -209218,19 +209216,19 @@ window.GPS_DATA_ALL = {
     ],
     "teamAvg": {
      "distancia": {
-      "obj": 7592.9,
-      "real": 7367.6,
-      "dif": -225.3
+      "obj": 7562.1,
+      "real": 7359.3,
+      "dif": -202.8
      },
      "hmld": {
-      "obj": 1248,
-      "real": 1280.5,
-      "dif": 32.5
+      "obj": 1240,
+      "real": 1271.7,
+      "dif": 31.7
      },
      "hsr": {
-      "obj": 423,
-      "real": 545.3,
-      "dif": 122.3
+      "obj": 421.4,
+      "real": 540.1,
+      "dif": 118.7
      },
      "sprint": {
       "obj": 8.6,
@@ -209238,19 +209236,19 @@ window.GPS_DATA_ALL = {
       "dif": 2.6
      },
      "acc": {
-      "obj": 19.7,
-      "real": 19.1,
-      "dif": -0.6
+      "obj": 19.5,
+      "real": 19.2,
+      "dif": -0.3
      },
      "dec": {
-      "obj": 25.5,
-      "real": 24.5,
-      "dif": -1
+      "obj": 25.3,
+      "real": 24.8,
+      "dif": -0.5
      },
-     "velMax": 30.05,
-     "playerLoad": 711.6
+     "velMax": 30,
+     "playerLoad": 709.7
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Espiñeiro, A. · Andone, F. · Bejarano, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Andone, F. · Bejarano, A."
    },
    "S97": {
     "date": "2026-12-04",
@@ -209302,12 +209300,36 @@ window.GPS_DATA_ALL = {
       "dorsal": 3,
       "jugador": "Espiñeiro, A.",
       "grupo": "D",
-      "distancia": null,
-      "hmld": null,
-      "hsr": null,
-      "sprint": null,
-      "acc": null,
-      "dec": null,
+      "distancia": {
+       "obj": 2433.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 204.8,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 83.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 2.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.2,
+       "real": null,
+       "dif": null
+      },
       "velMax": null,
       "playerLoad": null,
       "duracion": null,
@@ -210009,17 +210031,17 @@ window.GPS_DATA_ALL = {
     ],
     "teamAvg": {
      "distancia": {
-      "obj": 2636.4,
+      "obj": 2625.8,
       "real": null,
       "dif": null
      },
      "hmld": {
-      "obj": 233,
+      "obj": 231.5,
       "real": null,
       "dif": null
      },
      "hsr": {
-      "obj": 89.6,
+      "obj": 89.2,
       "real": null,
       "dif": null
      },
@@ -210029,19 +210051,19 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "acc": {
-      "obj": 3.4,
+      "obj": 3.3,
       "real": null,
       "dif": null
      },
      "dec": {
-      "obj": 2.6,
+      "obj": 2.5,
       "real": null,
       "dif": null
      },
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Espiñeiro, A. · Andone, F. · Bejarano, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Andone, F. · Bejarano, A."
    },
    "S98": {
     "date": "2026-12-05",
@@ -210089,12 +210111,32 @@ window.GPS_DATA_ALL = {
       "dorsal": 3,
       "jugador": "Espiñeiro, A.",
       "grupo": "D",
-      "distancia": null,
-      "hmld": null,
-      "hsr": null,
+      "distancia": {
+       "obj": 2725.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 292.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 37.1,
+       "real": null,
+       "dif": null
+      },
       "sprint": null,
-      "acc": null,
-      "dec": null,
+      "acc": {
+       "obj": 9.1,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 9,
+       "real": null,
+       "dif": null
+      },
       "velMax": null,
       "playerLoad": null,
       "duracion": null,
@@ -210728,17 +210770,17 @@ window.GPS_DATA_ALL = {
     ],
     "teamAvg": {
      "distancia": {
-      "obj": 2952.8,
+      "obj": 2940.8,
       "real": null,
       "dif": null
      },
      "hmld": {
-      "obj": 332.8,
+      "obj": 330.7,
       "real": null,
       "dif": null
      },
      "hsr": {
-      "obj": 39.8,
+      "obj": 39.7,
       "real": null,
       "dif": null
      },
@@ -210748,7 +210790,7 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "acc": {
-      "obj": 10.7,
+      "obj": 10.6,
       "real": null,
       "dif": null
      },
@@ -210760,7 +210802,7 @@ window.GPS_DATA_ALL = {
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Espiñeiro, A. · Andone, F. · Bejarano, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Andone, F. · Bejarano, A."
    }
   },
   "partidos": {
@@ -211678,40 +211720,40 @@ window.GPS_DATA_ALL = {
      "jugador": "Espiñeiro, A.",
      "grupo": "D",
      "distancia": {
-      "obj": null,
-      "real": 14525,
-      "dif": null,
-      "objFecha": null
+      "obj": 12168.5,
+      "real": 7210,
+      "dif": -4958.5,
+      "objFecha": 7009.1
      },
      "hmld": {
-      "obj": null,
-      "real": 2160,
-      "dif": null,
-      "objFecha": null
+      "obj": 1594.2,
+      "real": 1113,
+      "dif": -481.2,
+      "objFecha": 1096.9
      },
      "hsr": {
-      "obj": null,
-      "real": 644,
-      "dif": null,
-      "objFecha": null
+      "obj": 514.4,
+      "real": 446,
+      "dif": -68.4,
+      "objFecha": 393.9
      },
      "sprint": {
-      "obj": null,
-      "real": 13,
-      "dif": null,
-      "objFecha": null
+      "obj": 9.3,
+      "real": 11,
+      "dif": 1.7,
+      "objFecha": 8.8
      },
      "acc": {
-      "obj": null,
-      "real": 50,
-      "dif": null,
-      "objFecha": null
+      "obj": 28.8,
+      "real": 21,
+      "dif": -7.8,
+      "objFecha": 16.8
      },
      "dec": {
-      "obj": null,
-      "real": 82,
-      "dif": null,
-      "objFecha": null
+      "obj": 32.8,
+      "real": 30,
+      "dif": -2.8,
+      "objFecha": 21.6
      }
     },
     {
@@ -212496,40 +212538,40 @@ window.GPS_DATA_ALL = {
    ],
    "teamAvg": {
     "distancia": {
-     "obj": 23571.7,
-     "real": 17445.2,
-     "dif": -6126.5,
-     "objFecha": 17982.5
+     "obj": 22971.6,
+     "real": 16906.5,
+     "dif": -6065.1,
+     "objFecha": 17405.0
     },
     "hmld": {
-     "obj": 3211.5,
-     "real": 2653.2,
-     "dif": -558.3,
-     "objFecha": 2645.8
+     "obj": 3126.4,
+     "real": 2572.2,
+     "dif": -554.2,
+     "objFecha": 2564.3
     },
     "hsr": {
-     "obj": 817.4,
-     "real": 843.9,
-     "dif": 26.5,
-     "objFecha": 688.0
+     "obj": 801.5,
+     "real": 823.0,
+     "dif": 21.5,
+     "objFecha": 672.5
     },
     "sprint": {
-     "obj": 10.8,
-     "real": 14.4,
-     "dif": 3.6,
-     "objFecha": 10.3
+     "obj": 10.7,
+     "real": 14.2,
+     "dif": 3.5,
+     "objFecha": 10.2
     },
     "acc": {
-     "obj": 63.8,
-     "real": 45.1,
-     "dif": -18.7,
-     "objFecha": 49.7
+     "obj": 61.9,
+     "real": 43.8,
+     "dif": -18.1,
+     "objFecha": 48.0
     },
     "dec": {
-     "obj": 79,
-     "real": 62.3,
-     "dif": -16.7,
-     "objFecha": 65.8
+     "obj": 76.6,
+     "real": 60.6,
+     "dif": -16.0,
+     "objFecha": 63.5
     }
    },
    "nota": "Objetivo acumulado de las sesiones de entrenamiento de la semana (sin partido)."
@@ -212576,34 +212618,34 @@ window.GPS_DATA_ALL = {
      "jugador": "Espiñeiro, A.",
      "grupo": "D",
      "distancia": {
-      "obj": null,
-      "real": 14525,
-      "dif": null
+      "obj": 12168.5,
+      "real": 7210,
+      "dif": -4958.5
      },
      "hmld": {
-      "obj": null,
-      "real": 2160,
-      "dif": null
+      "obj": 1594.2,
+      "real": 1113,
+      "dif": -481.2
      },
      "hsr": {
-      "obj": null,
-      "real": 644,
-      "dif": null
+      "obj": 514.4,
+      "real": 446,
+      "dif": -68.4
      },
      "sprint": {
-      "obj": null,
-      "real": 13,
-      "dif": null
+      "obj": 9.3,
+      "real": 11,
+      "dif": 1.7
      },
      "acc": {
-      "obj": null,
-      "real": 50,
-      "dif": null
+      "obj": 28.8,
+      "real": 21,
+      "dif": -7.8
      },
      "dec": {
-      "obj": null,
-      "real": 82,
-      "dif": null
+      "obj": 32.8,
+      "real": 30,
+      "dif": -2.8
      }
     },
     {
@@ -213274,34 +213316,34 @@ window.GPS_DATA_ALL = {
    ],
    "teamAvg": {
     "distancia": {
-     "obj": 23571.7,
-     "real": 17445.2,
-     "dif": -6126.5
+     "obj": 22971.6,
+     "real": 16906.5,
+     "dif": -6065.1
     },
     "hmld": {
-     "obj": 3211.5,
-     "real": 2653.2,
-     "dif": -558.3
+     "obj": 3126.4,
+     "real": 2572.2,
+     "dif": -554.2
     },
     "hsr": {
-     "obj": 817.4,
-     "real": 843.9,
-     "dif": 26.5
+     "obj": 801.5,
+     "real": 823,
+     "dif": 21.5
     },
     "sprint": {
-     "obj": 10.8,
-     "real": 14.4,
-     "dif": 3.6
+     "obj": 10.7,
+     "real": 14.2,
+     "dif": 3.5
     },
     "acc": {
-     "obj": 63.8,
-     "real": 45.1,
-     "dif": -18.7
+     "obj": 61.9,
+     "real": 43.8,
+     "dif": -18.1
     },
     "dec": {
-     "obj": 79,
-     "real": 62.3,
-     "dif": -16.7
+     "obj": 76.6,
+     "real": 60.6,
+     "dif": -16
     }
    },
    "nota": "Acumulado de toda la semana: sesiones de entrenamiento + partido(s). Objetivo de la semana completa de Microciclo 21 (Martes MD-5 + Miércoles MD-4 + Jueves MD-3 + Viernes MD-2 + Sábado MD-1). Acumulado (Real) pendiente de cargar sesión a sesión."
