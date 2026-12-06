@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-05 12:31",
+  "generado": "2026-12-06 20:05",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-21)"
  },
  "refPartido": {
