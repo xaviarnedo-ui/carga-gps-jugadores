@@ -367,10 +367,10 @@ function bucket(s){
   if(s.mc <= PRESEASON_MC) return "Pretemp.";
   const r=(s.role||"").toUpperCase();
   if(r.startsWith("MD+") || r.includes("+1")) return "MD+1";
-  if(r.startsWith("MD-")) return r;
+  if(r.startsWith("MD-")) return BUCKET_ORDER.includes(r) ? r : "Otras";   // un MD-x sin casilla no desaparece
   return "Otras";
 }
-const BUCKET_ORDER = ["MD+1","MD-4","MD-3","MD-2","MD-1","Partido","Otras","Pretemp."];
+const BUCKET_ORDER = ["MD+1","MD-5","MD-4","MD-3","MD-2","MD-1","Partido","Otras","Pretemp."];
 
 RAW.sessions.forEach((s,i)=>{ s.i=i; s.bucket=bucket(s); });
 const PLAYERS = RAW.players;
