@@ -4,8 +4,8 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-07 09:23",
-  "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-21)"
+  "generado": "2026-12-07 09:29",
+  "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-22)"
  },
  "refPartido": {
   "nota": "REF_PARTIDO = media ponderada por minutos jugados (desde 19/10; antes, media simple) de la pretemporada completa (PT1-PT3, PT5-PT9; PT4 anulado; días 'Modified' fuera) como UN dato de peso 1 y de cada partido de Liga con GPS real (J1 excluido, sin GPS), con peso = minutos jugados / duración del partido. Cada partido de Liga se extrapola con la fórmula de fatiga a su DURACIÓN REAL (minutos del jugador que más jugó, con descuento), no a 95' (desde 25/09; J2 y J3 recalculados). La media del equipo se calcula con toda la plantilla de campo. Vel. máx tomada del mejor registro de partido.",
@@ -4125,6 +4125,7 @@ window.GPS_DATA_ALL = {
   }
  },
  "microciclos": [
+  "M22",
   "M21",
   "M20",
   "M19",
@@ -206884,7 +206885,7 @@ window.GPS_DATA_ALL = {
    "temporada": "2026-27",
    "calculoISO": "2026-12-06",
    "calculoFecha": "06/12",
-   "estado": "activo",
+   "estado": "cerrado",
    "completo": true
   },
   "orden": [
@@ -217443,6 +217444,10261 @@ window.GPS_DATA_ALL = {
      "S97",
      "S98",
      "J14"
+    ]
+   }
+  }
+ },
+ "M22": {
+  "meta": {
+   "n": 22,
+   "titulo": "Microciclo 22",
+   "tipo": "B",
+   "semana": "MICROCICLO 22 (7-13 DIC)",
+   "temporada": "2026-27",
+   "calculoISO": "2026-12-06",
+   "calculoFecha": "06/12",
+   "estado": "activo",
+   "completo": false
+  },
+  "orden": [
+   {
+    "tipo": "sesion",
+    "key": "S99"
+   },
+   {
+    "tipo": "sesion",
+    "key": "S100"
+   },
+   {
+    "tipo": "sesion",
+    "key": "S101"
+   },
+   {
+    "tipo": "sesion",
+    "key": "S102"
+   },
+   {
+    "tipo": "sesion",
+    "key": "S103"
+   },
+   {
+    "tipo": "partido",
+    "key": "J15"
+   }
+  ],
+  "sesiones": {
+   "S99": {
+    "date": "2026-12-07",
+    "role": "MD+1",
+    "tipo": "B",
+    "nota": "Microciclo 22 — Tipo B, objetivo MD+1. Objetivo INDIVIDUAL: REF_PARTIDO propio de cada jugador × coeficiente +1 Titulares (jugó ≥60' en J14) o Suplentes (<60' o no jugó). Real pendiente de cargar. LEYENDA: VERDE = en zona (Distancia y HMLD ±10%, HSR/ACC/DEC ±20%, Sprints ±2) · AZUL = por debajo · NARANJA = por encima hasta el doble de la tolerancia · ROJO = más.",
+    "titulo": "SESIÓN S99 (Lunes 07/12/2026) — OBJETIVO vs REAL",
+    "players": [
+     {
+      "dorsal": 2,
+      "jugador": "Montcheu, F.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 6486.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1002.7,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 337.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 5.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 17.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 30.4,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 3,
+      "jugador": "Espiñeiro, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 6132.9,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 899.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 278,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 4.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 16.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 25.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 4,
+      "jugador": "Payeras, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 5988.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 730.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 156.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.2,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 13.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 14.1,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 5,
+      "jugador": "Martín, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2267.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 84.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 6,
+      "jugador": "Bonet, G.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2597.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 124.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 7,
+      "jugador": "Riera, N.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2510.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 119.7,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 8,
+      "jugador": "Cherta, J.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2516.9,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 117.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 9,
+      "jugador": "Caballero, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 2198.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 102.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 10,
+      "jugador": "Andone, F.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 11,
+      "jugador": "Martín, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 6941,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1289.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 440,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 6.9,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 22.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 31.8,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 14,
+      "jugador": "Hernández, P.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2344,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 97.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 16,
+      "jugador": "Anglada, H.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 6241.2,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 744.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 171.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 2.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 12.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 19.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 17,
+      "jugador": "Catalá, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 6719.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1097.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 350.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 4.9,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 30.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 30.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 18,
+      "jugador": "López, I.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2117.9,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 84.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 19,
+      "jugador": "Catalá, A.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 2476.5,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 121.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 20,
+      "jugador": "Bejarano, A.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 21,
+      "jugador": "Bover, R.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 7041.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1032.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 306.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 3.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 8.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 23.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 22,
+      "jugador": "Soler, M.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 6929.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 980.7,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 247.6,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 3.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 11.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 26.5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 23,
+      "jugador": "Bah, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2265.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 102.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 24,
+      "jugador": "Llinares, I.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 7030.9,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1319.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 433.1,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 5.8,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 29.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 46.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 26,
+      "jugador": "Fontanet, B.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 5679.6,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 563.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 129.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 2.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 12.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 15.5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     }
+    ],
+    "teamAvg": {
+     "distancia": {
+      "obj": 4551.9,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 558.7,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 285.1,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 3.9,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 17.4,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 26.3,
+      "real": null,
+      "dif": null
+     },
+     "velMax": null,
+     "playerLoad": null
+    },
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Andone, F."
+   },
+   "S100": {
+    "date": "2026-12-09",
+    "role": "MD-4",
+    "tipo": "B",
+    "nota": "Microciclo 22 — Tipo B, objetivo MD-4. Objetivo INDIVIDUAL: REF_PARTIDO propio de cada jugador × coeficiente MD-4 de Tipo B. Real pendiente de cargar. LEYENDA: VERDE = en zona (Distancia y HMLD ±10%, HSR/ACC/DEC ±20%, Sprints ±2) · AZUL = por debajo · NARANJA = por encima hasta el doble de la tolerancia · ROJO = más.",
+    "titulo": "SESIÓN S100 (Miércoles 09/12/2026) — OBJETIVO vs REAL",
+    "players": [
+     {
+      "dorsal": 2,
+      "jugador": "Montcheu, F.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 5147.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 782.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 140.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 20.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 31.3,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 3,
+      "jugador": "Espiñeiro, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 4867.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 702,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 115.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 20.4,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 25.9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 4,
+      "jugador": "Payeras, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 4753,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 569.8,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 65.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 16.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 14.5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 5,
+      "jugador": "Martín, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 5154.2,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 672.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 88.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.7,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 20.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 23,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 6,
+      "jugador": "Bonet, G.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 5903.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 997.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 128.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.8,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 30.7,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 36.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 7,
+      "jugador": "Riera, N.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 5706.2,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 957.3,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 183.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 27.7,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 33.8,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 8,
+      "jugador": "Cherta, J.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 5720.2,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 940.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 133.2,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 24.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 30.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 9,
+      "jugador": "Caballero, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 4996.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 817.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 142.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 27.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 35.9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 10,
+      "jugador": "Andone, F.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 11,
+      "jugador": "Martín, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 5508.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1006.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 183.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.7,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 27.5,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 32.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 14,
+      "jugador": "Hernández, P.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 5327.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 779.7,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 87.5,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.7,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 26.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 28.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 16,
+      "jugador": "Anglada, H.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 4953.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 581.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 71.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.6,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 14.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 20.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 17,
+      "jugador": "Catalá, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 5332.6,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 856.7,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 146.2,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.2,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 37.1,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 31,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 18,
+      "jugador": "López, I.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 4813.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 679.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 117.5,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 20.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 32.5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 19,
+      "jugador": "Catalá, A.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 5628.5,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 968.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 172.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 32.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 43.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 20,
+      "jugador": "Bejarano, A.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 21,
+      "jugador": "Bover, R.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 5588.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 806,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 127.6,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.9,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 9.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 24.3,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 22,
+      "jugador": "Soler, M.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 5499.5,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 765.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 103.2,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.8,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 13.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 27.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 23,
+      "jugador": "Bah, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 5148.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 820.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 120.6,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 30.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 41.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 24,
+      "jugador": "Llinares, I.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 5580.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1029.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 180.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 1.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 35.4,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 47.5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 26,
+      "jugador": "Fontanet, B.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 4507.6,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 439.8,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 54,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.6,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 15.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 16,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     }
+    ],
+    "teamAvg": {
+     "distancia": {
+      "obj": 5270.4,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 798.6,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 124.3,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 1,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 23.9,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 30.4,
+      "real": null,
+      "dif": null
+     },
+     "velMax": null,
+     "playerLoad": null
+    },
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Andone, F."
+   },
+   "S101": {
+    "date": "2026-12-10",
+    "role": "MD-3",
+    "tipo": "B",
+    "nota": "Microciclo 22 — Tipo B, objetivo MD-3. Objetivo INDIVIDUAL: REF_PARTIDO propio de cada jugador × coeficiente MD-3 de Tipo B. Real pendiente de cargar. LEYENDA: VERDE = en zona (Distancia y HMLD ±10%, HSR/ACC/DEC ±20%, Sprints ±2) · AZUL = por debajo · NARANJA = por encima hasta el doble de la tolerancia · ROJO = más.",
+    "titulo": "SESIÓN S101 (Jueves 10/12/2026) — OBJETIVO vs REAL",
+    "players": [
+     {
+      "dorsal": 2,
+      "jugador": "Montcheu, F.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 7412.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1222.8,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 478.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 10.9,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 17.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 26.1,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 3,
+      "jugador": "Espiñeiro, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 7009.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1096.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 393.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 8.8,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 16.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 21.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 4,
+      "jugador": "Payeras, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 6844.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 890.3,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 221.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 2.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 13.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 12.1,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 5,
+      "jugador": "Martín, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 7422,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1051.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 300.6,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 5.7,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 16.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 19.1,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 6,
+      "jugador": "Bonet, G.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 8501.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1558.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 436.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 6.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 25.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 30.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 7,
+      "jugador": "Riera, N.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 8217,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1495.7,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 624.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 12.8,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 22.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 28.1,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 8,
+      "jugador": "Cherta, J.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 8237.2,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1470.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 452.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 9,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 20.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 25.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 9,
+      "jugador": "Caballero, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 7194.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1276.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 483.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 10.9,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 22.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 29.9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 10,
+      "jugador": "Andone, F.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 11,
+      "jugador": "Martín, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 7932.5,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1572.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 623.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 14.6,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 22.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 27.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 14,
+      "jugador": "Hernández, P.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 7671.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1218.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 297.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 5.7,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 22,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 23.9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 16,
+      "jugador": "Anglada, H.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 7132.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 908.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 242.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 5.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 12.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 16.9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 17,
+      "jugador": "Catalá, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 7679,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1338.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 497.1,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 10.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 30.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 25.9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 18,
+      "jugador": "López, I.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 6931.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1061.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 399.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 9.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 16.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 27.1,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 19,
+      "jugador": "Catalá, A.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 8105,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1513.3,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 586.1,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 12.2,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 26.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 36.4,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 20,
+      "jugador": "Bejarano, A.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 21,
+      "jugador": "Bover, R.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 8047.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1259.3,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 433.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 7.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 8.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 20.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 22,
+      "jugador": "Soler, M.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 7919.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1195.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 350.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 6.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 11.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 22.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 23,
+      "jugador": "Bah, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 7414.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1282.7,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 410,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 9.2,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 25,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 34.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 24,
+      "jugador": "Llinares, I.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 8035.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 1608.7,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 613.5,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 12.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 29.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 39.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 26,
+      "jugador": "Fontanet, B.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 6491,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 687.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 183.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 4.9,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 12.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 13.3,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     }
+    ],
+    "teamAvg": {
+     "distancia": {
+      "obj": 7589.3,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 1247.8,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 422.7,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 8.7,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 19.6,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 25.3,
+      "real": null,
+      "dif": null
+     },
+     "velMax": null,
+     "playerLoad": null
+    },
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Andone, F."
+   },
+   "S102": {
+    "date": "2026-12-11",
+    "role": "MD-2",
+    "tipo": "B",
+    "nota": "Microciclo 22 — Tipo B, objetivo MD-2. Objetivo INDIVIDUAL: REF_PARTIDO propio de cada jugador × coeficiente MD-2 de Tipo B. Real pendiente de cargar. LEYENDA: VERDE = en zona (Distancia y HMLD ±10%, HSR/ACC/DEC ±20%, Sprints ±2) · AZUL = por debajo · NARANJA = por encima hasta el doble de la tolerancia · ROJO = más.",
+    "titulo": "SESIÓN S102 (Viernes 11/12/2026) — OBJETIVO vs REAL",
+    "players": [
+     {
+      "dorsal": 2,
+      "jugador": "Montcheu, F.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2573.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 228.3,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 101.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.6,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 3,
+      "jugador": "Espiñeiro, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2433.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 204.8,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 83.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 2.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 4,
+      "jugador": "Payeras, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2376.5,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 166.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 47,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.1,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 2.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 1.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 5,
+      "jugador": "Martín, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2577.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 196.3,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 63.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 2.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 1.9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 6,
+      "jugador": "Bonet, G.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2951.9,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 290.8,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 92.5,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 4.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 3.1,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 7,
+      "jugador": "Riera, N.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2853.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 279.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 132.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.8,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 3.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.8,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 8,
+      "jugador": "Cherta, J.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2860.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 274.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 95.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 3.5,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 9,
+      "jugador": "Caballero, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 2498.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 238.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 102.5,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.6,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 3.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 3,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 10,
+      "jugador": "Andone, F.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 11,
+      "jugador": "Martín, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2754.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 293.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 132,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.9,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 3.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 14,
+      "jugador": "Hernández, P.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2663.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 227.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 63,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 3.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.4,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 16,
+      "jugador": "Anglada, H.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2476.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 169.6,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 51.4,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 2.1,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 1.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 17,
+      "jugador": "Catalá, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 2666.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 249.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 105.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.6,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 5.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 18,
+      "jugador": "López, I.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2406.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 198.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 84.6,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 2.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 19,
+      "jugador": "Catalá, A.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 2814.2,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 282.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 124.1,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.7,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 4.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 3.6,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 20,
+      "jugador": "Bejarano, A.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 21,
+      "jugador": "Bover, R.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2794.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 235.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 91.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 1.4,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 22,
+      "jugador": "Soler, M.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2749.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 223.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 74.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.4,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 1.9,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 2.3,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 23,
+      "jugador": "Bah, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2574.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 239.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 86.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.5,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 4.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 3.5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 24,
+      "jugador": "Llinares, I.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2790.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 300.3,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 129.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.7,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 5,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 4,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 26,
+      "jugador": "Fontanet, B.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2253.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 128.3,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 38.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": 0.3,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": 2.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 1.3,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     }
+    ],
+    "teamAvg": {
+     "distancia": {
+      "obj": 2635.2,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 232.9,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 89.5,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 0.5,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 3.4,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 2.5,
+      "real": null,
+      "dif": null
+     },
+     "velMax": null,
+     "playerLoad": null
+    },
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Andone, F."
+   },
+   "S103": {
+    "date": "2026-12-12",
+    "role": "MD-1",
+    "tipo": "B",
+    "nota": "Microciclo 22 — Tipo B, objetivo MD-1. Objetivo INDIVIDUAL: REF_PARTIDO propio de cada jugador × coeficiente MD-1 de Tipo B. Real pendiente de cargar. LEYENDA: VERDE = en zona (Distancia y HMLD ±10%, HSR/ACC/DEC ±20%, Sprints ±2) · AZUL = por debajo · NARANJA = por encima hasta el doble de la tolerancia · ROJO = más.",
+    "titulo": "SESIÓN S103 (Sábado 12/12/2026) — OBJETIVO vs REAL",
+    "players": [
+     {
+      "dorsal": 2,
+      "jugador": "Montcheu, F.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2882.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 326.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 45,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 9.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 10.9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 3,
+      "jugador": "Espiñeiro, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2725.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 292.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 37.1,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 9.1,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 9,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 4,
+      "jugador": "Payeras, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2661.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 237.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 20.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 7.4,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 5,
+      "jugador": "Martín, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2886.4,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 280.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 28.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 9.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 8,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 6,
+      "jugador": "Bonet, G.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 3306.1,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 415.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 41.1,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 13.7,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 12.8,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 7,
+      "jugador": "Riera, N.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 3195.5,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 398.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 58.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 12.4,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 11.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 8,
+      "jugador": "Cherta, J.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 3203.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 392,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 42.6,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 11,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 10.7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 9,
+      "jugador": "Caballero, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 2797.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 340.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 45.5,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 12.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 12.4,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 10,
+      "jugador": "Andone, F.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 11,
+      "jugador": "Martín, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 3084.9,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 419.4,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 58.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 12.3,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 11.3,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 14,
+      "jugador": "Hernández, P.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 2983.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 324.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 28,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 12,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 10,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 16,
+      "jugador": "Anglada, H.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2773.8,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 242.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 22.9,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 6.7,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 7,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 17,
+      "jugador": "Catalá, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 2986.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 356.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 46.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 16.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 10.8,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 18,
+      "jugador": "López, I.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2695.5,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 283,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 37.6,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 9.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 11.3,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 19,
+      "jugador": "Catalá, A.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": 3152,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 403.5,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 55.2,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 14.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 15.2,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 20,
+      "jugador": "Bejarano, A.",
+      "grupo": "DL",
+      "distancia": null,
+      "hmld": null,
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 21,
+      "jugador": "Bover, R.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 3129.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 335.8,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 40.8,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 4.4,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 8.4,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 22,
+      "jugador": "Soler, M.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 3079.7,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 318.9,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 33,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 6.2,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 9.4,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 23,
+      "jugador": "Bah, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2883.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 342.1,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 38.6,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 13.6,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 14.4,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 24,
+      "jugador": "Llinares, I.",
+      "grupo": "M",
+      "distancia": {
+       "obj": 3124.9,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 429,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 57.7,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 15.8,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 16.5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 26,
+      "jugador": "Fontanet, B.",
+      "grupo": "D",
+      "distancia": {
+       "obj": 2524.3,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": 183.2,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": 17.3,
+       "real": null,
+       "dif": null
+      },
+      "sprint": null,
+      "acc": {
+       "obj": 7,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": 5.5,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     }
+    ],
+    "teamAvg": {
+     "distancia": {
+      "obj": 2951.4,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 332.7,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 39.8,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 10.7,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 10.5,
+      "real": null,
+      "dif": null
+     },
+     "velMax": null,
+     "playerLoad": null
+    },
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Andone, F."
+   }
+  },
+  "partidos": {
+   "J15": {
+    "date": "2026-12-13",
+    "role": "Partido",
+    "rival": "Deportiva Minera",
+    "nota": "No lleva Obj/Dif. Datos pendientes de cargar tras el encuentro.",
+    "titulo": "PARTIDO J15 · vs Deportiva Minera (13/12/2026) — DATOS DE PARTIDO (Liga, Jornada 15)",
+    "estimado": false,
+    "players": [
+     {
+      "dorsal": 2,
+      "jugador": "Montcheu, F.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 3,
+      "jugador": "Espiñeiro, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 4,
+      "jugador": "Payeras, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 5,
+      "jugador": "Martín, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 6,
+      "jugador": "Bonet, G.",
+      "grupo": "M",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 7,
+      "jugador": "Riera, N.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 8,
+      "jugador": "Cherta, J.",
+      "grupo": "M",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 9,
+      "jugador": "Caballero, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 10,
+      "jugador": "Andone, F.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 11,
+      "jugador": "Martín, M.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 14,
+      "jugador": "Hernández, P.",
+      "grupo": "M",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 16,
+      "jugador": "Anglada, H.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 17,
+      "jugador": "Catalá, R.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 18,
+      "jugador": "López, I.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 19,
+      "jugador": "Catalá, A.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 20,
+      "jugador": "Bejarano, A.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 21,
+      "jugador": "Bover, R.",
+      "grupo": "M",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 22,
+      "jugador": "Soler, M.",
+      "grupo": "M",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 23,
+      "jugador": "Bah, A.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 24,
+      "jugador": "Llinares, I.",
+      "grupo": "M",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     },
+     {
+      "dorsal": 26,
+      "jugador": "Fontanet, B.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": null,
+       "dif": null
+      },
+      "velMax": null,
+      "playerLoad": null,
+      "duracion": null,
+      "estado": "na"
+     }
+    ],
+    "teamAvg": {
+     "distancia": {
+      "obj": 8995.5,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 1493.8,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 451.2,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 9.2,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 27,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 40.1,
+      "real": null,
+      "dif": null
+     },
+     "velMax": null,
+     "playerLoad": null
+    },
+    "objNota": "OBJETIVO = REF_PARTIDO previa al partido escalada a los minutos jugados (fórmula de fatiga, duración 97.9'). Estimados por fallo de GPS: sin cumplimiento."
+   }
+  },
+  "extras": {},
+  "cargasObjetivo": {
+   "players": [
+    {
+     "dorsal": 2,
+     "jugador": "Montcheu, F.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 24503,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3562.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 1103.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 17.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 67.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 101.3,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 3,
+     "jugador": "Espiñeiro, A.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 23168.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3195.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 908.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 14.4,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 66,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 83.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 4,
+     "jugador": "Payeras, M.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 22624.3,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 2593.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 511.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 4.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 53.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 46.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 5,
+     "jugador": "Martín, A.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 20307.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 2285.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 481,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 6.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 49.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 52,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 6,
+     "jugador": "Bonet, G.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 23260.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3386.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 698.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 7.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 74,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 83.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 7,
+     "jugador": "Riera, N.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 22482.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3250.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 999.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 15.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 66.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 76.4,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 8,
+     "jugador": "Cherta, J.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 22537.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3195.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 724.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 10.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 59.4,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 69.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 9,
+     "jugador": "Caballero, R.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": 19684.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 2775.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 774.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 12.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 66.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 81.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 10,
+     "jugador": "Andone, F.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 11,
+     "jugador": "Martín, M.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 26221.4,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 4581.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 1437.3,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 24.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 88.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 105.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 14,
+     "jugador": "Hernández, P.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 20989.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 2647.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 476.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 6.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 64.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 65,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 16,
+     "jugador": "Anglada, H.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 23577.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 2646.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 559.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 8.4,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 48.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 65.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 17,
+     "jugador": "Catalá, R.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": 25383.3,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3899.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 1146.3,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 17.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 120.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 100.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 18,
+     "jugador": "López, I.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 18964.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 2306.4,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 639.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 10.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 49.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 73.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 19,
+     "jugador": "Catalá, A.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": 22176.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3288.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 937.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 14.3,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 78.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 98.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 20,
+     "jugador": "Bejarano, A.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": null,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 21,
+     "jugador": "Bover, R.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 26602.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3668.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 1000.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 12,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 32.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 78.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 22,
+     "jugador": "Soler, M.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 26177.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 3484.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 808.9,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 10.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 44.5,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 88.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 23,
+     "jugador": "Bah, A.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 20285.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 2787.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 656,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 10.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 73.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 94.2,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 24,
+     "jugador": "Llinares, I.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 26561.3,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 4686.7,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 1414.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 20.4,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 114.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 153.8,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    },
+    {
+     "dorsal": 26,
+     "jugador": "Fontanet, B.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 21456.3,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hmld": {
+      "obj": 2002,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "hsr": {
+      "obj": 423.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "sprint": {
+      "obj": 8.1,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "acc": {
+      "obj": 50.4,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     },
+     "dec": {
+      "obj": 51.6,
+      "real": null,
+      "dif": null,
+      "objFecha": null
+     }
+    }
+   ],
+   "teamAvg": {
+    "distancia": {
+     "obj": 22998.2,
+     "real": 0.0,
+     "dif": -22998.2,
+     "objFecha": 0.0
+    },
+    "hmld": {
+     "obj": 3170.8,
+     "real": 0.0,
+     "dif": -3170.8,
+     "objFecha": 0.0
+    },
+    "hsr": {
+     "obj": 826.4,
+     "real": 0.0,
+     "dif": -826.4,
+     "objFecha": 0.0
+    },
+    "sprint": {
+     "obj": 12.2,
+     "real": 0.0,
+     "dif": -12.2,
+     "objFecha": 0.0
+    },
+    "acc": {
+     "obj": 66.7,
+     "real": 0.0,
+     "dif": -66.7,
+     "objFecha": 0.0
+    },
+    "dec": {
+     "obj": 82.6,
+     "real": 0.0,
+     "dif": -82.6,
+     "objFecha": 0.0
+    }
+   },
+   "nota": "Objetivo acumulado de las sesiones de entrenamiento de la semana (sin partido)."
+  },
+  "cargasSemana": {
+   "players": [
+    {
+     "dorsal": 2,
+     "jugador": "Montcheu, F.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 24503,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3562.5,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 1103.1,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 17.9,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 67.6,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 101.3,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 3,
+     "jugador": "Espiñeiro, A.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 23168.8,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3195.7,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 908.2,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 14.4,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 66,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 83.9,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 4,
+     "jugador": "Payeras, M.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 22624.3,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 2593.8,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 511.8,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 4.1,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 53.5,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 46.9,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 5,
+     "jugador": "Martín, A.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 20307.5,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 2285.1,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 481,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 6.7,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 49.6,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 52,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 6,
+     "jugador": "Bonet, G.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 23260.9,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3386.2,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 698.7,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 7.6,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 74,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 83.2,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 7,
+     "jugador": "Riera, N.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 22482.6,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3250.8,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 999.7,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 15.1,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 66.8,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 76.4,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 8,
+     "jugador": "Cherta, J.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 22537.7,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3195.1,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 724.5,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 10.6,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 59.4,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 69.6,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 9,
+     "jugador": "Caballero, R.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": 19684.7,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 2775.1,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 774.2,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 12.8,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 66.6,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 81.2,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 10,
+     "jugador": "Andone, F.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 11,
+     "jugador": "Martín, M.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 26221.4,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 4581.6,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 1437.3,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 24.1,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 88.9,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 105.7,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 14,
+     "jugador": "Hernández, P.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 20989.8,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 2647.7,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 476.2,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 6.7,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 64.6,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 65,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 16,
+     "jugador": "Anglada, H.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 23577.8,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 2646.5,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 559.9,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 8.4,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 48.1,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 65.5,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 17,
+     "jugador": "Catalá, R.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": 25383.3,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3899.6,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 1146.3,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 17.1,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 120.1,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 100.5,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 18,
+     "jugador": "López, I.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 18964.9,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 2306.4,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 639.1,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 10.7,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 49.6,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 73.6,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 19,
+     "jugador": "Catalá, A.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": 22176.2,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3288.9,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 937.8,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 14.3,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 78.6,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 98.9,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 20,
+     "jugador": "Bejarano, A.",
+     "grupo": "DL",
+     "distancia": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": null,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 21,
+     "jugador": "Bover, R.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 26602.2,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3668.8,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 1000.5,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 12,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 32.1,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 78.5,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 22,
+     "jugador": "Soler, M.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 26177.7,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 3484.1,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 808.9,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 10.8,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 44.5,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 88.1,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 23,
+     "jugador": "Bah, A.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 20285.8,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 2787.7,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 656,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 10.8,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 73.2,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 94.2,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 24,
+     "jugador": "Llinares, I.",
+     "grupo": "M",
+     "distancia": {
+      "obj": 26561.3,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 4686.7,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 1414.6,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 20.4,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 114.6,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 153.8,
+      "real": null,
+      "dif": null
+     }
+    },
+    {
+     "dorsal": 26,
+     "jugador": "Fontanet, B.",
+     "grupo": "D",
+     "distancia": {
+      "obj": 21456.3,
+      "real": null,
+      "dif": null
+     },
+     "hmld": {
+      "obj": 2002,
+      "real": null,
+      "dif": null
+     },
+     "hsr": {
+      "obj": 423.6,
+      "real": null,
+      "dif": null
+     },
+     "sprint": {
+      "obj": 8.1,
+      "real": null,
+      "dif": null
+     },
+     "acc": {
+      "obj": 50.4,
+      "real": null,
+      "dif": null
+     },
+     "dec": {
+      "obj": 51.6,
+      "real": null,
+      "dif": null
+     }
+    }
+   ],
+   "teamAvg": {
+    "distancia": {
+     "obj": 22998.2,
+     "real": 0,
+     "dif": -22998.2
+    },
+    "hmld": {
+     "obj": 3170.8,
+     "real": 0,
+     "dif": -3170.8
+    },
+    "hsr": {
+     "obj": 826.4,
+     "real": 0,
+     "dif": -826.4
+    },
+    "sprint": {
+     "obj": 12.2,
+     "real": 0,
+     "dif": -12.2
+    },
+    "acc": {
+     "obj": 66.7,
+     "real": 0,
+     "dif": -66.7
+    },
+    "dec": {
+     "obj": 82.6,
+     "real": 0,
+     "dif": -82.6
+    }
+   },
+   "nota": "Acumulado de toda la semana: sesiones de entrenamiento + partido(s). Objetivo de la semana completa de Microciclo 22 (Lunes MD+1 individual según rol en J14 + Miércoles MD-4 + Jueves MD-3 + Viernes MD-2 + Sábado MD-1). Acumulado (Real) pendiente de cargar sesión a sesión."
+  },
+  "cargaAC": {
+   "players": [
+    {
+     "dorsal": 2,
+     "jugador": "Montcheu, F.",
+     "grupo": "D",
+     "acwr": 0.98,
+     "cargaAguda": 357.9,
+     "cargaCronica": 365.6,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0.92,
+     "cargaAgudaHsr": 155.6,
+     "cargaCronicaHsr": 169.2,
+     "acwrSprint": 0.91,
+     "cargaAgudaSprint": 3.4,
+     "cargaCronicaSprint": 3.8,
+     "serie": {
+      "pl": [
+       649,
+       0,
+       644,
+       802,
+       294,
+       320,
+       195,
+       701,
+       0,
+       559,
+       840,
+       362,
+       327,
+       121.8,
+       0,
+       525,
+       699,
+       348,
+       346,
+       0,
+       0,
+       0,
+       521,
+       559,
+       778,
+       318,
+       329,
+       0
+      ],
+      "aguda": [
+       367,
+       367,
+       396,
+       401,
+       387,
+       387,
+       415,
+       422,
+       422,
+       410,
+       416,
+       425,
+       426,
+       416,
+       316,
+       391,
+       411,
+       340,
+       338,
+       291,
+       274,
+       274,
+       273,
+       253,
+       315,
+       311,
+       358,
+       358
+      ],
+      "cronica": [
+       371,
+       371,
+       369,
+       365,
+       367,
+       366,
+       373,
+       376,
+       376,
+       371,
+       378,
+       379,
+       378,
+       382,
+       358,
+       366,
+       375,
+       355,
+       356,
+       345,
+       345,
+       345,
+       363,
+       367,
+       368,
+       365,
+       366,
+       366
+      ],
+      "acwr": [
+       0.99,
+       0.99,
+       1.07,
+       1.1,
+       1.05,
+       1.06,
+       1.11,
+       1.12,
+       1.12,
+       1.11,
+       1.1,
+       1.12,
+       1.13,
+       1.09,
+       0.88,
+       1.07,
+       1.1,
+       0.96,
+       0.95,
+       0.84,
+       0.79,
+       0.79,
+       0.75,
+       0.69,
+       0.86,
+       0.85,
+       0.98,
+       0.98
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 3,
+     "jugador": "Espiñeiro, A.",
+     "grupo": "D",
+     "acwr": 1.16,
+     "cargaAguda": 286.9,
+     "cargaCronica": 247.8,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0.95,
+     "cargaAgudaHsr": 99.7,
+     "cargaCronicaHsr": 105.3,
+     "acwrSprint": 0.92,
+     "cargaAgudaSprint": 2,
+     "cargaCronicaSprint": 2.2,
+     "serie": {
+      "pl": [
+       262,
+       366,
+       0,
+       317,
+       295,
+       584,
+       0,
+       622,
+       0,
+       475,
+       669,
+       249,
+       220,
+       121.8,
+       0,
+       491,
+       172,
+       0,
+       0,
+       88,
+       0,
+       0,
+       259,
+       442,
+       676,
+       304,
+       327,
+       0
+      ],
+      "aguda": [
+       274,
+       265,
+       265,
+       272,
+       262,
+       261,
+       261,
+       312,
+       260,
+       328,
+       378,
+       371,
+       319,
+       337,
+       248,
+       318,
+       275,
+       179,
+       144,
+       125,
+       107,
+       107,
+       74,
+       113,
+       209,
+       253,
+       287,
+       287
+      ],
+      "cronica": [
+       173,
+       186,
+       186,
+       198,
+       208,
+       229,
+       229,
+       243,
+       243,
+       248,
+       272,
+       265,
+       273,
+       277,
+       265,
+       266,
+       272,
+       272,
+       256,
+       235,
+       235,
+       235,
+       229,
+       245,
+       259,
+       257,
+       248,
+       248
+      ],
+      "acwr": [
+       1.58,
+       1.42,
+       1.42,
+       1.37,
+       1.26,
+       1.14,
+       1.14,
+       1.28,
+       1.07,
+       1.32,
+       1.39,
+       1.4,
+       1.17,
+       1.22,
+       0.94,
+       1.2,
+       1.01,
+       0.66,
+       0.56,
+       0.53,
+       0.46,
+       0.46,
+       0.32,
+       0.46,
+       0.81,
+       0.98,
+       1.16,
+       1.16
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 4,
+     "jugador": "Payeras, M.",
+     "grupo": "D",
+     "acwr": 0.98,
+     "cargaAguda": 282.9,
+     "cargaCronica": 289,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0.75,
+     "cargaAgudaHsr": 68.9,
+     "cargaCronicaHsr": 92.3,
+     "acwrSprint": 0.57,
+     "cargaAgudaSprint": 0.7,
+     "cargaCronicaSprint": 1.3,
+     "serie": {
+      "pl": [
+       187,
+       335,
+       325,
+       522,
+       286,
+       487,
+       0,
+       504,
+       0,
+       441,
+       548,
+       252,
+       216,
+       121.8,
+       0,
+       379,
+       566,
+       291,
+       268,
+       50,
+       0,
+       0,
+       477,
+       410,
+       561,
+       276,
+       256,
+       0
+      ],
+      "aguda": [
+       240,
+       235,
+       282,
+       318,
+       316,
+       306,
+       306,
+       351,
+       303,
+       320,
+       324,
+       319,
+       280,
+       298,
+       226,
+       280,
+       298,
+       261,
+       263,
+       239,
+       222,
+       222,
+       236,
+       214,
+       252,
+       253,
+       283,
+       283
+      ],
+      "cronica": [
+       154,
+       166,
+       178,
+       196,
+       206,
+       213,
+       213,
+       231,
+       231,
+       237,
+       256,
+       249,
+       257,
+       261,
+       251,
+       253,
+       273,
+       283,
+       279,
+       260,
+       260,
+       260,
+       264,
+       278,
+       289,
+       288,
+       277,
+       289
+      ],
+      "acwr": [
+       1.56,
+       1.42,
+       1.58,
+       1.62,
+       1.53,
+       1.44,
+       1.44,
+       1.52,
+       1.31,
+       1.35,
+       1.27,
+       1.28,
+       1.09,
+       1.14,
+       0.9,
+       1.11,
+       1.09,
+       0.92,
+       0.94,
+       0.92,
+       0.85,
+       0.85,
+       0.89,
+       0.77,
+       0.87,
+       0.88,
+       1.02,
+       0.98
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 5,
+     "jugador": "Martín, A.",
+     "grupo": "D",
+     "acwr": 1.21,
+     "cargaAguda": 470.4,
+     "cargaCronica": 389.2,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.28,
+     "cargaAgudaHsr": 192,
+     "cargaCronicaHsr": 150.5,
+     "acwrSprint": 1.08,
+     "cargaAgudaSprint": 2.9,
+     "cargaCronicaSprint": 2.6,
+     "serie": {
+      "pl": [
+       0,
+       0,
+       360,
+       0,
+       312,
+       318,
+       910,
+       319,
+       0,
+       560,
+       706,
+       346,
+       274,
+       973,
+       0,
+       298,
+       625,
+       295,
+       361,
+       947,
+       0,
+       0,
+       503,
+       494,
+       622,
+       318,
+       329,
+       1027
+      ],
+      "aguda": [
+       392,
+       392,
+       383,
+       297,
+       292,
+       292,
+       271,
+       317,
+       317,
+       346,
+       446,
+       451,
+       445,
+       454,
+       408,
+       451,
+       460,
+       402,
+       404,
+       500,
+       361,
+       361,
+       390,
+       371,
+       418,
+       412,
+       324,
+       470
+      ],
+      "cronica": [
+       430,
+       430,
+       422,
+       394,
+       398,
+       398,
+       393,
+       399,
+       399,
+       399,
+       406,
+       407,
+       404,
+       402,
+       393,
+       395,
+       404,
+       376,
+       380,
+       404,
+       370,
+       370,
+       388,
+       390,
+       391,
+       390,
+       390,
+       389
+      ],
+      "acwr": [
+       0.91,
+       0.91,
+       0.91,
+       0.75,
+       0.73,
+       0.73,
+       0.69,
+       0.79,
+       0.79,
+       0.87,
+       1.1,
+       1.11,
+       1.1,
+       1.13,
+       1.04,
+       1.14,
+       1.14,
+       1.07,
+       1.06,
+       1.24,
+       0.98,
+       0.98,
+       1.01,
+       0.95,
+       1.07,
+       1.06,
+       0.83,
+       1.21
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 6,
+     "jugador": "Bonet, G.",
+     "grupo": "M",
+     "acwr": 1.14,
+     "cargaAguda": 580,
+     "cargaCronica": 509.4,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.02,
+     "cargaAgudaHsr": 184,
+     "cargaCronicaHsr": 180.7,
+     "acwrSprint": 0.86,
+     "cargaAgudaSprint": 2.3,
+     "cargaCronicaSprint": 2.6,
+     "serie": {
+      "pl": [
+       343,
+       0,
+       573,
+       798,
+       348,
+       366,
+       1154,
+       324,
+       0,
+       614,
+       777,
+       364,
+       289,
+       1173,
+       0,
+       356,
+       840,
+       364,
+       366,
+       1153,
+       0,
+       0,
+       559,
+       594,
+       828,
+       349,
+       437,
+       1293
+      ],
+      "aguda": [
+       498,
+       498,
+       518,
+       523,
+       522,
+       522,
+       512,
+       509,
+       509,
+       515,
+       512,
+       514,
+       503,
+       506,
+       460,
+       510,
+       543,
+       484,
+       484,
+       607,
+       440,
+       440,
+       469,
+       434,
+       500,
+       498,
+       395,
+       580
+      ],
+      "cronica": [
+       456,
+       456,
+       457,
+       457,
+       463,
+       458,
+       499,
+       491,
+       491,
+       492,
+       500,
+       502,
+       498,
+       498,
+       490,
+       493,
+       508,
+       484,
+       487,
+       518,
+       477,
+       477,
+       496,
+       502,
+       505,
+       504,
+       507,
+       509
+      ],
+      "acwr": [
+       1.09,
+       1.09,
+       1.13,
+       1.14,
+       1.13,
+       1.14,
+       1.03,
+       1.04,
+       1.04,
+       1.05,
+       1.02,
+       1.02,
+       1.01,
+       1.02,
+       0.94,
+       1.03,
+       1.07,
+       1.0,
+       0.99,
+       1.17,
+       0.92,
+       0.92,
+       0.95,
+       0.86,
+       0.99,
+       0.99,
+       0.78,
+       1.14
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 7,
+     "jugador": "Riera, N.",
+     "grupo": "D",
+     "acwr": 1.11,
+     "cargaAguda": 557.6,
+     "cargaCronica": 501.1,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.01,
+     "cargaAgudaHsr": 281.6,
+     "cargaCronicaHsr": 277.7,
+     "acwrSprint": 1.02,
+     "cargaAgudaSprint": 5.4,
+     "cargaCronicaSprint": 5.3,
+     "serie": {
+      "pl": [
+       612,
+       0,
+       644,
+       745,
+       370,
+       355,
+       1170,
+       282,
+       0,
+       585,
+       746,
+       338,
+       314,
+       1173,
+       0,
+       342,
+       668,
+       322,
+       338,
+       1125,
+       0,
+       0,
+       579,
+       588,
+       761,
+       409,
+       350,
+       1216
+      ],
+      "aguda": [
+       362,
+       362,
+       392,
+       407,
+       401,
+       389,
+       557,
+       509,
+       509,
+       501,
+       501,
+       497,
+       491,
+       491,
+       451,
+       500,
+       512,
+       451,
+       451,
+       567,
+       399,
+       399,
+       433,
+       422,
+       484,
+       495,
+       384,
+       558
+      ],
+      "cronica": [
+       377,
+       377,
+       375,
+       372,
+       378,
+       378,
+       380,
+       390,
+       390,
+       390,
+       396,
+       396,
+       395,
+       396,
+       388,
+       391,
+       402,
+       412,
+       418,
+       448,
+       430,
+       430,
+       451,
+       456,
+       461,
+       461,
+       458,
+       501
+      ],
+      "acwr": [
+       0.96,
+       0.96,
+       1.05,
+       1.09,
+       1.06,
+       1.03,
+       1.47,
+       1.31,
+       1.31,
+       1.28,
+       1.27,
+       1.26,
+       1.24,
+       1.24,
+       1.16,
+       1.28,
+       1.27,
+       1.09,
+       1.08,
+       1.27,
+       0.93,
+       0.93,
+       0.96,
+       0.93,
+       1.05,
+       1.07,
+       0.84,
+       1.11
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 8,
+     "jugador": "Cherta, J.",
+     "grupo": "M",
+     "acwr": 1.12,
+     "cargaAguda": 600.6,
+     "cargaCronica": 534.9,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.07,
+     "cargaAgudaHsr": 181.4,
+     "cargaCronicaHsr": 169.2,
+     "acwrSprint": 1.18,
+     "cargaAgudaSprint": 3.7,
+     "cargaCronicaSprint": 3.1,
+     "serie": {
+      "pl": [
+       673,
+       0,
+       693,
+       874,
+       357,
+       315,
+       1093,
+       346,
+       0,
+       660,
+       844,
+       372,
+       308,
+       1078,
+       0,
+       286,
+       759,
+       364,
+       368,
+       1382,
+       0,
+       0,
+       556,
+       599,
+       905,
+       325,
+       349,
+       1470
+      ],
+      "aguda": [
+       420,
+       420,
+       452,
+       469,
+       470,
+       464,
+       572,
+       525,
+       525,
+       521,
+       516,
+       519,
+       518,
+       515,
+       466,
+       507,
+       521,
+       452,
+       452,
+       605,
+       451,
+       451,
+       490,
+       467,
+       544,
+       538,
+       391,
+       601
+      ],
+      "cronica": [
+       440,
+       440,
+       442,
+       437,
+       443,
+       442,
+       455,
+       445,
+       445,
+       447,
+       454,
+       458,
+       458,
+       489,
+       463,
+       464,
+       476,
+       437,
+       440,
+       480,
+       466,
+       466,
+       486,
+       490,
+       496,
+       495,
+       494,
+       535
+      ],
+      "acwr": [
+       0.95,
+       0.95,
+       1.02,
+       1.07,
+       1.06,
+       1.05,
+       1.26,
+       1.18,
+       1.18,
+       1.17,
+       1.14,
+       1.13,
+       1.13,
+       1.05,
+       1.01,
+       1.09,
+       1.09,
+       1.03,
+       1.03,
+       1.26,
+       0.97,
+       0.97,
+       1.01,
+       0.95,
+       1.1,
+       1.09,
+       0.79,
+       1.12
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 9,
+     "jugador": "Caballero, R.",
+     "grupo": "DL",
+     "acwr": 1.28,
+     "cargaAguda": 476.6,
+     "cargaCronica": 373.4,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.3,
+     "cargaAgudaHsr": 225.3,
+     "cargaCronicaHsr": 173.7,
+     "acwrSprint": 1.32,
+     "cargaAgudaSprint": 4.6,
+     "cargaCronicaSprint": 3.5,
+     "serie": {
+      "pl": [
+       321,
+       0,
+       521,
+       699,
+       323,
+       290,
+       358,
+       605,
+       0,
+       545,
+       724,
+       0,
+       253,
+       110,
+       0,
+       483,
+       668,
+       309,
+       306,
+       39,
+       0,
+       0,
+       487,
+       523,
+       691,
+       244,
+       340,
+       1051
+      ],
+      "aguda": [
+       397,
+       397,
+       417,
+       433,
+       437,
+       435,
+       359,
+       399,
+       399,
+       403,
+       406,
+       360,
+       355,
+       320,
+       233,
+       302,
+       320,
+       260,
+       304,
+       274,
+       258,
+       258,
+       258,
+       238,
+       292,
+       283,
+       326,
+       477
+      ],
+      "cronica": [
+       357,
+       357,
+       357,
+       357,
+       361,
+       361,
+       354,
+       359,
+       359,
+       360,
+       367,
+       358,
+       356,
+       331,
+       323,
+       333,
+       345,
+       355,
+       356,
+       349,
+       322,
+       322,
+       339,
+       344,
+       348,
+       346,
+       348,
+       373
+      ],
+      "acwr": [
+       1.11,
+       1.11,
+       1.17,
+       1.21,
+       1.21,
+       1.2,
+       1.01,
+       1.11,
+       1.11,
+       1.12,
+       1.11,
+       1.01,
+       1.0,
+       0.97,
+       0.72,
+       0.91,
+       0.93,
+       0.73,
+       0.85,
+       0.79,
+       0.8,
+       0.8,
+       0.76,
+       0.69,
+       0.84,
+       0.82,
+       0.94,
+       1.28
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 10,
+     "jugador": "Andone, F.",
+     "grupo": "DL",
+     "acwr": 0.51,
+     "cargaAguda": 152.1,
+     "cargaCronica": 298.1,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0,
+     "cargaAgudaHsr": 0,
+     "cargaCronicaHsr": 133.5,
+     "acwrSprint": 0,
+     "cargaAgudaSprint": 0,
+     "cargaCronicaSprint": 2.2,
+     "serie": {
+      "pl": [
+       543,
+       0,
+       572,
+       695,
+       356,
+       319,
+       0,
+       605,
+       0,
+       553,
+       680,
+       347,
+       277,
+       817,
+       0,
+       321,
+       504,
+       0,
+       0,
+       693,
+       0,
+       0,
+       0,
+       217,
+       341,
+       507,
+       0,
+       0
+      ],
+      "aguda": [
+       387,
+       387,
+       414,
+       421,
+       428,
+       428,
+       355,
+       364,
+       364,
+       361,
+       359,
+       358,
+       352,
+       468,
+       382,
+       428,
+       421,
+       324,
+       274,
+       334,
+       217,
+       217,
+       171,
+       130,
+       179,
+       251,
+       152,
+       152
+      ],
+      "cronica": [
+       377,
+       377,
+       376,
+       375,
+       380,
+       380,
+       346,
+       362,
+       362,
+       363,
+       369,
+       370,
+       368,
+       364,
+       356,
+       358,
+       363,
+       362,
+       352,
+       367,
+       338,
+       338,
+       338,
+       331,
+       321,
+       328,
+       316,
+       298
+      ],
+      "acwr": [
+       1.03,
+       1.03,
+       1.1,
+       1.12,
+       1.13,
+       1.13,
+       1.03,
+       1.01,
+       1.01,
+       0.99,
+       0.97,
+       0.97,
+       0.96,
+       1.29,
+       1.07,
+       1.2,
+       1.16,
+       0.9,
+       0.78,
+       0.91,
+       0.64,
+       0.64,
+       0.51,
+       0.39,
+       0.56,
+       0.77,
+       0.48,
+       0.51
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 11,
+     "jugador": "Martín, M.",
+     "grupo": "D",
+     "acwr": 1.07,
+     "cargaAguda": 452.6,
+     "cargaCronica": 423.8,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.01,
+     "cargaAgudaHsr": 228.3,
+     "cargaCronicaHsr": 225.9,
+     "acwrSprint": 1,
+     "cargaAgudaSprint": 4.3,
+     "cargaCronicaSprint": 4.3,
+     "serie": {
+      "pl": [
+       674,
+       0,
+       658,
+       779,
+       363,
+       335,
+       460,
+       689,
+       0,
+       606,
+       818,
+       359,
+       307,
+       125,
+       0,
+       494,
+       725,
+       343,
+       354,
+       59,
+       0,
+       0,
+       555,
+       563,
+       849,
+       350,
+       356,
+       495
+      ],
+      "aguda": [
+       449,
+       449,
+       482,
+       478,
+       472,
+       474,
+       467,
+       469,
+       469,
+       462,
+       467,
+       467,
+       463,
+       415,
+       316,
+       387,
+       404,
+       336,
+       335,
+       300,
+       282,
+       282,
+       291,
+       268,
+       340,
+       339,
+       382,
+       453
+      ],
+      "cronica": [
+       404,
+       404,
+       405,
+       401,
+       406,
+       406,
+       399,
+       404,
+       404,
+       406,
+       414,
+       416,
+       414,
+       418,
+       395,
+       402,
+       410,
+       386,
+       388,
+       379,
+       379,
+       379,
+       399,
+       404,
+       405,
+       403,
+       405,
+       424
+      ],
+      "acwr": [
+       1.11,
+       1.11,
+       1.19,
+       1.19,
+       1.16,
+       1.17,
+       1.17,
+       1.16,
+       1.16,
+       1.14,
+       1.13,
+       1.12,
+       1.12,
+       0.99,
+       0.8,
+       0.96,
+       0.99,
+       0.87,
+       0.86,
+       0.79,
+       0.74,
+       0.74,
+       0.73,
+       0.66,
+       0.84,
+       0.84,
+       0.94,
+       1.07
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 14,
+     "jugador": "Hernández, P.",
+     "grupo": "M",
+     "acwr": 1.34,
+     "cargaAguda": 499.4,
+     "cargaCronica": 372,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.14,
+     "cargaAgudaHsr": 150.3,
+     "cargaCronicaHsr": 132,
+     "acwrSprint": 0.97,
+     "cargaAgudaSprint": 2,
+     "cargaCronicaSprint": 2.1,
+     "serie": {
+      "pl": [
+       551,
+       0,
+       464,
+       722,
+       293,
+       248,
+       286,
+       627,
+       0,
+       463,
+       707,
+       266,
+       252,
+       116,
+       0,
+       494,
+       609,
+       277,
+       300,
+       0,
+       0,
+       0,
+       464,
+       528,
+       714,
+       263,
+       370,
+       1157
+      ],
+      "aguda": [
+       374,
+       374,
+       385,
+       390,
+       394,
+       391,
+       366,
+       377,
+       377,
+       377,
+       375,
+       371,
+       372,
+       347,
+       258,
+       328,
+       349,
+       288,
+       293,
+       257,
+       240,
+       240,
+       236,
+       224,
+       287,
+       281,
+       334,
+       499
+      ],
+      "cronica": [
+       324,
+       324,
+       321,
+       320,
+       323,
+       322,
+       325,
+       329,
+       329,
+       327,
+       334,
+       336,
+       334,
+       317,
+       301,
+       310,
+       318,
+       327,
+       327,
+       318,
+       312,
+       312,
+       329,
+       334,
+       335,
+       335,
+       338,
+       372
+      ],
+      "acwr": [
+       1.15,
+       1.15,
+       1.2,
+       1.22,
+       1.22,
+       1.21,
+       1.13,
+       1.15,
+       1.15,
+       1.15,
+       1.12,
+       1.1,
+       1.11,
+       1.09,
+       0.86,
+       1.06,
+       1.1,
+       0.88,
+       0.9,
+       0.81,
+       0.77,
+       0.77,
+       0.72,
+       0.67,
+       0.86,
+       0.84,
+       0.99,
+       1.34
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 16,
+     "jugador": "Anglada, H.",
+     "grupo": "D",
+     "acwr": 0.95,
+     "cargaAguda": 324.3,
+     "cargaCronica": 340.1,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0.8,
+     "cargaAgudaHsr": 101.3,
+     "cargaCronicaHsr": 127.2,
+     "acwrSprint": 0.81,
+     "cargaAgudaSprint": 1.7,
+     "cargaCronicaSprint": 2.1,
+     "serie": {
+      "pl": [
+       367,
+       0,
+       542,
+       710,
+       349,
+       306,
+       0,
+       632,
+       0,
+       538,
+       664,
+       307,
+       263,
+       959,
+       0,
+       303,
+       639,
+       298,
+       327,
+       47.8,
+       0,
+       0,
+       520,
+       535,
+       671,
+       266,
+       278,
+       0
+      ],
+      "aguda": [
+       379,
+       379,
+       398,
+       416,
+       417,
+       417,
+       325,
+       363,
+       363,
+       362,
+       356,
+       350,
+       343,
+       480,
+       390,
+       433,
+       448,
+       396,
+       398,
+       368,
+       231,
+       231,
+       262,
+       247,
+       300,
+       291,
+       324,
+       324
+      ],
+      "cronica": [
+       383,
+       383,
+       381,
+       378,
+       380,
+       380,
+       361,
+       372,
+       372,
+       371,
+       375,
+       374,
+       372,
+       372,
+       362,
+       364,
+       372,
+       345,
+       348,
+       341,
+       341,
+       341,
+       359,
+       364,
+       367,
+       364,
+       363,
+       340
+      ],
+      "acwr": [
+       0.99,
+       0.99,
+       1.04,
+       1.1,
+       1.1,
+       1.1,
+       0.9,
+       0.98,
+       0.98,
+       0.98,
+       0.95,
+       0.94,
+       0.92,
+       1.29,
+       1.08,
+       1.19,
+       1.2,
+       1.15,
+       1.14,
+       1.08,
+       0.68,
+       0.68,
+       0.73,
+       0.68,
+       0.82,
+       0.8,
+       0.89,
+       0.95
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 17,
+     "jugador": "Catalá, R.",
+     "grupo": "DL",
+     "acwr": 1.06,
+     "cargaAguda": 349.7,
+     "cargaCronica": 330.5,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.05,
+     "cargaAgudaHsr": 176,
+     "cargaCronicaHsr": 168.1,
+     "acwrSprint": 1.22,
+     "cargaAgudaSprint": 3.6,
+     "cargaCronicaSprint": 2.9,
+     "serie": {
+      "pl": [
+       518,
+       0,
+       491,
+       706,
+       303,
+       269,
+       674,
+       364,
+       0,
+       481,
+       613,
+       298,
+       250,
+       121,
+       0,
+       389,
+       582,
+       314,
+       286,
+       0,
+       0,
+       0,
+       437,
+       481,
+       636,
+       275,
+       292,
+       327
+      ],
+      "aguda": [
+       324,
+       324,
+       346,
+       359,
+       360,
+       358,
+       423,
+       401,
+       401,
+       400,
+       386,
+       386,
+       383,
+       304,
+       252,
+       307,
+       322,
+       279,
+       277,
+       242,
+       224,
+       224,
+       231,
+       217,
+       263,
+       261,
+       303,
+       350
+      ],
+      "cronica": [
+       332,
+       332,
+       332,
+       330,
+       334,
+       333,
+       347,
+       342,
+       342,
+       340,
+       345,
+       346,
+       344,
+       338,
+       319,
+       324,
+       332,
+       315,
+       316,
+       307,
+       300,
+       300,
+       316,
+       321,
+       322,
+       321,
+       321,
+       330
+      ],
+      "acwr": [
+       0.98,
+       0.98,
+       1.04,
+       1.09,
+       1.08,
+       1.08,
+       1.22,
+       1.17,
+       1.17,
+       1.18,
+       1.12,
+       1.12,
+       1.11,
+       0.9,
+       0.79,
+       0.95,
+       0.97,
+       0.89,
+       0.88,
+       0.79,
+       0.75,
+       0.75,
+       0.73,
+       0.68,
+       0.82,
+       0.81,
+       0.94,
+       1.06
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 18,
+     "jugador": "López, I.",
+     "grupo": "D",
+     "acwr": 1.22,
+     "cargaAguda": 439.6,
+     "cargaCronica": 361.1,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.05,
+     "cargaAgudaHsr": 153.6,
+     "cargaCronicaHsr": 146.7,
+     "acwrSprint": 1.11,
+     "cargaAgudaSprint": 3.3,
+     "cargaCronicaSprint": 3,
+     "serie": {
+      "pl": [
+       243,
+       0,
+       496,
+       606,
+       307,
+       260,
+       808,
+       269,
+       0,
+       500,
+       597,
+       274,
+       192,
+       0,
+       0,
+       435,
+       585,
+       294,
+       252,
+       917,
+       0,
+       0,
+       458,
+       491,
+       639,
+       248,
+       243,
+       998
+      ],
+      "aguda": [
+       369,
+       369,
+       388,
+       398,
+       403,
+       406,
+       389,
+       392,
+       392,
+       393,
+       392,
+       387,
+       377,
+       262,
+       223,
+       285,
+       298,
+       254,
+       251,
+       355,
+       355,
+       355,
+       358,
+       345,
+       394,
+       393,
+       297,
+       440
+      ],
+      "cronica": [
+       350,
+       350,
+       351,
+       347,
+       353,
+       354,
+       350,
+       356,
+       356,
+       358,
+       361,
+       363,
+       370,
+       370,
+       351,
+       357,
+       365,
+       340,
+       341,
+       365,
+       335,
+       335,
+       351,
+       356,
+       359,
+       359,
+       359,
+       361
+      ],
+      "acwr": [
+       1.05,
+       1.05,
+       1.11,
+       1.15,
+       1.14,
+       1.15,
+       1.11,
+       1.1,
+       1.1,
+       1.1,
+       1.09,
+       1.07,
+       1.02,
+       0.71,
+       0.64,
+       0.8,
+       0.82,
+       0.75,
+       0.74,
+       0.97,
+       1.06,
+       1.06,
+       1.02,
+       0.97,
+       1.1,
+       1.09,
+       0.83,
+       1.22
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 19,
+     "jugador": "Catalá, A.",
+     "grupo": "DL",
+     "acwr": 1.05,
+     "cargaAguda": 456.6,
+     "cargaCronica": 433.6,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.07,
+     "cargaAgudaHsr": 228.7,
+     "cargaCronicaHsr": 213.9,
+     "acwrSprint": 1.05,
+     "cargaAgudaSprint": 4.3,
+     "cargaCronicaSprint": 4.1,
+     "serie": {
+      "pl": [
+       298,
+       0,
+       576,
+       788,
+       360,
+       301,
+       978,
+       257,
+       0,
+       532,
+       744,
+       321,
+       284,
+       866,
+       0,
+       295,
+       720,
+       312,
+       346,
+       967,
+       0,
+       0,
+       487,
+       545,
+       709,
+       358,
+       306,
+       791
+      ],
+      "aguda": [
+       447,
+       447,
+       470,
+       490,
+       489,
+       484,
+       472,
+       466,
+       466,
+       459,
+       453,
+       448,
+       445,
+       429,
+       392,
+       435,
+       461,
+       400,
+       403,
+       501,
+       377,
+       377,
+       405,
+       380,
+       436,
+       438,
+       344,
+       457
+      ],
+      "cronica": [
+       432,
+       432,
+       432,
+       432,
+       437,
+       436,
+       440,
+       444,
+       444,
+       444,
+       449,
+       450,
+       446,
+       461,
+       441,
+       441,
+       452,
+       423,
+       426,
+       451,
+       420,
+       420,
+       438,
+       443,
+       445,
+       445,
+       443,
+       434
+      ],
+      "acwr": [
+       1.03,
+       1.03,
+       1.09,
+       1.13,
+       1.12,
+       1.11,
+       1.07,
+       1.05,
+       1.05,
+       1.03,
+       1.01,
+       1.0,
+       1.0,
+       0.93,
+       0.89,
+       0.99,
+       1.02,
+       0.95,
+       0.95,
+       1.11,
+       0.9,
+       0.9,
+       0.92,
+       0.86,
+       0.98,
+       0.98,
+       0.78,
+       1.05
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 20,
+     "jugador": "Bejarano, A.",
+     "grupo": "DL",
+     "acwr": 1.6,
+     "cargaAguda": 280.1,
+     "cargaCronica": 174.8,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 3.94,
+     "cargaAgudaHsr": 72.6,
+     "cargaCronicaHsr": 18.4,
+     "acwrSprint": 4,
+     "cargaAgudaSprint": 1,
+     "cargaCronicaSprint": 0.2,
+     "serie": {
+      "pl": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       208,
+       0,
+       425,
+       0,
+       473,
+       0,
+       232,
+       0,
+       0,
+       317,
+       356,
+       0,
+       224,
+       449,
+       248,
+       0,
+       0,
+       278,
+       401,
+       206,
+       463,
+       613,
+       0
+      ],
+      "aguda": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       30,
+       30,
+       90,
+       90,
+       158,
+       158,
+       191,
+       161,
+       161,
+       146,
+       197,
+       129,
+       161,
+       192,
+       228,
+       228,
+       182,
+       171,
+       229,
+       226,
+       228,
+       280,
+       280
+      ],
+      "cronica": [
+       41,
+       41,
+       15,
+       0,
+       0,
+       7,
+       7,
+       23,
+       23,
+       40,
+       40,
+       48,
+       48,
+       48,
+       59,
+       72,
+       72,
+       80,
+       96,
+       105,
+       105,
+       105,
+       115,
+       129,
+       136,
+       153,
+       175,
+       175
+      ],
+      "acwr": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       4.29,
+       4.29,
+       3.91,
+       3.91,
+       3.95,
+       3.95,
+       3.98,
+       3.35,
+       3.35,
+       2.47,
+       2.74,
+       1.79,
+       2.01,
+       2.0,
+       2.17,
+       2.17,
+       1.73,
+       1.49,
+       1.78,
+       1.66,
+       1.49,
+       1.6,
+       1.6
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 21,
+     "jugador": "Bover, R.",
+     "grupo": "M",
+     "acwr": 0.92,
+     "cargaAguda": 318.6,
+     "cargaCronica": 345,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0.85,
+     "cargaAgudaHsr": 132.6,
+     "cargaCronicaHsr": 155.7,
+     "acwrSprint": 0.85,
+     "cargaAgudaSprint": 2,
+     "cargaCronicaSprint": 2.4,
+     "serie": {
+      "pl": [
+       262,
+       0,
+       528,
+       732,
+       341,
+       293,
+       747,
+       253,
+       0,
+       478,
+       646,
+       326,
+       268,
+       700,
+       0,
+       277,
+       602,
+       317,
+       307,
+       353,
+       0,
+       0,
+       432,
+       509,
+       690,
+       339,
+       260,
+       0
+      ],
+      "aguda": [
+       388,
+       388,
+       410,
+       422,
+       422,
+       422,
+       415,
+       413,
+       413,
+       406,
+       394,
+       392,
+       388,
+       382,
+       345,
+       385,
+       403,
+       356,
+       353,
+       365,
+       265,
+       265,
+       287,
+       274,
+       327,
+       332,
+       319,
+       319
+      ],
+      "cronica": [
+       376,
+       376,
+       373,
+       372,
+       377,
+       376,
+       367,
+       368,
+       368,
+       364,
+       369,
+       372,
+       371,
+       368,
+       359,
+       361,
+       368,
+       377,
+       380,
+       383,
+       353,
+       353,
+       368,
+       373,
+       375,
+       375,
+       373,
+       345
+      ],
+      "acwr": [
+       1.03,
+       1.03,
+       1.1,
+       1.13,
+       1.12,
+       1.12,
+       1.13,
+       1.12,
+       1.12,
+       1.12,
+       1.07,
+       1.05,
+       1.05,
+       1.04,
+       0.96,
+       1.07,
+       1.1,
+       0.94,
+       0.93,
+       0.95,
+       0.75,
+       0.75,
+       0.78,
+       0.73,
+       0.87,
+       0.89,
+       0.86,
+       0.92
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 22,
+     "jugador": "Soler, M.",
+     "grupo": "M",
+     "acwr": 0.91,
+     "cargaAguda": 361.9,
+     "cargaCronica": 395.6,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0.84,
+     "cargaAgudaHsr": 125.4,
+     "cargaCronicaHsr": 148.7,
+     "acwrSprint": 0.63,
+     "cargaAgudaSprint": 1.4,
+     "cargaCronicaSprint": 2.2,
+     "serie": {
+      "pl": [
+       478,
+       0,
+       608,
+       852,
+       331,
+       356,
+       303,
+       670,
+       0,
+       556,
+       825,
+       357,
+       287,
+       137,
+       268,
+       464,
+       744,
+       360,
+       334,
+       43,
+       0,
+       0,
+       543,
+       511,
+       782,
+       330,
+       367,
+       0
+      ],
+      "aguda": [
+       427,
+       427,
+       453,
+       469,
+       471,
+       474,
+       418,
+       446,
+       446,
+       438,
+       434,
+       438,
+       428,
+       405,
+       347,
+       413,
+       440,
+       374,
+       371,
+       336,
+       316,
+       278,
+       289,
+       256,
+       316,
+       316,
+       362,
+       362
+      ],
+      "cronica": [
+       427,
+       427,
+       426,
+       425,
+       429,
+       430,
+       408,
+       432,
+       432,
+       431,
+       440,
+       443,
+       442,
+       430,
+       418,
+       425,
+       438,
+       419,
+       421,
+       413,
+       374,
+       374,
+       394,
+       397,
+       398,
+       399,
+       400,
+       396
+      ],
+      "acwr": [
+       1.0,
+       1.0,
+       1.06,
+       1.1,
+       1.1,
+       1.1,
+       1.02,
+       1.03,
+       1.03,
+       1.02,
+       0.99,
+       0.99,
+       0.97,
+       0.94,
+       0.83,
+       0.97,
+       1.0,
+       0.89,
+       0.88,
+       0.81,
+       0.84,
+       0.74,
+       0.73,
+       0.64,
+       0.79,
+       0.79,
+       0.91,
+       0.91
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 23,
+     "jugador": "Bah, A.",
+     "grupo": "D",
+     "acwr": 1.19,
+     "cargaAguda": 451.3,
+     "cargaCronica": 380.6,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 1.09,
+     "cargaAgudaHsr": 201.6,
+     "cargaCronicaHsr": 185.8,
+     "acwrSprint": 1.16,
+     "cargaAgudaSprint": 4.6,
+     "cargaCronicaSprint": 3.9,
+     "serie": {
+      "pl": [
+       274,
+       0,
+       516,
+       590,
+       272,
+       273,
+       842,
+       263,
+       0,
+       492,
+       614,
+       242,
+       234,
+       882,
+       0,
+       300,
+       574,
+       260,
+       295,
+       574,
+       0,
+       0,
+       459,
+       468,
+       641,
+       293,
+       304,
+       994
+      ],
+      "aguda": [
+       348,
+       348,
+       372,
+       378,
+       371,
+       371,
+       395,
+       394,
+       394,
+       390,
+       394,
+       389,
+       384,
+       390,
+       352,
+       395,
+       407,
+       356,
+       364,
+       412,
+       286,
+       286,
+       309,
+       294,
+       348,
+       348,
+       309,
+       451
+      ],
+      "cronica": [
+       339,
+       339,
+       339,
+       342,
+       343,
+       343,
+       357,
+       350,
+       350,
+       351,
+       355,
+       355,
+       353,
+       354,
+       346,
+       348,
+       355,
+       362,
+       364,
+       377,
+       345,
+       345,
+       361,
+       366,
+       369,
+       368,
+       369,
+       381
+      ],
+      "acwr": [
+       1.03,
+       1.03,
+       1.1,
+       1.11,
+       1.08,
+       1.08,
+       1.11,
+       1.13,
+       1.13,
+       1.11,
+       1.11,
+       1.1,
+       1.09,
+       1.1,
+       1.02,
+       1.14,
+       1.15,
+       0.98,
+       1.0,
+       1.09,
+       0.83,
+       0.83,
+       0.86,
+       0.8,
+       0.94,
+       0.95,
+       0.84,
+       1.19
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 24,
+     "jugador": "Llinares, I.",
+     "grupo": "M",
+     "acwr": 1.1,
+     "cargaAguda": 465,
+     "cargaCronica": 424.4,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0.94,
+     "cargaAgudaHsr": 209.7,
+     "cargaCronicaHsr": 223.4,
+     "acwrSprint": 0.92,
+     "cargaAgudaSprint": 3.7,
+     "cargaCronicaSprint": 4,
+     "serie": {
+      "pl": [
+       558,
+       0,
+       535,
+       750,
+       329,
+       310,
+       770,
+       297,
+       0,
+       605,
+       755,
+       380,
+       281,
+       795,
+       0,
+       257,
+       652,
+       300,
+       316,
+       737,
+       0,
+       0,
+       518,
+       510,
+       743,
+       382,
+       367,
+       735
+      ],
+      "aguda": [
+       397,
+       397,
+       411,
+       422,
+       418,
+       418,
+       465,
+       427,
+       427,
+       437,
+       438,
+       445,
+       441,
+       445,
+       402,
+       439,
+       446,
+       381,
+       372,
+       437,
+       323,
+       323,
+       360,
+       340,
+       403,
+       413,
+       360,
+       465
+      ],
+      "cronica": [
+       356,
+       356,
+       353,
+       351,
+       355,
+       354,
+       362,
+       355,
+       355,
+       359,
+       367,
+       369,
+       367,
+       371,
+       363,
+       363,
+       372,
+       380,
+       382,
+       399,
+       387,
+       387,
+       406,
+       409,
+       411,
+       412,
+       414,
+       424
+      ],
+      "acwr": [
+       1.12,
+       1.12,
+       1.16,
+       1.2,
+       1.18,
+       1.18,
+       1.28,
+       1.2,
+       1.2,
+       1.22,
+       1.19,
+       1.21,
+       1.2,
+       1.2,
+       1.11,
+       1.21,
+       1.2,
+       1.0,
+       0.97,
+       1.1,
+       0.83,
+       0.83,
+       0.89,
+       0.83,
+       0.98,
+       1.0,
+       0.87,
+       1.1
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "dorsal": 26,
+     "jugador": "Fontanet, B.",
+     "grupo": "D",
+     "acwr": 0.91,
+     "cargaAguda": 264.7,
+     "cargaCronica": 290.4,
+     "plS99": null,
+     "plS100": null,
+     "plS101": null,
+     "plS102": null,
+     "plS103": null,
+     "plJ15": null,
+     "acwrHsr": 0.88,
+     "cargaAgudaHsr": 112.4,
+     "cargaCronicaHsr": 127.8,
+     "acwrSprint": 0.88,
+     "cargaAgudaSprint": 2.3,
+     "cargaCronicaSprint": 2.6,
+     "serie": {
+      "pl": [
+       286,
+       0,
+       492,
+       625,
+       0,
+       248,
+       0,
+       538,
+       0,
+       521,
+       598,
+       226,
+       635,
+       0,
+       0,
+       405,
+       486,
+       261,
+       254,
+       0,
+       704,
+       0,
+       401,
+       429,
+       588,
+       242,
+       193,
+       0
+      ],
+      "aguda": [
+       347,
+       347,
+       371,
+       386,
+       342,
+       339,
+       236,
+       272,
+       272,
+       276,
+       272,
+       304,
+       360,
+       360,
+       283,
+       341,
+       336,
+       288,
+       292,
+       201,
+       301,
+       301,
+       301,
+       293,
+       339,
+       338,
+       365,
+       265
+      ],
+      "cronica": [
+       269,
+       269,
+       268,
+       268,
+       260,
+       259,
+       259,
+       278,
+       278,
+       280,
+       285,
+       293,
+       304,
+       279,
+       270,
+       276,
+       279,
+       286,
+       286,
+       277,
+       301,
+       301,
+       315,
+       319,
+       321,
+       319,
+       316,
+       290
+      ],
+      "acwr": [
+       1.29,
+       1.29,
+       1.38,
+       1.44,
+       1.32,
+       1.31,
+       0.91,
+       0.98,
+       0.98,
+       0.99,
+       0.95,
+       1.04,
+       1.18,
+       1.29,
+       1.05,
+       1.24,
+       1.2,
+       1.01,
+       1.02,
+       0.73,
+       1.0,
+       1.0,
+       0.96,
+       0.92,
+       1.06,
+       1.06,
+       1.16,
+       0.91
+      ],
+      "ses": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    }
+   ],
+   "teamAvg": {
+    "acwr": 1.09,
+    "cargaAguda": 401.4,
+    "cargaCronica": 370.5,
+    "plS99": null,
+    "plS100": null,
+    "plS101": null,
+    "plS102": null,
+    "plS103": null,
+    "plJ15": null,
+    "acwrHsr": 1.15,
+    "cargaAgudaHsr": 164,
+    "cargaCronicaHsr": 159.6,
+    "acwrSprint": 1.12,
+    "cargaAgudaSprint": 3,
+    "cargaCronicaSprint": 2.9
+   },
+   "nota": "Carga aguda = Σ métrica de los últimos 7 días naturales ÷ 7 · Carga crónica = Σ últimos 28 días ÷ 28 · ACWR = aguda ÷ crónica (sobre totales sin redondear). Los días sin sesión cuentan como 0. La media del equipo excluye a jugadores con ACWR = 0,00 (normalmente lesión/baja prolongada). Microciclo 22 EN CURSO (fecha de cálculo 06/12/2026). LEYENDA ACWR: AZUL < 0,80 (infracarga) · VERDE 0,80-1,30 (zona óptima) · AMARILLO 1,31-1,50 (precaución) · ROJO > 1,50 (riesgo de sobrecarga).",
+   "serieDias": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "serieTeam": {
+    "pl": [
+     426,
+     350,
+     539,
+     701,
+     326,
+     322,
+     717,
+     457,
+     0,
+     535,
+     706,
+     311,
+     287,
+     577,
+     292,
+     379,
+     621,
+     308,
+     325,
+     554,
+     704,
+     0,
+     475,
+     495,
+     668,
+     327,
+     333,
+     963
+    ],
+    "aguda": [
+     379,
+     379,
+     400,
+     407,
+     404,
+     384,
+     381,
+     391,
+     387,
+     393,
+     399,
+     399,
+     392,
+     390,
+     328,
+     382,
+     391,
+     334,
+     334,
+     359,
+     293,
+     289,
+     300,
+     286,
+     342,
+     346,
+     328,
+     401
+    ],
+    "cronica": [
+     341,
+     343,
+     341,
+     356,
+     360,
+     344,
+     344,
+     350,
+     350,
+     351,
+     359,
+     359,
+     360,
+     358,
+     346,
+     351,
+     360,
+     351,
+     352,
+     358,
+     343,
+     343,
+     357,
+     363,
+     366,
+     366,
+     366,
+     370
+    ],
+    "acwr": [
+     1.11,
+     1.1,
+     1.17,
+     1.14,
+     1.12,
+     1.12,
+     1.11,
+     1.12,
+     1.11,
+     1.12,
+     1.11,
+     1.11,
+     1.09,
+     1.09,
+     0.95,
+     1.09,
+     1.09,
+     0.95,
+     0.95,
+     1.0,
+     0.85,
+     0.84,
+     0.84,
+     0.79,
+     0.93,
+     0.95,
+     0.9,
+     1.09
+    ],
+    "ses": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
     ]
    }
   }
