@@ -4,11 +4,11 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-11 12:36",
+  "generado": "2026-12-12 09:29",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-22)"
  },
  "refPartido": {
-  "nota": "REF_PARTIDO = media ponderada por minutos jugados (desde 19/10; antes, media simple) de la pretemporada completa (PT1-PT3, PT5-PT9; PT4 anulado; días 'Modified' fuera) como UN dato de peso 1 y de cada partido de Liga con GPS real (J1 excluido, sin GPS), con peso = minutos jugados / duración del partido. Cada partido de Liga se extrapola con la fórmula de fatiga a su DURACIÓN REAL (minutos del jugador que más jugó, con descuento), no a 95' (desde 25/09; J2 y J3 recalculados). La media del equipo se calcula con toda la plantilla de campo. Vel. máx tomada del mejor registro de partido.",
+  "nota": "REF_PARTIDO = media ponderada por minutos jugados (desde 19/10; antes, media simple) de la pretemporada completa (PT1-PT3, PT5-PT9; PT4 anulado; días 'Modified' fuera) como UN dato de peso 1 y de cada partido de Liga con GPS real (J1 excluido, sin GPS), con peso = minutos jugados / duración del partido. Cada partido de Liga se extrapola con la fórmula de fatiga a su DURACIÓN REAL (minutos del jugador que más jugó, con descuento), no a 95' (desde 25/09; J2 y J3 recalculados). La media del equipo se calcula con toda la plantilla de campo. Vel. máx = mejor registro de partido o entrenamiento (desde 12/12; antes, solo partido).",
   "players": [
    {
     "dorsal": 2,
@@ -20,7 +20,7 @@ window.GPS_DATA_ALL = {
     "sprint": 12.8,
     "acc": 24.6,
     "dec": 43.5,
-    "velMax": 29.38,
+    "velMax": 33.52,
     "partidos": 9,
     "datosRef": [
      {
@@ -105,7 +105,7 @@ window.GPS_DATA_ALL = {
       "sprint": 12.4,
       "acc": 22.4,
       "dec": 43.1,
-      "velMax": 29.38
+      "velMax": 33.52
      }
     },
     "dispo": "ok",
@@ -121,7 +121,7 @@ window.GPS_DATA_ALL = {
     "sprint": 10.3,
     "acc": 24,
     "dec": 36,
-    "velMax": 30.38,
+    "velMax": 30.97,
     "partidos": 1,
     "datosRef": [
      {
@@ -161,7 +161,7 @@ window.GPS_DATA_ALL = {
       "sprint": 9.6,
       "acc": 23.5,
       "dec": 35.3,
-      "velMax": null
+      "velMax": 30.97
      }
     },
     "dispo": "ok",
@@ -484,7 +484,7 @@ window.GPS_DATA_ALL = {
     "sprint": 7.5,
     "acc": 36.1,
     "dec": 51,
-    "velMax": 30.33,
+    "velMax": 33.2,
     "partidos": 17,
     "datosRef": [
      {
@@ -659,7 +659,7 @@ window.GPS_DATA_ALL = {
       "sprint": 7.6,
       "acc": 36.9,
       "dec": 51.7,
-      "velMax": 30.33
+      "velMax": 33.2
      }
     },
     "dispo": "ok",
@@ -675,7 +675,7 @@ window.GPS_DATA_ALL = {
     "sprint": 15,
     "acc": 32.6,
     "dec": 46.9,
-    "velMax": 32.52,
+    "velMax": 33.48,
     "partidos": 19,
     "datosRef": [
      {
@@ -895,7 +895,7 @@ window.GPS_DATA_ALL = {
       "sprint": 14.5,
       "acc": 31.7,
       "dec": 46.0,
-      "velMax": 32.52
+      "velMax": 33.48
      }
     },
     "dispo": "ok",
@@ -911,7 +911,7 @@ window.GPS_DATA_ALL = {
     "sprint": 10.6,
     "acc": 29,
     "dec": 42.6,
-    "velMax": 30.58,
+    "velMax": 31.46,
     "partidos": 21,
     "datosRef": [
      {
@@ -1146,7 +1146,7 @@ window.GPS_DATA_ALL = {
       "sprint": 10.4,
       "acc": 28.9,
       "dec": 43.1,
-      "velMax": 30.58
+      "velMax": 31.46
      }
     },
     "dispo": "ok",
@@ -1162,7 +1162,7 @@ window.GPS_DATA_ALL = {
     "sprint": 12.8,
     "acc": 32.5,
     "dec": 49.8,
-    "velMax": 31,
+    "velMax": 31.01,
     "partidos": 21,
     "datosRef": [
      {
@@ -1397,7 +1397,7 @@ window.GPS_DATA_ALL = {
       "sprint": 12.4,
       "acc": 32.5,
       "dec": 48.8,
-      "velMax": 31
+      "velMax": 31.01
      }
     },
     "dispo": "ok",
@@ -1413,7 +1413,7 @@ window.GPS_DATA_ALL = {
     "sprint": 11.7,
     "acc": 33.3,
     "dec": 51.7,
-    "velMax": 31.79,
+    "velMax": 31.92,
     "partidos": 12,
     "datosRef": [
      {
@@ -1573,7 +1573,7 @@ window.GPS_DATA_ALL = {
       "sprint": 12.3,
       "acc": 33.9,
       "dec": 51.1,
-      "velMax": 31.79
+      "velMax": 31.92
      }
     },
     "dispo": "ok",
@@ -1589,7 +1589,7 @@ window.GPS_DATA_ALL = {
     "sprint": 17.2,
     "acc": 32.3,
     "dec": 45.4,
-    "velMax": 32.63,
+    "velMax": 33.28,
     "partidos": 18,
     "datosRef": [
      {
@@ -1779,7 +1779,7 @@ window.GPS_DATA_ALL = {
       "sprint": 17.3,
       "acc": 31.7,
       "dec": 46.2,
-      "velMax": 32.63
+      "velMax": 33.28
      }
     },
     "dispo": "ok",
@@ -1795,7 +1795,7 @@ window.GPS_DATA_ALL = {
     "sprint": 6.7,
     "acc": 31.5,
     "dec": 39.9,
-    "velMax": 30.1,
+    "velMax": 31.06,
     "partidos": 15,
     "datosRef": [
      {
@@ -1970,7 +1970,7 @@ window.GPS_DATA_ALL = {
       "sprint": 7.3,
       "acc": 30.9,
       "dec": 39.9,
-      "velMax": 30.1
+      "velMax": 31.06
      }
     },
     "dispo": "ok",
@@ -1986,7 +1986,7 @@ window.GPS_DATA_ALL = {
     "sprint": 6,
     "acc": 17.5,
     "dec": 28.1,
-    "velMax": 30.44,
+    "velMax": 31.17,
     "partidos": 7,
     "datosRef": [
      {
@@ -2116,7 +2116,7 @@ window.GPS_DATA_ALL = {
       "sprint": 5.3,
       "acc": 17.3,
       "dec": 28.1,
-      "velMax": 29.46
+      "velMax": 31.17
      }
     },
     "dispo": "ok",
@@ -2132,7 +2132,7 @@ window.GPS_DATA_ALL = {
     "sprint": 12.2,
     "acc": 43.7,
     "dec": 43.1,
-    "velMax": 32.61,
+    "velMax": 34.17,
     "partidos": 17,
     "datosRef": [
      {
@@ -2337,7 +2337,7 @@ window.GPS_DATA_ALL = {
       "sprint": 12.2,
       "acc": 43.8,
       "dec": 43.3,
-      "velMax": 32.61
+      "velMax": 34.17
      }
     },
     "dispo": "ok",
@@ -2574,7 +2574,7 @@ window.GPS_DATA_ALL = {
     "sprint": 14.4,
     "acc": 38.3,
     "dec": 60.7,
-    "velMax": 33.18,
+    "velMax": 33.38,
     "partidos": 21,
     "datosRef": [
      {
@@ -2809,7 +2809,7 @@ window.GPS_DATA_ALL = {
       "sprint": 14.5,
       "acc": 37.1,
       "dec": 60.7,
-      "velMax": 33.18
+      "velMax": 33.38
      }
     },
     "dispo": "ok",
@@ -2825,7 +2825,7 @@ window.GPS_DATA_ALL = {
     "sprint": 12,
     "acc": 25,
     "dec": 47,
-    "velMax": 30.24,
+    "velMax": 30.43,
     "partidos": 8,
     "datosRef": [
      {
@@ -2853,7 +2853,7 @@ window.GPS_DATA_ALL = {
     "sprint": 8.6,
     "acc": 11.7,
     "dec": 33.7,
-    "velMax": 30.85,
+    "velMax": 31.23,
     "partidos": 20,
     "datosRef": [
      {
@@ -3073,7 +3073,7 @@ window.GPS_DATA_ALL = {
       "sprint": 8.7,
       "acc": 11.6,
       "dec": 32.8,
-      "velMax": 30.85
+      "velMax": 31.23
      }
     },
     "dispo": "ok",
@@ -3325,7 +3325,7 @@ window.GPS_DATA_ALL = {
     "sprint": 10.8,
     "acc": 35.7,
     "dec": 57.8,
-    "velMax": 31.74,
+    "velMax": 34.1,
     "partidos": 17,
     "datosRef": [
      {
@@ -3530,7 +3530,7 @@ window.GPS_DATA_ALL = {
       "sprint": 10.4,
       "acc": 36.2,
       "dec": 57.9,
-      "velMax": 31.74
+      "velMax": 34.1
      }
     },
     "dispo": "ok",
@@ -3546,7 +3546,7 @@ window.GPS_DATA_ALL = {
     "sprint": 14.6,
     "acc": 41.7,
     "dec": 66,
-    "velMax": 32.29,
+    "velMax": 32.82,
     "partidos": 17,
     "datosRef": [
      {
@@ -3751,7 +3751,7 @@ window.GPS_DATA_ALL = {
       "sprint": 15.1,
       "acc": 40.6,
       "dec": 65.5,
-      "velMax": 32.29
+      "velMax": 32.82
      }
     },
     "dispo": "ok",
@@ -3767,7 +3767,7 @@ window.GPS_DATA_ALL = {
     "sprint": 5.8,
     "acc": 18.3,
     "dec": 22.2,
-    "velMax": 30.91,
+    "velMax": 32.54,
     "partidos": 9,
     "datosRef": [
      {
@@ -3912,7 +3912,7 @@ window.GPS_DATA_ALL = {
       "sprint": 6.1,
       "acc": 18.8,
       "dec": 23.0,
-      "velMax": 30.91
+      "velMax": 32.54
      }
     },
     "dispo": "ok",
@@ -3926,7 +3926,7 @@ window.GPS_DATA_ALL = {
    "sprint": 10,
    "acc": 28,
    "dec": 43,
-   "velMax": 31.5
+   "velMax": 32.4
   },
   "notas": [
    "Valores = marcador de posición uniforme (NO reales). Rellenar con la media de partido completo de cada jugador.",
