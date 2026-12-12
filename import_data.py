@@ -1075,7 +1075,7 @@ def main():
         if date and val is not None:
             dst.setdefault(date, {})[dor] = val
 
-    velmax_hist = {}   # {dorsal: [(fecha, velMax de partido)]} para el cambio de REF
+    velmax_hist = {}   # {dorsal: [(fecha, velMax de partido o entreno)]} para el cambio de REF
     for path in paths:
         n, m, cac = load_microcycle(path)
         micro_data[n] = m
@@ -1086,8 +1086,9 @@ def main():
                 _add_day(all_days, s["date"], p["dorsal"], p.get("playerLoad"))
                 _add_day(all_days_hsr, s["date"], p["dorsal"], (p.get("hsr") or {}).get("real"))
                 _add_day(all_days_spr, s["date"], p["dorsal"], (p.get("sprint") or {}).get("real"))
-                if p.get("velMax") is not None:
+                if p.get("velMax") is not None and not p.get("proxyDe") and not p.get("estimado"):
                     velmax_sess[p["dorsal"]] = max(velmax_sess.get(p["dorsal"], 0), p["velMax"])
+                    velmax_hist.setdefault(p["dorsal"], []).append((s["date"], p["velMax"]))
         for k, s in list(m["partidos"].items()):
             valido_ref = k not in ("PT4",)   # PT4 anulado como referencia de partido
             for p in s["players"]:
@@ -1106,6 +1107,9 @@ def main():
                 _add_day(all_days, s["date"], p["dorsal"], p.get("playerLoad"))
                 _add_day(all_days_hsr, s["date"], p["dorsal"], (p.get("hsr") or {}).get("real"))
                 _add_day(all_days_spr, s["date"], p["dorsal"], (p.get("sprint") or {}).get("real"))
+                if p.get("velMax") is not None and not p.get("proxyDe") and not p.get("estimado"):
+                    velmax_sess[p["dorsal"]] = max(velmax_sess.get(p["dorsal"], 0), p["velMax"])
+                    velmax_hist.setdefault(p["dorsal"], []).append((s["date"], p["velMax"]))
 
     build_series(all_days, all_days_hsr, all_days_spr, micro_data, cac_by_n)
     aplicar_objetivos_partido(micro_data, ref)
@@ -1160,11 +1164,12 @@ def main():
                               distancia=None, hmld=None, hsr=None,
                               sprint=None, acc=None, dec=None)
 
-    # REF_PARTIDO: añade velMax (mejor de partido, si no de sesión) y nº de partidos
+    # REF_PARTIDO: añade velMax (mejor registro de partido o entrenamiento, desde 12/12) y nº de partidos
     ref_players = []
     for dor, r in sorted(ref.items()):
         r = dict(r)
-        r["velMax"] = velmax_match.get(dor) or velmax_sess.get(dor)
+        vms = [v for v in (velmax_match.get(dor), velmax_sess.get(dor)) if v]
+        r["velMax"] = max(vms) if vms else None
         r["partidos"] = partidos_ref.get(dor, partidos_jugados.get(dor, 0))
         ref_players.append(r)
     field = ref_players
@@ -1194,7 +1199,8 @@ def main():
         if partidos:
             ult_k, ult = max(partidos.items(), key=lambda t: t[1].get("fecha", ""))
             previo = RC_ref(c, sin=ult_k)
-            vh = [v for f, v in velmax_hist.get(r["dorsal"], []) if f < ult.get("fecha", "")]
+            # todo lo demás (partidos y entrenos, antes o después), menos ese último partido
+            vh = [v for f, v in velmax_hist.get(r["dorsal"], []) if f != ult.get("fecha", "")]
             previo["velMax"] = max(vh) if vh else None
             r["refCambio"] = {"key": "Juvenil" if ult_k.startswith("Extra") else ult_k,
                               "fecha": ult.get("fecha"), "previo": previo}
@@ -1224,7 +1230,7 @@ def main():
                      "Cada partido de Liga se extrapola con la fórmula de fatiga a su DURACIÓN REAL "
                      "(minutos del jugador que más jugó, con descuento), no a 95' (desde 25/09; J2 y J3 recalculados). "
                      "La media del equipo se calcula con toda la plantilla de campo. "
-                     "Vel. máx tomada del mejor registro de partido."),
+                     "Vel. máx = mejor registro de partido o entrenamiento (desde 12/12; antes, solo partido)."),
             "players": ref_players,
             "teamAvg": tavg,
             "notas": ref_notas,
