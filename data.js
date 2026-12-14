@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-14 10:26",
+  "generado": "2026-12-14 12:06",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-23)"
  },
  "refPartido": {
@@ -4262,8 +4262,8 @@ window.GPS_DATA_ALL = {
     "+1S": {
      "distancia": 0.63,
      "hmld": 0.615,
-     "hsr": 0.6,
-     "sprint": 0.4,
+     "hsr": 0.7,
+     "sprint": 0.7,
      "acc": 0.7,
      "dec": 0.7
     },
@@ -228329,12 +228329,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 337.7,
+       "obj": 394,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 5.1,
+       "obj": 9,
        "real": null,
        "dif": null
       },
@@ -228368,12 +228368,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 278,
+       "obj": 324.4,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 4.1,
+       "obj": 7.2,
        "real": null,
        "dif": null
       },
@@ -228430,12 +228430,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 212.2,
+       "obj": 247.6,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 2.7,
+       "obj": 4.7,
        "real": null,
        "dif": null
       },
@@ -228515,12 +228515,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 320.6,
+       "obj": 374.1,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 4.2,
+       "obj": 7.4,
        "real": null,
        "dif": null
       },
@@ -228600,12 +228600,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 448.1,
+       "obj": 522.8,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 7,
+       "obj": 12.2,
        "real": null,
        "dif": null
       },
@@ -228662,12 +228662,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 171.4,
+       "obj": 200,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 2.4,
+       "obj": 4.2,
        "real": null,
        "dif": null
       },
@@ -228701,12 +228701,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 347.9,
+       "obj": 405.9,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 4.8,
+       "obj": 8.4,
        "real": null,
        "dif": null
       },
@@ -228824,12 +228824,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 247.6,
+       "obj": 288.9,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 3.1,
+       "obj": 5.4,
        "real": null,
        "dif": null
       },
@@ -228886,12 +228886,12 @@ window.GPS_DATA_ALL = {
        "dif": null
       },
       "hsr": {
-       "obj": 442.9,
+       "obj": 516.7,
        "real": null,
        "dif": null
       },
       "sprint": {
-       "obj": 6,
+       "obj": 10.5,
        "real": null,
        "dif": null
       },
@@ -228946,12 +228946,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 311.8,
+      "obj": 363.8,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 4.4,
+      "obj": 7.7,
       "real": null,
       "dif": null
      },
@@ -233133,13 +233133,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 1103.1,
+      "obj": 1159.4,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 17.9,
+      "obj": 21.8,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233174,13 +233174,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 908.2,
+      "obj": 954.6,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 14.4,
+      "obj": 17.5,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233256,13 +233256,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 693.2,
+      "obj": 728.6,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 9.4,
+      "obj": 11.4,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233379,13 +233379,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 1047.4,
+      "obj": 1100.9,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 14.8,
+      "obj": 18,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233502,13 +233502,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 1463.9,
+      "obj": 1538.6,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 24.6,
+      "obj": 29.8,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233584,13 +233584,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 559.9,
+      "obj": 588.5,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 8.4,
+      "obj": 10.2,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233625,13 +233625,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 1136.4,
+      "obj": 1194.4,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 16.8,
+      "obj": 20.4,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233830,13 +233830,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 808.9,
+      "obj": 850.2,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 10.8,
+      "obj": 13.1,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233912,13 +233912,13 @@ window.GPS_DATA_ALL = {
       "objFecha": null
      },
      "hsr": {
-      "obj": 1446.7,
+      "obj": 1520.5,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 21.1,
+      "obj": 25.6,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233992,15 +233992,15 @@ window.GPS_DATA_ALL = {
      "objFecha": 0.0
     },
     "hsr": {
-     "obj": 815.7,
+     "obj": 839.1,
      "real": 0.0,
-     "dif": -815.7,
+     "dif": -839.1,
      "objFecha": 0.0
     },
     "sprint": {
-     "obj": 12.2,
+     "obj": 13.7,
      "real": 0.0,
-     "dif": -12.2,
+     "dif": -13.7,
      "objFecha": 0.0
     },
     "acc": {
@@ -234035,12 +234035,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 1103.1,
+      "obj": 1159.4,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 17.9,
+      "obj": 21.8,
       "real": null,
       "dif": null
      },
@@ -234070,12 +234070,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 908.2,
+      "obj": 954.6,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 14.4,
+      "obj": 17.5,
       "real": null,
       "dif": null
      },
@@ -234140,12 +234140,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 693.2,
+      "obj": 728.6,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 9.4,
+      "obj": 11.4,
       "real": null,
       "dif": null
      },
@@ -234245,12 +234245,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 1047.4,
+      "obj": 1100.9,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 14.8,
+      "obj": 18,
       "real": null,
       "dif": null
      },
@@ -234350,12 +234350,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 1463.9,
+      "obj": 1538.6,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 24.6,
+      "obj": 29.8,
       "real": null,
       "dif": null
      },
@@ -234420,12 +234420,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 559.9,
+      "obj": 588.5,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 8.4,
+      "obj": 10.2,
       "real": null,
       "dif": null
      },
@@ -234455,12 +234455,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 1136.4,
+      "obj": 1194.4,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 16.8,
+      "obj": 20.4,
       "real": null,
       "dif": null
      },
@@ -234630,12 +234630,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 808.9,
+      "obj": 850.2,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 10.8,
+      "obj": 13.1,
       "real": null,
       "dif": null
      },
@@ -234700,12 +234700,12 @@ window.GPS_DATA_ALL = {
       "dif": null
      },
      "hsr": {
-      "obj": 1446.7,
+      "obj": 1520.5,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 21.1,
+      "obj": 25.6,
       "real": null,
       "dif": null
      },
@@ -234768,14 +234768,14 @@ window.GPS_DATA_ALL = {
      "dif": -3130.1
     },
     "hsr": {
-     "obj": 815.7,
+     "obj": 839.1,
      "real": 0,
-     "dif": -815.7
+     "dif": -839.1
     },
     "sprint": {
-     "obj": 12.2,
+     "obj": 13.7,
      "real": 0,
-     "dif": -12.2
+     "dif": -13.7
     },
     "acc": {
      "obj": 68.3,
