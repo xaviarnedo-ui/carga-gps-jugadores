@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-14 10:24",
+  "generado": "2026-12-14 10:26",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-23)"
  },
  "refPartido": {
@@ -228915,35 +228915,19 @@ window.GPS_DATA_ALL = {
       "jugador": "Fontanet, B.",
       "grupo": "D",
       "distancia": {
-       "obj": 5703.1,
+       "obj": 1991.5,
        "real": null,
        "dif": null
       },
       "hmld": {
-       "obj": 569.2,
+       "obj": 55.5,
        "real": null,
        "dif": null
       },
-      "hsr": {
-       "obj": 129.5,
-       "real": null,
-       "dif": null
-      },
-      "sprint": {
-       "obj": 2.3,
-       "real": null,
-       "dif": null
-      },
-      "acc": {
-       "obj": 13.6,
-       "real": null,
-       "dif": null
-      },
-      "dec": {
-       "obj": 15.8,
-       "real": null,
-       "dif": null
-      },
+      "hsr": null,
+      "sprint": null,
+      "acc": null,
+      "dec": null,
       "velMax": null,
       "playerLoad": null,
       "duracion": null,
@@ -228952,32 +228936,32 @@ window.GPS_DATA_ALL = {
     ],
     "teamAvg": {
      "distancia": {
-      "obj": 4456.4,
+      "obj": 4270.8,
       "real": null,
       "dif": null
      },
      "hmld": {
-      "obj": 550.6,
+      "obj": 524.9,
       "real": null,
       "dif": null
      },
      "hsr": {
-      "obj": 293.6,
+      "obj": 311.8,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 4.2,
+      "obj": 4.4,
       "real": null,
       "dif": null
      },
      "acc": {
-      "obj": 19.2,
+      "obj": 19.8,
       "real": null,
       "dif": null
      },
      "dec": {
-      "obj": 27.9,
+      "obj": 29.2,
       "real": null,
       "dif": null
      },
@@ -233957,37 +233941,37 @@ window.GPS_DATA_ALL = {
      "jugador": "Fontanet, B.",
      "grupo": "D",
      "distancia": {
-      "obj": 21544.9,
+      "obj": 17833.3,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "hmld": {
-      "obj": 2022.2,
+      "obj": 1508.5,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "hsr": {
-      "obj": 423,
+      "obj": 293.5,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
-      "obj": 8,
+      "obj": 5.7,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "acc": {
-      "obj": 53.5,
+      "obj": 39.9,
       "real": null,
       "dif": null,
       "objFecha": null
      },
      "dec": {
-      "obj": 52.8,
+      "obj": 37,
       "real": null,
       "dif": null,
       "objFecha": null
@@ -233996,39 +233980,39 @@ window.GPS_DATA_ALL = {
    ],
    "teamAvg": {
     "distancia": {
-     "obj": 22848,
+     "obj": 22662.4,
      "real": 0.0,
-     "dif": -22848.0,
+     "dif": -22662.4,
      "objFecha": 0.0
     },
     "hmld": {
-     "obj": 3155.8,
+     "obj": 3130.1,
      "real": 0.0,
-     "dif": -3155.8,
+     "dif": -3130.1,
      "objFecha": 0.0
     },
     "hsr": {
-     "obj": 822.2,
+     "obj": 815.7,
      "real": 0.0,
-     "dif": -822.2,
+     "dif": -815.7,
      "objFecha": 0.0
     },
     "sprint": {
-     "obj": 12.4,
+     "obj": 12.2,
      "real": 0.0,
-     "dif": -12.4,
+     "dif": -12.2,
      "objFecha": 0.0
     },
     "acc": {
-     "obj": 69,
+     "obj": 68.3,
      "real": 0.0,
-     "dif": -69.0,
+     "dif": -68.3,
      "objFecha": 0.0
     },
     "dec": {
-     "obj": 83.8,
+     "obj": 83.1,
      "real": 0.0,
-     "dif": -83.8,
+     "dif": -83.1,
      "objFecha": 0.0
     }
    },
@@ -234741,32 +234725,32 @@ window.GPS_DATA_ALL = {
      "jugador": "Fontanet, B.",
      "grupo": "D",
      "distancia": {
-      "obj": 21544.9,
+      "obj": 17833.3,
       "real": null,
       "dif": null
      },
      "hmld": {
-      "obj": 2022.2,
+      "obj": 1508.5,
       "real": null,
       "dif": null
      },
      "hsr": {
-      "obj": 423,
+      "obj": 293.5,
       "real": null,
       "dif": null
      },
      "sprint": {
-      "obj": 8,
+      "obj": 5.7,
       "real": null,
       "dif": null
      },
      "acc": {
-      "obj": 53.5,
+      "obj": 39.9,
       "real": null,
       "dif": null
      },
      "dec": {
-      "obj": 52.8,
+      "obj": 37,
       "real": null,
       "dif": null
      }
@@ -234774,34 +234758,34 @@ window.GPS_DATA_ALL = {
    ],
    "teamAvg": {
     "distancia": {
-     "obj": 22848,
+     "obj": 22662.4,
      "real": 0,
-     "dif": -22848
+     "dif": -22662.4
     },
     "hmld": {
-     "obj": 3155.8,
+     "obj": 3130.1,
      "real": 0,
-     "dif": -3155.8
+     "dif": -3130.1
     },
     "hsr": {
-     "obj": 822.2,
+     "obj": 815.7,
      "real": 0,
-     "dif": -822.2
+     "dif": -815.7
     },
     "sprint": {
-     "obj": 12.4,
+     "obj": 12.2,
      "real": 0,
-     "dif": -12.4
+     "dif": -12.2
     },
     "acc": {
-     "obj": 69,
+     "obj": 68.3,
      "real": 0,
-     "dif": -69
+     "dif": -68.3
     },
     "dec": {
-     "obj": 83.8,
+     "obj": 83.1,
      "real": 0,
-     "dif": -83.8
+     "dif": -83.1
     }
    },
    "nota": "Acumulado de toda la semana: sesiones de entrenamiento + partido(s). Objetivo de la semana completa de Microciclo 23 (Lunes MD+1 individual según rol en J15 + Miércoles MD-4 + Jueves MD-3 + Viernes MD-2 + Sábado MD-1). Acumulado (Real) pendiente de cargar sesión a sesión."
