@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-14 10:19",
+  "generado": "2026-12-14 10:22",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-22)"
  },
  "refPartido": {
@@ -3971,12 +3971,12 @@ window.GPS_DATA_ALL = {
     "dorsal": 26,
     "jugador": "Fontanet, B.",
     "grupo": "D",
-    "distancia": 9015.3,
-    "hmld": 916.2,
-    "hsr": 216.1,
-    "sprint": 5.8,
-    "acc": 18.3,
-    "dec": 22.2,
+    "distancia": 9052.5,
+    "hmld": 925.5,
+    "hsr": 215.8,
+    "sprint": 5.7,
+    "acc": 19.5,
+    "dec": 22.6,
     "velMax": 32.54,
     "partidos": 9,
     "datosRef": [
@@ -4110,18 +4110,33 @@ window.GPS_DATA_ALL = {
        "acc": 15,
        "dec": 17
       }
+     },
+     {
+      "key": "Juvenil",
+      "fecha": "2026-12-13",
+      "min": 97.37,
+      "T": 97.4,
+      "peso": 1.0,
+      "valores": {
+       "distancia": 9332.9,
+       "hmld": 995.3,
+       "hsr": 214.1,
+       "sprint": 5.0,
+       "acc": 28.0,
+       "dec": 26.0
+      }
      }
     ],
     "refCambio": {
      "key": "Juvenil",
-     "fecha": "2026-11-29",
+     "fecha": "2026-12-13",
      "previo": {
-      "distancia": 9038.3,
-      "hmld": 931.5,
-      "hsr": 219.4,
-      "sprint": 6.1,
-      "acc": 18.8,
-      "dec": 23.0,
+      "distancia": 9015.3,
+      "hmld": 916.2,
+      "hsr": 216.1,
+      "sprint": 5.8,
+      "acc": 18.3,
+      "dec": 22.2,
       "velMax": 32.54
      }
     },
@@ -4130,7 +4145,7 @@ window.GPS_DATA_ALL = {
    }
   ],
   "teamAvg": {
-   "distancia": 10466,
+   "distancia": 10468,
    "hmld": 1654,
    "hsr": 496,
    "sprint": 10,
@@ -4191,7 +4206,8 @@ window.GPS_DATA_ALL = {
    "[pipeline J13] ACTUALIZACIÓN 2026-11-28 (J13): REF_PARTIDO = media ponderada por minutos de pretemporada (peso 1) y cada partido de Liga (peso = minutos jugados / duración), estimados a la duración real (96.0') con fórmula de fatiga. 14 jugadores con GPS real: PAYERAS, M., MARTIN, A., BONET, G., RIERA, N., CHERTA, J., CABALLERO, R., ANDONE, F., MARTIN, M., LOPEZ, I., CATALA, A., BOVER, R., SOLER, M., BAH, A., LLINARES, I.. AVISO cameos cortos (extrapolación agresiva): CABALLERO, R. (28'), MARTIN, M. (14').",
    "[pipeline Extra_29-11] ACTUALIZACIÓN 2026-11-29 (Extra_29-11): REF_PARTIDO = media ponderada por minutos de pretemporada (peso 1) y cada partido de Liga (peso = minutos jugados / duración), estimados a la duración real (91.8') con fórmula de fatiga. 1 jugadores con GPS real: FONTANET, B..",
    "[pipeline J14] ACTUALIZACIÓN 2026-12-06 (J14): REF_PARTIDO = media ponderada por minutos de pretemporada (peso 1) y cada partido de Liga (peso = minutos jugados / duración), estimados a la duración real (97.9') con fórmula de fatiga. 12 jugadores con GPS real: MARTIN, A., BONET, G., RIERA, N., CHERTA, J., CABALLERO, R., MARTIN, M., HERNANDEZ, P., CATALA, R., LOPEZ, I., CATALA, A., BAH, A., LLINARES, I.. AVISO cameos cortos (extrapolación agresiva): CATALA, R. (28').",
-   "[pipeline J15] ACTUALIZACIÓN 2026-12-13 (J15): REF_PARTIDO = media ponderada por minutos de pretemporada (peso 1) y cada partido de Liga (peso = minutos jugados / duración), estimados a la duración real (97.0') con fórmula de fatiga. 14 jugadores con GPS real: PAYERAS, M., BONET, G., RIERA, N., CHERTA, J., CABALLERO, R., ANDONE, F., MARTIN, M., HERNANDEZ, P., CATALA, R., LOPEZ, I., CATALA, A., BOVER, R., BAH, A., LLINARES, I.. AVISO cameos cortos (extrapolación agresiva): MARTIN, M. (7'), CATALA, R. (16')."
+   "[pipeline J15] ACTUALIZACIÓN 2026-12-13 (J15): REF_PARTIDO = media ponderada por minutos de pretemporada (peso 1) y cada partido de Liga (peso = minutos jugados / duración), estimados a la duración real (97.0') con fórmula de fatiga. 14 jugadores con GPS real: PAYERAS, M., BONET, G., RIERA, N., CHERTA, J., CABALLERO, R., ANDONE, F., MARTIN, M., HERNANDEZ, P., CATALA, R., LOPEZ, I., CATALA, A., BOVER, R., BAH, A., LLINARES, I.. AVISO cameos cortos (extrapolación agresiva): MARTIN, M. (7'), CATALA, R. (16').",
+   "[pipeline Extra_13-12] ACTUALIZACIÓN 2026-12-13 (Extra_13-12): REF_PARTIDO = media ponderada por minutos de pretemporada (peso 1) y cada partido de Liga (peso = minutos jugados / duración), estimados a la duración real (97.4') con fórmula de fatiga. 1 jugadores con GPS real: FONTANET, B.."
   ]
  },
  "coeficientes": {
@@ -222704,7 +222720,60 @@ window.GPS_DATA_ALL = {
     "objNota": "OBJETIVO = REF_PARTIDO previa al partido escalada a los minutos jugados (fórmula de fatiga, duración 97.0'). Estimados por fallo de GPS: sin cumplimiento."
    }
   },
-  "extras": {},
+  "extras": {
+   "Extra_13-12": {
+    "date": "2026-12-13",
+    "titulo": "SESIÓN EXTRA · Domingo 13/12/2026 — Juv CONSTANCIA",
+    "nota": "Sesión adicional para Fontanet, B. NO cuenta para la media del equipo, NO se compara contra objetivo y NO entra en Disponibilidad y Minutos. SÍ se suma al Acumulado individual y al ACWR (PL, HSR y Sprint) de estos jugadores. Partido con el juvenil vs Constancia (97')",
+    "players": [
+     {
+      "dorsal": 26,
+      "jugador": "Fontanet, B.",
+      "grupo": "D",
+      "distancia": {
+       "obj": null,
+       "real": 9330,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": 995,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": 214,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": 5,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": 28,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": 26,
+       "dif": null
+      },
+      "velMax": 29.29,
+      "playerLoad": 761,
+      "duracion": "97.4"
+     }
+    ],
+    "soloJugadores": [
+     26
+    ],
+    "partidoFilial": [
+     26
+    ],
+    "rival": "Constancia"
+   }
+  },
   "cargasObjetivo": {
    "players": [
     {
@@ -223533,38 +223602,38 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 18932,
-      "real": 17918,
-      "dif": -1014,
+      "real": 27248,
+      "dif": 8316,
       "objFecha": 18932.0
      },
      "hmld": {
       "obj": 1818.8,
-      "real": 2138,
-      "dif": 319.2,
+      "real": 3133,
+      "dif": 1314.2,
       "objFecha": 1818.8
      },
      "hsr": {
       "obj": 406.3,
-      "real": 834,
-      "dif": 427.7,
+      "real": 1048,
+      "dif": 641.7,
       "objFecha": 406.3
      },
      "sprint": {
       "obj": 8.1,
-      "real": 15,
-      "dif": 6.9,
+      "real": 20,
+      "dif": 11.9,
       "objFecha": 8.1
      },
      "acc": {
       "obj": 43.4,
-      "real": 48,
-      "dif": 4.6,
+      "real": 76,
+      "dif": 32.6,
       "objFecha": 43.4
      },
      "dec": {
       "obj": 46.1,
-      "real": 50,
-      "dif": 3.9,
+      "real": 76,
+      "dif": 29.9,
       "objFecha": 46.1
      }
     }
@@ -223572,38 +223641,38 @@ window.GPS_DATA_ALL = {
    "teamAvg": {
     "distancia": {
      "obj": 21773.8,
-     "real": 20805.7,
-     "dif": -968.1,
+     "real": 21272.2,
+     "dif": -501.6,
      "objFecha": 21773.8
     },
     "hmld": {
      "obj": 2967.6,
-     "real": 2925.5,
-     "dif": -42.1,
+     "real": 2975.2,
+     "dif": 7.6,
      "objFecha": 2967.6
     },
     "hsr": {
      "obj": 769.5,
-     "real": 907.8,
-     "dif": 138.3,
+     "real": 918.5,
+     "dif": 149.0,
      "objFecha": 769.5
     },
     "sprint": {
      "obj": 11.4,
-     "real": 17.4,
-     "dif": 6.0,
+     "real": 17.6,
+     "dif": 6.2,
      "objFecha": 11.4
     },
     "acc": {
      "obj": 62.4,
-     "real": 66.0,
-     "dif": 3.6,
+     "real": 67.3,
+     "dif": 4.9,
      "objFecha": 62.4
     },
     "dec": {
      "obj": 76.7,
-     "real": 79.0,
-     "dif": 2.3,
+     "real": 80.3,
+     "dif": 3.6,
      "objFecha": 76.7
     }
    },
@@ -224317,66 +224386,66 @@ window.GPS_DATA_ALL = {
      "grupo": "D",
      "distancia": {
       "obj": 18932,
-      "real": 17918,
-      "dif": -1014
+      "real": 27248,
+      "dif": 8316
      },
      "hmld": {
       "obj": 1818.8,
-      "real": 2138,
-      "dif": 319.2
+      "real": 3133,
+      "dif": 1314.2
      },
      "hsr": {
       "obj": 406.3,
-      "real": 834,
-      "dif": 427.7
+      "real": 1048,
+      "dif": 641.7
      },
      "sprint": {
       "obj": 8.1,
-      "real": 15,
-      "dif": 6.9
+      "real": 20,
+      "dif": 11.9
      },
      "acc": {
       "obj": 43.4,
-      "real": 48,
-      "dif": 4.6
+      "real": 76,
+      "dif": 32.6
      },
      "dec": {
       "obj": 46.1,
-      "real": 50,
-      "dif": 3.9
+      "real": 76,
+      "dif": 29.9
      }
     }
    ],
    "teamAvg": {
     "distancia": {
      "obj": 21773.8,
-     "real": 20805.7,
-     "dif": -968.1
+     "real": 21272.2,
+     "dif": -501.6
     },
     "hmld": {
      "obj": 2967.6,
-     "real": 2925.5,
-     "dif": -42.1
+     "real": 2975.2,
+     "dif": 7.6
     },
     "hsr": {
      "obj": 769.5,
-     "real": 907.8,
-     "dif": 138.3
+     "real": 918.5,
+     "dif": 149
     },
     "sprint": {
      "obj": 11.4,
-     "real": 17.4,
-     "dif": 6
+     "real": 17.6,
+     "dif": 6.2
     },
     "acc": {
      "obj": 62.4,
-     "real": 66,
-     "dif": 3.6
+     "real": 67.3,
+     "dif": 4.9
     },
     "dec": {
      "obj": 76.7,
-     "real": 79,
-     "dif": 2.3
+     "real": 80.3,
+     "dif": 3.6
     }
    },
    "nota": "Acumulado de toda la semana: sesiones de entrenamiento + partido(s). Objetivo de la semana completa de Microciclo 22 (Lunes MD+1 individual según rol en J14 + Miércoles MD-4 + Jueves MD-3 + Viernes MD-2 + Sábado MD-1). Acumulado (Real) pendiente de cargar sesión a sesión."
@@ -227827,21 +227896,21 @@ window.GPS_DATA_ALL = {
      "dorsal": 26,
      "jugador": "Fontanet, B.",
      "grupo": "D",
-     "acwr": 0.77,
-     "cargaAguda": 219.3,
-     "cargaCronica": 286.3,
+     "acwr": 1.05,
+     "cargaAguda": 328,
+     "cargaCronica": 313.5,
      "plS99": 409,
      "plS100": 347,
      "plS101": 530,
      "plS102": 249,
      "plS103": 0,
      "plJ15": 0,
-     "acwrHsr": 0.89,
-     "cargaAgudaHsr": 119.1,
-     "cargaCronicaHsr": 133.4,
-     "acwrSprint": 0.81,
-     "cargaAgudaSprint": 2.1,
-     "cargaCronicaSprint": 2.6,
+     "acwrHsr": 1.06,
+     "cargaAgudaHsr": 149.7,
+     "cargaCronicaHsr": 141.1,
+     "acwrSprint": 1.01,
+     "cargaAgudaSprint": 2.9,
+     "cargaCronicaSprint": 2.8,
      "serie": {
       "pl": [
        538,
@@ -227871,7 +227940,7 @@ window.GPS_DATA_ALL = {
        530,
        249,
        0,
-       0
+       761
       ],
       "aguda": [
        272,
@@ -227901,7 +227970,7 @@ window.GPS_DATA_ALL = {
        246,
        247,
        219,
-       219
+       328
       ],
       "cronica": [
        278,
@@ -227931,7 +228000,7 @@ window.GPS_DATA_ALL = {
        286,
        295,
        286,
-       286
+       314
       ],
       "acwr": [
        0.98,
@@ -227961,7 +228030,7 @@ window.GPS_DATA_ALL = {
        0.86,
        0.84,
        0.77,
-       0.77
+       1.05
       ],
       "ses": [
        "",
@@ -227991,25 +228060,25 @@ window.GPS_DATA_ALL = {
        "S101",
        "S102",
        "",
-       ""
+       "J15"
       ]
      }
     }
    ],
    "teamAvg": {
-    "acwr": 1.03,
-    "cargaAguda": 375,
-    "cargaCronica": 368.9,
+    "acwr": 1.04,
+    "cargaAguda": 380.2,
+    "cargaCronica": 370.2,
     "plS99": null,
     "plS100": null,
     "plS101": null,
     "plS102": null,
     "plS103": null,
     "plJ15": null,
-    "acwrHsr": 1.09,
-    "cargaAgudaHsr": 164.9,
-    "cargaCronicaHsr": 159.8,
-    "acwrSprint": 1.16,
+    "acwrHsr": 1.1,
+    "cargaAgudaHsr": 166.4,
+    "cargaCronicaHsr": 160.1,
+    "acwrSprint": 1.17,
     "cargaAgudaSprint": 3.2,
     "cargaCronicaSprint": 2.9
    },
@@ -228073,7 +228142,7 @@ window.GPS_DATA_ALL = {
      684,
      306,
      328,
-     720
+     723
     ],
     "aguda": [
      391,
@@ -228103,7 +228172,7 @@ window.GPS_DATA_ALL = {
      389,
      386,
      385,
-     375
+     380
     ],
     "cronica": [
      350,
@@ -228133,7 +228202,7 @@ window.GPS_DATA_ALL = {
      366,
      366,
      366,
-     369
+     370
     ],
     "acwr": [
      1.12,
@@ -228163,7 +228232,7 @@ window.GPS_DATA_ALL = {
      1.06,
      1.05,
      1.05,
-     1.03
+     1.04
     ],
     "ses": [
      "",
