@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-12 12:25",
+  "generado": "2026-12-14 09:17",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-22)"
  },
  "refPartido": {
@@ -221402,17 +221402,17 @@ window.GPS_DATA_ALL = {
       "grupo": "DL",
       "distancia": {
        "obj": null,
-       "real": 3517,
+       "real": 3960,
        "dif": null
       },
       "hmld": {
        "obj": null,
-       "real": 1001,
+       "real": 947,
        "dif": null
       },
       "hsr": {
        "obj": null,
-       "real": 447,
+       "real": 488,
        "dif": null
       },
       "sprint": {
@@ -221427,12 +221427,12 @@ window.GPS_DATA_ALL = {
       },
       "dec": {
        "obj": null,
-       "real": 21,
+       "real": 25,
        "dif": null
       },
       "velMax": 29.4,
-      "playerLoad": 340,
-      "duracion": "53",
+      "playerLoad": 412,
+      "duracion": "61.5",
       "distSprint": 134,
       "estado": "rehab"
      },
@@ -223131,19 +223131,19 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": null,
-      "real": 14868,
+      "real": 15311,
       "dif": null,
       "objFecha": null
      },
      "hmld": {
       "obj": null,
-      "real": 2505,
+      "real": 2451,
       "dif": null,
       "objFecha": null
      },
      "hsr": {
       "obj": null,
-      "real": 872,
+      "real": 913,
       "dif": null,
       "objFecha": null
      },
@@ -223161,7 +223161,7 @@ window.GPS_DATA_ALL = {
      },
      "dec": {
       "obj": null,
-      "real": 79,
+      "real": 83,
       "dif": null,
       "objFecha": null
      }
@@ -223945,17 +223945,17 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": null,
-      "real": 14868,
+      "real": 15311,
       "dif": null
      },
      "hmld": {
       "obj": null,
-      "real": 2505,
+      "real": 2451,
       "dif": null
      },
      "hsr": {
       "obj": null,
-      "real": 872,
+      "real": 913,
       "dif": null
      },
      "sprint": {
@@ -223970,7 +223970,7 @@ window.GPS_DATA_ALL = {
      },
      "dec": {
       "obj": null,
-      "real": 79,
+      "real": 83,
       "dif": null
      }
     },
@@ -226770,18 +226770,18 @@ window.GPS_DATA_ALL = {
      "dorsal": 20,
      "jugador": "Bejarano, A.",
      "grupo": "DL",
-     "acwr": 0.96,
-     "cargaAguda": 212.6,
-     "cargaCronica": 220.5,
+     "acwr": 1,
+     "cargaAguda": 222.9,
+     "cargaCronica": 223,
      "plS99": 293,
      "plS100": 0,
      "plS101": 629,
      "plS102": 226,
-     "plS103": 340,
+     "plS103": 412,
      "plJ15": null,
-     "acwrHsr": 2.51,
-     "cargaAgudaHsr": 124.6,
-     "cargaCronicaHsr": 49.6,
+     "acwrHsr": 2.56,
+     "cargaAgudaHsr": 130.4,
+     "cargaCronicaHsr": 51,
      "acwrSprint": 2.53,
      "cargaAgudaSprint": 1.7,
      "cargaCronicaSprint": 0.7,
@@ -226814,7 +226814,7 @@ window.GPS_DATA_ALL = {
        0,
        629,
        226,
-       340
+       412
       ],
       "aguda": [
        30,
@@ -226844,7 +226844,7 @@ window.GPS_DATA_ALL = {
        225,
        285,
        252,
-       213
+       223
       ],
       "cronica": [
        7,
@@ -226874,7 +226874,7 @@ window.GPS_DATA_ALL = {
        185,
        208,
        216,
-       220
+       223
       ],
       "acwr": [
        4.29,
@@ -226904,7 +226904,7 @@ window.GPS_DATA_ALL = {
        1.22,
        1.37,
        1.17,
-       0.96
+       1
       ],
       "ses": [
        "",
@@ -227801,8 +227801,8 @@ window.GPS_DATA_ALL = {
    ],
    "teamAvg": {
     "acwr": 1.04,
-    "cargaAguda": 384.5,
-    "cargaCronica": 369.9,
+    "cargaAguda": 385,
+    "cargaCronica": 370,
     "plS99": null,
     "plS100": null,
     "plS101": null,
@@ -227810,7 +227810,7 @@ window.GPS_DATA_ALL = {
     "plS103": null,
     "plJ15": null,
     "acwrHsr": 1.11,
-    "cargaAgudaHsr": 171.7,
+    "cargaAgudaHsr": 172,
     "cargaCronicaHsr": 160.8,
     "acwrSprint": 1.18,
     "cargaAgudaSprint": 3.3,
@@ -227876,7 +227876,7 @@ window.GPS_DATA_ALL = {
      548,
      684,
      306,
-     325
+     328
     ],
     "aguda": [
      381,
@@ -227906,7 +227906,7 @@ window.GPS_DATA_ALL = {
      386,
      389,
      386,
-     384
+     385
     ],
     "cronica": [
      344,
