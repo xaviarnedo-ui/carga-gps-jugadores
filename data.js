@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-16 12:39",
+  "generado": "2026-12-16 12:40",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-23)"
  },
  "refPartido": {
@@ -1666,7 +1666,7 @@ window.GPS_DATA_ALL = {
       "velMax": 31.92
      }
     },
-    "dispo": "rehab",
+    "dispo": "baja",
     "primeraFecha": "2026-07-16"
    },
    {
@@ -4497,7 +4497,7 @@ window.GPS_DATA_ALL = {
   {
    "id": 14,
    "dorsal": 10,
-   "tipo": "Edema en sóleo",
+   "tipo": "Edema óseo en el tobillo",
    "baja": "2026-12-02",
    "alta": "2026-12-11",
    "nota": "",
@@ -230796,7 +230796,7 @@ window.GPS_DATA_ALL = {
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Andone, F. · Bejarano, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Andone, F."
    },
    "S107": {
     "date": "2026-12-18",
@@ -231611,7 +231611,7 @@ window.GPS_DATA_ALL = {
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Andone, F. · Bejarano, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Andone, F."
    },
    "S108": {
     "date": "2026-12-19",
@@ -232350,7 +232350,7 @@ window.GPS_DATA_ALL = {
      "velMax": null,
      "playerLoad": null
     },
-    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Andone, F. · Bejarano, A."
+    "notaDia": "Rehab (informativo, sin objetivo; no cuenta para la MEDIA EQUIPO, sí para Acumulado individual y ACWR): Bejarano, A. Lesionados / no disponibles (sin sesión ni objetivo): Andone, F."
    }
   },
   "partidos": {
