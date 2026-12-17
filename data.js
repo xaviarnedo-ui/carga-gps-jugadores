@@ -4,7 +4,7 @@ window.GPS_DATA_ALL = {
  "meta": {
   "temporada": "2026-27",
   "club": "AT BALEARES",
-  "generado": "2026-12-17 12:53",
+  "generado": "2026-12-17 12:56",
   "fuente": "AT BALEARES 26-27/GPS (Microciclo 1-23)"
  },
  "refPartido": {
@@ -233250,7 +233250,57 @@ window.GPS_DATA_ALL = {
     "objNota": "OBJETIVO = REF_PARTIDO previa al partido escalada a los minutos jugados (fórmula de fatiga, duración 97.0'). Estimados por fallo de GPS: sin cumplimiento."
    }
   },
-  "extras": {},
+  "extras": {
+   "Extra_15-12": {
+    "date": "2026-12-15",
+    "titulo": "SESIÓN EXTRA · Martes 15/12/2026 — fuera de la planificación semanal",
+    "nota": "Sesión adicional para Bejarano, A. NO cuenta para la media del equipo, NO se compara contra objetivo y NO entra en Disponibilidad y Minutos. SÍ se suma al Acumulado individual y al ACWR (PL, HSR y Sprint) de estos jugadores.",
+    "players": [
+     {
+      "dorsal": 20,
+      "jugador": "Bejarano, A.",
+      "grupo": "DL",
+      "distancia": {
+       "obj": null,
+       "real": 3044,
+       "dif": null
+      },
+      "hmld": {
+       "obj": null,
+       "real": 623,
+       "dif": null
+      },
+      "hsr": {
+       "obj": null,
+       "real": 161,
+       "dif": null
+      },
+      "sprint": {
+       "obj": null,
+       "real": 2,
+       "dif": null
+      },
+      "acc": {
+       "obj": null,
+       "real": 14,
+       "dif": null
+      },
+      "dec": {
+       "obj": null,
+       "real": 27,
+       "dif": null
+      },
+      "velMax": 27.98,
+      "playerLoad": 300,
+      "duracion": "43.8",
+      "distSprint": 59
+     }
+    ],
+    "soloJugadores": [
+     20
+    ]
+   }
+  },
   "cargasObjetivo": {
    "players": [
     {
@@ -233874,37 +233924,37 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": null,
-      "real": 12900,
+      "real": 15944,
       "dif": null,
       "objFecha": null
      },
      "hmld": {
       "obj": null,
-      "real": 1817,
+      "real": 2440,
       "dif": null,
       "objFecha": null
      },
      "hsr": {
       "obj": null,
-      "real": 603,
+      "real": 764,
       "dif": null,
       "objFecha": null
      },
      "sprint": {
       "obj": null,
-      "real": 14,
+      "real": 16,
       "dif": null,
       "objFecha": null
      },
      "acc": {
       "obj": null,
-      "real": 34,
+      "real": 48,
       "dif": null,
       "objFecha": null
      },
      "dec": {
       "obj": null,
-      "real": 39,
+      "real": 66,
       "dif": null,
       "objFecha": null
      }
@@ -234688,32 +234738,32 @@ window.GPS_DATA_ALL = {
      "grupo": "DL",
      "distancia": {
       "obj": null,
-      "real": 12900,
+      "real": 15944,
       "dif": null
      },
      "hmld": {
       "obj": null,
-      "real": 1817,
+      "real": 2440,
       "dif": null
      },
      "hsr": {
       "obj": null,
-      "real": 603,
+      "real": 764,
       "dif": null
      },
      "sprint": {
       "obj": null,
-      "real": 14,
+      "real": 16,
       "dif": null
      },
      "acc": {
       "obj": null,
-      "real": 34,
+      "real": 48,
       "dif": null
      },
      "dec": {
       "obj": null,
-      "real": 39,
+      "real": 66,
       "dif": null
      }
     },
@@ -237513,20 +237563,20 @@ window.GPS_DATA_ALL = {
      "dorsal": 20,
      "jugador": "Bejarano, A.",
      "grupo": "DL",
-     "acwr": 1.2,
-     "cargaAguda": 288.6,
-     "cargaCronica": 240.3,
+     "acwr": 1.32,
+     "cargaAguda": 331.4,
+     "cargaCronica": 251,
      "plS104": 482,
      "plS105": 585,
      "plS106": 315,
      "plS107": null,
      "plS108": null,
      "plJ16": null,
-     "acwrHsr": 2.15,
-     "cargaAgudaHsr": 155.9,
-     "cargaCronicaHsr": 72.6,
-     "acwrSprint": 2.55,
-     "cargaAgudaSprint": 3,
+     "acwrHsr": 2.28,
+     "cargaAgudaHsr": 178.9,
+     "cargaCronicaHsr": 78.3,
+     "acwrSprint": 2.63,
+     "cargaAgudaSprint": 3.3,
      "cargaCronicaSprint": 1.2,
      "serie": {
       "pl": [
@@ -237555,7 +237605,7 @@ window.GPS_DATA_ALL = {
        412,
        0,
        482,
-       0,
+       300,
        585,
        315
       ],
@@ -237585,9 +237635,9 @@ window.GPS_DATA_ALL = {
        223,
        223,
        250,
-       250,
-       333,
-       289
+       293,
+       376,
+       331
       ],
       "cronica": [
        48,
@@ -237615,9 +237665,9 @@ window.GPS_DATA_ALL = {
        223,
        223,
        225,
-       225,
-       229,
-       240
+       236,
+       240,
+       251
       ],
       "acwr": [
        3.98,
@@ -237645,9 +237695,9 @@ window.GPS_DATA_ALL = {
        1.0,
        1.0,
        1.11,
-       1.11,
-       1.45,
-       1.2
+       1.24,
+       1.57,
+       1.32
       ],
       "ses": [
        "",
@@ -237675,7 +237725,7 @@ window.GPS_DATA_ALL = {
        "",
        "",
        "S104",
-       "",
+       "Extra",
        "S105",
        "S106"
       ]
@@ -238543,9 +238593,9 @@ window.GPS_DATA_ALL = {
     }
    ],
    "teamAvg": {
-    "acwr": 1.07,
-    "cargaAguda": 389.1,
-    "cargaCronica": 367.5,
+    "acwr": 1.08,
+    "cargaAguda": 391.2,
+    "cargaCronica": 368,
     "plS104": null,
     "plS105": null,
     "plS106": null,
@@ -238553,10 +238603,10 @@ window.GPS_DATA_ALL = {
     "plS108": null,
     "plJ16": null,
     "acwrHsr": 1.06,
-    "cargaAgudaHsr": 164.9,
-    "cargaCronicaHsr": 160,
+    "cargaAgudaHsr": 166,
+    "cargaCronicaHsr": 160.3,
     "acwrSprint": 1.06,
-    "cargaAgudaSprint": 3,
+    "cargaAgudaSprint": 3.1,
     "cargaCronicaSprint": 2.9
    },
    "nota": "Carga aguda = Σ métrica de los últimos 7 días naturales ÷ 7 · Carga crónica = Σ últimos 28 días ÷ 28 · ACWR = aguda ÷ crónica (sobre totales sin redondear). Los días sin sesión cuentan como 0. La media del equipo excluye a jugadores con ACWR = 0,00 (normalmente lesión/baja prolongada). Microciclo 23 EN CURSO (fecha de cálculo 17/12/2026). LEYENDA ACWR: AZUL < 0,80 (infracarga) · VERDE 0,80-1,30 (zona óptima) · AMARILLO 1,31-1,50 (precaución) · ROJO > 1,50 (riesgo de sobrecarga).",
@@ -238617,7 +238667,7 @@ window.GPS_DATA_ALL = {
      328,
      723,
      429,
-     0,
+     300,
      561,
      620
     ],
@@ -238647,9 +238697,9 @@ window.GPS_DATA_ALL = {
      385,
      380,
      389,
-     389,
-     398,
-     389
+     391,
+     400,
+     391
     ],
     "cronica": [
      359,
@@ -238677,8 +238727,8 @@ window.GPS_DATA_ALL = {
      366,
      366,
      364,
-     364,
      365,
+     366,
      368
     ],
     "acwr": [
@@ -238709,7 +238759,7 @@ window.GPS_DATA_ALL = {
      1.07,
      1.07,
      1.09,
-     1.07
+     1.08
     ],
     "ses": [
      "",
@@ -238737,7 +238787,7 @@ window.GPS_DATA_ALL = {
      "",
      "",
      "S104",
-     "",
+     "Extra",
      "S105",
      "S106"
     ]
