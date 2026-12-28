@@ -154,6 +154,8 @@ def role_from_title(a3, a2):
             r = ""
     # normaliza
     rr = r.upper()
+    if rr.startswith("SIN OBJETIVOS"):
+        return "Sin objetivos"
     if "SUPLENT" in rr:
         return "+1 Supl."
     if "TITULAR" in rr:
@@ -235,6 +237,18 @@ def marcar_proxies(ws, players):
                 p["proxyDe"] = src
 
 
+def _estados_sesion():
+    """{key: {dorsal(str): estado}} del registro de GPS/estados_jugadores.json."""
+    ruta = os.path.join(GPS_DIR, "estados_jugadores.json")
+    if not os.path.exists(ruta):
+        return {}
+    with open(ruta, encoding="utf-8") as f:
+        return {k: v.get("estados", {}) for k, v in json.load(f).get("sesiones", {}).items()}
+
+
+ESTADOS_SESION = _estados_sesion()
+
+
 def parse_session(ws):
     a1 = ws.cell(1, 1).value or ""
     a2 = ws.cell(2, 1).value or ""
@@ -245,6 +259,9 @@ def parse_session(ws):
     if mt:
         tipo = mt.group(1)
     role = role_from_title(a3, a2)
+    # semana sin objetivos: nadie lleva Dif; quién está en readaptación lo dice el registro de estados
+    sin_obj = role == "Sin objetivos"
+    est_dia = ESTADOS_SESION.get(ws.title[:-4], {}) if sin_obj else {}
     hi, hdr = header_row(ws)
     prows, media = player_rows(ws, hi)
 
@@ -277,7 +294,7 @@ def parse_session(ws):
         has_dif = any(rec[k] and rec[k]["dif"] is not None for k in METRICS)
         if not has_real:
             rec["estado"] = "na"
-        elif not has_dif:
+        elif (est_dia.get(str(rec["dorsal"])) == "rehab") if sin_obj else not has_dif:
             rec["estado"] = "rehab"
         players.append(rec)
 

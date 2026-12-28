@@ -84,10 +84,11 @@ def _competicion(key):
 
 
 def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
-          destino=None, n_prev=None, liga=True, dias=None, rivales=None):
+          destino=None, n_prev=None, liga=True, dias=None, rivales=None, sin_objetivos=False):
     """dias: 7 entradas de lunes a domingo — día de sesión ("MD+1", "MD-4"...), None (descanso) o la
     clave de un partido ("J9", "COPA1"). Por defecto la semana tipo: MD+1, descanso, MD-4, MD-3,
-    MD-2, MD-1 y partido. rivales: {clave_partido: rival}."""
+    MD-2, MD-1 y partido. rivales: {clave_partido: rival}.
+    sin_objetivos: semana sin partido ni objetivos (parón): en `dias`, cualquier texto = entreno."""
     existentes = microciclos_existentes()
     n_prev = n_prev or max(existentes)
     n = n_prev + 1
@@ -106,7 +107,9 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
     partidos_sem = [(off, d) for off, d in enumerate(dias) if es_partido(d)]
     if not 1 <= len(estructura) <= 6:
         raise ValueError(f"La semana debe tener entre 1 y 6 sesiones (tiene {len(estructura)})")
-    if not partidos_sem:
+    if sin_objetivos and partidos_sem:
+        raise ValueError("Una semana sin objetivos no lleva partido")
+    if not partidos_sem and not sin_objetivos:
         raise ValueError("La semana no tiene ningún partido")
 
     wb = openpyxl.load_workbook(existentes[n_prev])
@@ -115,10 +118,24 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
         wt = openpyxl.load_workbook(C.TIPO_XLSX)
         ref = ref or referencia.ref_partido(wt)
         coefs = coefs or referencia.coeficientes(wt)
-    if tipo not in coefs:
+    if not sin_objetivos and tipo not in coefs:
         raise ValueError(f"No hay coeficientes para el Tipo {tipo} en Microciclo_Tipo.xlsx")
 
     ses = sesion.hojas_sesion(wb)
+    if not ses:
+        raise ValueError(f"Microciclo {n_prev}: no tiene ninguna sesión")
+    ult = max(int(re.match(r"S(\d+)", k).group(1)) for k, _, _ in ses)
+    if not any(C.SHEET_KEY_RE.match(x) and C.is_match_key(x[:-4]) for x in wb.sheetnames):
+        # la semana anterior no tuvo partido: la estructura (y el rol del MD+1) sale de la última que sí
+        plantel = set(filas_jugadores(ses[0][1])[0])
+        for k in sorted((k for k in existentes if k < n_prev), reverse=True):
+            wb = openpyxl.load_workbook(existentes[k])
+            if any(C.SHEET_KEY_RE.match(x) and C.is_match_key(x[:-4]) for x in wb.sheetnames):
+                break
+        ses = sesion.hojas_sesion(wb)
+        if ses and set(filas_jugadores(ses[0][1])[0]) != plantel:
+            raise ValueError(f"La plantilla del Microciclo {n_prev} no coincide con la del último con "
+                             f"partido: hay que actualizarla a mano antes de abrir")
     partidos = sorted((wb[x] for x in wb.sheetnames if C.SHEET_KEY_RE.match(x) and C.is_match_key(x[:-4])),
                       key=lambda w: fecha_hoja(w) or dt.date.min)
     if not ses or not partidos:
@@ -132,7 +149,6 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
     for x in [x for x in wb.sheetnames if x.lower().startswith("extra")]:
         del wb[x]
 
-    ult = max(int(re.match(r"S(\d+)", k).group(1)) for k, _, _ in ses)
     # semanas con más o menos sesiones que la anterior (descansos, dobles jornadas…)
     while len(ses) < len(estructura):
         k0, w0, f0 = ses[-1]
@@ -157,6 +173,10 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
                                f"REF_PARTIDO propio de cada jugador × {coef_txt}. Real pendiente de "
                                f"cargar. {LEYENDA}")
         ws.cell(3, 1).value = f"MICROCICLO {n} · TIPO {tipo} · {dia}"
+        if sin_objetivos:
+            ws.cell(2, 1).value = (f"Microciclo {n} — entrenamiento sin objetivos (semana sin partido): datos "
+                                   f"informativos. Cuentan para la MEDIA EQUIPO, el Acumulado y el ACWR.")
+            ws.cell(3, 1).value = f"MICROCICLO {n} · ENTRENAMIENTO · SIN OBJETIVOS"
         filas, media = filas_jugadores(ws)
         cols = [c + k for c in C.SES_OBJ_COL.values() for k in (1, 2)] + [C.SES_VMAX, C.SES_PL, C.SES_DUR, C.SES_DSPRINT]
         _limpia_filas(ws, cols, min(filas.values()), media)
@@ -164,7 +184,7 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
             vaciar(ws.cell(media, c))
         for d, r in filas.items():
             est = E.vigente(estados, d)
-            if est != C.FULL or d not in ref:
+            if sin_objetivos or est != C.FULL or d not in ref:
                 obj = None
             else:
                 clave_dia = dia + roles.get(d, "S") if dia == "MD+1" else dia
@@ -177,6 +197,8 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
         ws.cell(media + 1, 1).value = (
             f"Objetivo {dia} (Tipo {tipo}) — INDIVIDUAL por jugador (REF_PARTIDO propio × coeficiente"
             + (f" Titular/Suplente según minutos jugados en {prev_key})." if dia == "MD+1" else ")."))
+        if sin_objetivos:
+            ws.cell(media + 1, 1).value = "Objetivo: ninguno (entrenamiento sin objetivos)."
         nombres = {d: ws.cell(r, 2).value for d, r in filas.items()}
         est_dia = {d: E.vigente(estados, d) for d in filas}
         ws.cell(media + 2, 1).value = sesion.nota_estados(nombres, est_dia)
@@ -185,6 +207,9 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
     plantilla = ws_part_prev
     hojas_p = [plantilla] + [wb.copy_worksheet(plantilla) for _ in partidos_sem[1:]]
     info_p = []
+    if not partidos_sem:
+        hojas_p = []
+        del wb[plantilla.title]
     for ws, (off, pk) in zip(hojas_p, partidos_sem):
         fecha_p = lunes + dt.timedelta(days=off)
         comp = _competicion(pk)
@@ -214,6 +239,8 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
     por_off = {off: f"{k} ({dia})" for (k, dia, f) in claves for off in [(f - lunes).days]}
     por_off.update({(f - lunes).days: f"{k} vs {rivales.get(k, '—')} ({c.split(',')[0]}, {f:%d/%m})"
                     for k, f, c in info_p})
+    if sin_objetivos:
+        por_off = {(f - lunes).days: k for k, _, f in claves}
     partes = [por_off.get(o, f"Descanso ({DIAS_SEMANA[o]})") for o in range(7)]
     wa.cell(3, 1).value = (f"SEMANA: MICROCICLO {n} ({rango}) · TIPO {tipo} · SESIONES: " + " · ".join(partes))
     wa.cell(4, 1).value = (f"Objetivo de la semana completa de Microciclo {n} ("
@@ -221,6 +248,9 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
                                f" individual según rol en {prev_key}" if dia == "MD+1" else "")
                                         for _, dia, f in claves)
                            + "). Acumulado (Real) pendiente de cargar sesión a sesión.")
+    if sin_objetivos:
+        wa.cell(3, 1).value = f"SEMANA: MICROCICLO {n} ({rango}) · SIN OBJETIVOS · SESIONES: " + " · ".join(partes)
+        wa.cell(4, 1).value = "Semana sin partido ni objetivos: acumulado (Real) informativo, sesión a sesión."
     filas_a, media_a = filas_jugadores(wa)
     for rr in range(media_a + 1, media_a + 5):
         vaciar(wa.cell(rr, 1))
@@ -270,6 +300,8 @@ def cambiar_tipo(n, tipo, estados=None):
     from . import procesar as P
     ult = P._ultimo_partido_antes(ses[0][2])
     roles = roles_md1(ult) if ult is not None else {}
+    if any(sesion.sin_objetivos(ws) for _, ws, _ in ses):
+        raise ValueError(f"El Microciclo {n} es una semana sin objetivos: no tiene Tipo")
     hechos = []
     for key, ws, fecha in ses:
         viejo, dia = sesion.tipo_y_dia(ws)
@@ -350,7 +382,7 @@ def propagar_estados(n, dorsales, estados=None):
         filas, media = filas_jugadores(ws)
         tipo, dia = sesion.tipo_y_dia(ws)
         for d in dorsales:
-            if d not in filas:
+            if d not in filas or sesion.sin_objetivos(ws):
                 continue
             if E.vigente(estados, d) in (C.REHAB, C.LESION):
                 manual = E.objetivo_manual(key, d, estados) if E.vigente(estados, d) == C.REHAB else None

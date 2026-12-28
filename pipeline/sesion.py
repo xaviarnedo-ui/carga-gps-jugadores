@@ -26,6 +26,12 @@ def tipo_y_dia(ws):
     return (mt.group(1) if mt else None), (md.group(1) if md else None)
 
 
+def sin_objetivos(ws):
+    """Sesión de una semana abierta con `abrir --sin-objetivos` (p. ej. parón de Navidad): nadie lleva
+    objetivo, así que un full sin objetivo es lo normal (cuenta para la media y el ACWR)."""
+    return "SIN OBJETIVOS" in str(ws.cell(3, 1).value or "").upper()
+
+
 def hecha(ws):
     filas, _ = filas_jugadores(ws)
     return any(num(ws.cell(r, C.SES_PL).value) is not None
@@ -69,6 +75,11 @@ def ajustar_objetivos(wb, desde_key, dorsal, estado, ref, coefs, rol_md1=None):
         filas, _ = filas_jugadores(ws)
         if dorsal not in filas:
             continue
+        if sin_objetivos(ws):
+            tocadas.append(key)                       # solo cambia la nota de estados
+            if estado == C.DESCANSO:
+                break
+            continue
         fila = filas[dorsal]
         if estado in (C.REHAB, C.LESION) or (estado == C.DESCANSO and key == desde_key):
             from . import estados as E
@@ -108,7 +119,7 @@ def rellenar(ws, datos, estados_dia):
             raise ValueError(f"{ws.title}: {dorsal} marcado '{est}' pero no está en el PDF")
         if est not in (C.FULL, C.REHAB) and d is not None:
             raise ValueError(f"{ws.title}: {dorsal} está en el PDF pero marcado '{est}'")
-        if est == C.FULL and not tiene_objetivo(ws, fila):
+        if est == C.FULL and not tiene_objetivo(ws, fila) and not sin_objetivos(ws):
             raise ValueError(f"{ws.title}: {dorsal} es full pero no tiene Objetivo "
                              f"(¿vuelve de rehab/lesión? usa --estado {dorsal}=full)")
         manual = None

@@ -105,9 +105,11 @@ def main():
     a.add_argument("--publicar", action="store_true")
     a.add_argument("--sin-avisar", action="store_true")
     a = sub.add_parser("abrir")
-    a.add_argument("--tipo", required=True)
-    a.add_argument("--partido", required=True)
-    a.add_argument("--rival", required=True, help="rival del partido de --partido")
+    a.add_argument("--tipo")
+    a.add_argument("--partido")
+    a.add_argument("--rival", help="rival del partido de --partido")
+    a.add_argument("--sin-objetivos", action="store_true",
+                   help="semana sin partido ni objetivos (parón); con --dias=E,E,E,-,-,-,- (E = entreno)")
     a.add_argument("--lunes", required=True)
     a.add_argument("--dias", help="semana distinta, lunes a domingo separados por comas: día (MD+1...), "
                                   "'-' descanso o clave de partido. P. ej. MD+1,MD-2,MD-1,COPA1,MD-2,MD-1,J9")
@@ -183,15 +185,22 @@ def main():
     elif args.cmd == "abrir":
         dias = ([None if x.strip() in ("-", "") else x.strip().upper() for x in args.dias.split(",")]
                 if args.dias else None)
+        if args.sin_objetivos:
+            if not dias or args.tipo or args.partido:
+                sys.exit("--sin-objetivos necesita --dias y va sin --tipo ni --partido")
+        elif not (args.tipo and args.partido and args.rival):
+            sys.exit("abrir necesita --tipo, --partido y --rival (o --sin-objetivos)")
         destino, claves, partidos, roles = microciclo.abrir(
-            args.tipo.upper(), args.partido.upper(), args.rival, dt.date.fromisoformat(args.lunes),
+            (args.tipo or "").upper(), (args.partido or "").upper(), args.rival,
+            dt.date.fromisoformat(args.lunes), sin_objetivos=args.sin_objetivos,
             dias=dias, rivales={k.upper(): v for k, v in _pares(args.rival_de).items()})
         print(f"Creado {destino}")
         for k, dia, f in claves:
             print(f"  {k} {dia} {f:%a %d/%m}")
         for pk, pf in partidos:
             print(f"  {pk} {pf:%a %d/%m}")
-        print("  Titulares MD+1:", sorted(d for d, r in roles.items() if r == "T"))
+        if not args.sin_objetivos:
+            print("  Titulares MD+1:", sorted(d for d, r in roles.items() if r == "T"))
         disponibilidad.generar()
 
     elif args.cmd == "estado":

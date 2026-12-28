@@ -413,7 +413,9 @@ def _procesar_extra(wb, ruta, n, key, fecha, infs, alias, est, res, dry_run, not
     son jugadores de otro equipo). ref_duracion: si es un partido que debe contar para su
     REF_PARTIDO, duración real de ese partido (T) para la fórmula de fatiga.
     """
-    base = next(wb[x] for x in wb.sheetnames if C.SHEET_KEY_RE.match(x) and C.is_match_key(x[:-4]))
+    # la del partido o, en una semana sin partido, la de una sesión (mismas columnas de plantilla)
+    base = max((wb[x] for x in wb.sheetnames if C.SHEET_KEY_RE.match(x)),
+               key=lambda w: C.is_match_key(w.title[:-4]))
     nombres, grupos = plantilla_de(base)
     datos = {}
     for inf in infs:

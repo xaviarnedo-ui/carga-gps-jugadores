@@ -87,6 +87,8 @@ def generar(key, compensar=None, por_dorsal=True, sin_lesionados=False, bloque=N
     """partir: titulares (≥60' en el último partido) y suplentes por separado, cada grupo con su media
     (en el MD+1 se hace siempre)."""
     n, wb, ws = _buscar(key)
+    if sesion.sin_objetivos(ws):
+        raise ValueError(f"{key} es un entrenamiento sin objetivos: no hay hoja que generar")
     fecha = fecha_hoja(ws)
     tipo, dia = sesion.tipo_y_dia(ws)
     filas, media = filas_jugadores(ws)
