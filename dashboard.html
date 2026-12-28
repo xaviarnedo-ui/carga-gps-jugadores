@@ -316,7 +316,7 @@ function buildRAW(d){
     });
     // sesiones Extra (fuera de calendario): solo para la pestaña Lesionados, no entran en el resto
     Object.entries(m.extras||{}).forEach(([key,src])=>{
-      const row={mc:meta.n, key:key.replace("_"," "), date:src.date, isExtra:true, players:[]};
+      const row={mc:meta.n, key:key.replace("_"," "), date:src.date, isExtra:true, previa:!!src.previa, players:[]};
       src.players.forEach(pl=>{
         const mp={};
         METR.forEach(k=>{ const v=pl[k]; if(v && typeof v==="object") mp[k]=[null, (v.real===undefined?null:v.real)]; });
@@ -1376,7 +1376,7 @@ function viewMicrociclos(root){
 function acumuladoSemana(mc, filtro){
   const ses = RAW.sessions.filter(s=>s.mc===mc && !s.isMatch && (!filtro || filtro(s)));
   const hechas = ses.filter(sessionHasData);
-  const extras = filtro ? [] : RAW.extras.filter(s=>s.mc===mc);
+  const extras = filtro ? [] : RAW.extras.filter(s=>s.mc===mc && !s.previa);
   const filas = {};
   const f = d => filas[d] || (filas[d] = {d, obj:{}, objF:{}, acum:{}, pl:null, min:null, desde:null, parcial:false});
   const conObj = pr => RADAR_METRICS.some(k=>raw(pr,k).obj!=null);

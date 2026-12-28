@@ -9,6 +9,7 @@ Dif  = Acum − Obj.
 Semáforo del Acumulado = vs el objetivo "a fecha" (Obj de las sesiones ya cargadas).
 MEDIA EQUIPO = jugadores con Objetivo semanal (si aún no tienen real, cuenta 0).
 """
+import datetime as dt
 import re
 
 from . import config as C
@@ -20,11 +21,19 @@ def _extras(wb):
     return [wb[n] for n in wb.sheetnames if n.lower().startswith("extra") and n.endswith("_GPS")]
 
 
+def lunes_semana(wb):
+    """Lunes de la semana del microciclo, según sus sesiones y partidos (sin las Extra)."""
+    f = min(fecha_hoja(wb[n]) for n in wb.sheetnames if C.SHEET_KEY_RE.match(n) and fecha_hoja(wb[n]))
+    return f - dt.timedelta(days=f.weekday())
+
+
 def recalcular(wb):
     ws = wb["Acumulado"]
     filas, fila_media = filas_jugadores(ws)
     ses = [(k, s, sesion.hecha(s), filas_jugadores(s)[0]) for k, s, _ in sesion.hojas_sesion(wb)]
-    extras = [(e, filas_jugadores(e)[0]) for e in _extras(wb)]
+    # las Extra de una semana de parón anterior se guardan aquí pero no son de esta semana
+    lunes = lunes_semana(wb)
+    extras = [(e, filas_jugadores(e)[0]) for e in _extras(wb) if fecha_hoja(e) >= lunes]
 
     resumen, parciales = {}, []
     for dorsal, fila in filas.items():

@@ -27,6 +27,7 @@
   python3 gps.py objetivos S57                        PDF con los objetivos de la sesión (para el campo)
   python3 gps.py objetivos S57 --compensar S56        ídem + lo que faltó en S56 (extra por jugador)
         --bloque 2=hsr:150,sprint:4 [--nota-bloque T]   + extra a mano (p. ej. ACWR < 0,8)
+  python3 gps.py salida 2 --desde AAAA-MM-DD         un jugador deja el equipo (su histórico se conserva)
   python3 gps.py publicar [--sin-avisar] [-m msg]     import_data + git push (+ aviso)
   python3 gps.py comparativa [--hasta 9]              25-26 vs 26-27 en las mismas jornadas (OCR de lo
                                                       que falte de 25-26) → HTML + PDF en GPS/Informes
@@ -123,6 +124,10 @@ def main():
     a.add_argument("--tipo")
     a.add_argument("--baja")
     a.add_argument("--alta")
+    a = sub.add_parser("salida", help="un jugador deja el equipo")
+    a.add_argument("dorsal", type=int)
+    a.add_argument("--desde", required=True, help="fecha AAAA-MM-DD")
+    a.add_argument("--nota", default="Deja el equipo")
     a = sub.add_parser("estado")
     a.add_argument("cambios", nargs="*")
     a.add_argument("--desde", help="fecha AAAA-MM-DD del cambio (por defecto hoy)")
@@ -202,6 +207,10 @@ def main():
         if not args.sin_objetivos:
             print("  Titulares MD+1:", sorted(d for d, r in roles.items() if r == "T"))
         disponibilidad.generar()
+
+    elif args.cmd == "salida":
+        ns = microciclo.salida(args.dorsal, dt.date.fromisoformat(args.desde), args.nota)
+        print(f"  {args.dorsal} fuera de la plantilla desde {args.desde} · microciclos cambiados: {ns or 'ninguno'}")
 
     elif args.cmd == "estado":
         data = E.cargar()

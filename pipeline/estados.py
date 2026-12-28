@@ -7,6 +7,8 @@ Vive en GPS/estados_jugadores.json (fuera del repo: es dato médico del club).
 "descanso" y "nc" (convocado, no jugó) son de un solo día: no cambian el vigente.
   fuera_media: [{"dorsal", "desde", "hasta", "nota"}] jugadores con objetivo individual que NO
   cuentan para la MEDIA EQUIPO de las sesiones de esos días (p. ej. gestión de cargas tras un alta).
+  salidas: {"2": {"desde": "2026-12-28", "nota": "..."}} jugadores que han dejado el equipo: fuera de
+  la plantilla en los microciclos que empiezan desde esa fecha; su histórico no se toca.
   objetivos_manuales: {"S62": {"20": {"distancia": 5300, ...}}} objetivo fijado a mano para un
   jugador (p. ej. readaptación en su última semana): se escribe aunque esté en rehab y se valora.
 """
@@ -38,6 +40,13 @@ def fuera_media(fecha, data=None):
     iso = fecha.isoformat() if hasattr(fecha, "isoformat") else str(fecha)
     return {int(x["dorsal"]): x.get("nota", "") for x in data.get("fuera_media", [])
             if x["desde"] <= iso <= x["hasta"]}
+
+
+def salidas(fecha, data=None):
+    """Dorsales que ya no estaban en el equipo en esa fecha (date o ISO)."""
+    data = data if data is not None else cargar()
+    iso = fecha.isoformat() if hasattr(fecha, "isoformat") else str(fecha)
+    return {int(d) for d, x in data.get("salidas", {}).items() if x["desde"] <= iso}
 
 
 def objetivo_manual(key, dorsal, data=None):

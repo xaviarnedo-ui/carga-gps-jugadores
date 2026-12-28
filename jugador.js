@@ -710,6 +710,7 @@
       });
       // sesiones "extra" del jugador esa semana (fuera de planificación): sí suman al acumulado
       Object.keys(m.extras || {}).forEach(function (ek) {
+        if (m.extras[ek].previa) return;   // de una semana de parón anterior
         var ep = (m.extras[ek].players || []).find(function (x) { return x.dorsal === DORSAL; });
         if (ep && ep.playerLoad != null) { plTot += ep.playerLoad; plAny = true; }
       });
@@ -738,6 +739,7 @@
         if (sp && sp.velMax != null && !sp.proxyDe && (vmaxSes == null || sp.velMax > vmaxSes)) vmaxSes = sp.velMax;
       });
       Object.keys(m.extras || {}).forEach(function (ek) {
+        if (m.extras[ek].previa) return;   // de una semana de parón anterior
         var ep = (m.extras[ek].players || []).find(function (x) { return x.dorsal === DORSAL; });
         if (ep && ep.velMax != null && (vmaxSes == null || ep.velMax > vmaxSes)) vmaxSes = ep.velMax;
       });

@@ -12,7 +12,7 @@ import openpyxl
 
 from . import acumulado, carga_ac, estados as E, referencia, sesion
 from . import config as C
-from .xlsx import (filas_jugadores, fecha_hoja, microciclos_existentes, num, pinta,
+from .xlsx import (backup, filas_jugadores, fecha_hoja, microciclos_existentes, num, pinta,
                    ruta_microciclo, vaciar)
 
 DIAS_SEMANA = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
@@ -75,6 +75,45 @@ def _ajusta_carga_ac(wc, hdr, n_eventos):
         wc.merge_cells(start_row=fila, start_column=1, end_row=fila, end_column=wc.max_column)
 
 
+def quitar_jugadores(wb, dorsales):
+    """Borra de todas las hojas las filas de esos dorsales (jugadores que han dejado el equipo).
+    Las celdas combinadas están todas por encima de los jugadores: no hay que desplazarlas."""
+    quitados = set()
+    for ws in wb.worksheets:
+        for d in dorsales:
+            r = filas_jugadores(ws)[0].get(d)
+            if r is None:
+                continue
+            quitados.add(d)
+            ws.delete_rows(r)
+    return quitados
+
+
+def salida(dorsal, desde, nota=""):
+    """El jugador deja el equipo: fuera de los microciclos que empiezan esa semana o después.
+    -> [n] de los microciclos cambiados. Su histórico (microciclos anteriores y REF) no se toca."""
+    data = E.cargar()
+    lunes = desde - dt.timedelta(days=desde.weekday())
+    cambiados = {}
+    for n, ruta in microciclos_existentes().items():
+        wb = openpyxl.load_workbook(ruta)
+        if acumulado.lunes_semana(wb) < lunes:
+            continue
+        for ws in carga_ac.hojas_gps(wb):
+            if (fecha_hoja(ws) or desde) >= lunes and carga_ac.valor_en_hoja(ws, dorsal, "pl") is not None:
+                raise ValueError(f"El {dorsal} tiene datos en {ws.title} (Microciclo {n}): no se quita")
+        if quitar_jugadores(wb, {dorsal}):
+            cambiados[n] = (ruta, wb)
+    backup([C.ESTADOS_JSON] + [ruta for ruta, _ in cambiados.values()])
+    for n, (ruta, wb) in cambiados.items():
+        acumulado.recalcular(wb)
+        wb.save(ruta)
+    data.setdefault("salidas", {})[str(dorsal)] = {"desde": desde.isoformat(), "nota": nota}
+    data["vigente"].pop(str(dorsal), None)
+    E.guardar(data)
+    return sorted(cambiados)
+
+
 def _competicion(key):
     if re.match(r"^J\d+$", key):
         return f"Liga, Jornada {key[1:]}"
@@ -114,6 +153,8 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
 
     wb = openpyxl.load_workbook(existentes[n_prev])
     estados = estados if estados is not None else E.cargar()
+    fuera = E.salidas(lunes, estados)
+    quitar_jugadores(wb, fuera)
     if ref is None or coefs is None:
         wt = openpyxl.load_workbook(C.TIPO_XLSX)
         ref = ref or referencia.ref_partido(wt)
@@ -132,6 +173,7 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
             wb = openpyxl.load_workbook(existentes[k])
             if any(C.SHEET_KEY_RE.match(x) and C.is_match_key(x[:-4]) for x in wb.sheetnames):
                 break
+        quitar_jugadores(wb, fuera)
         ses = sesion.hojas_sesion(wb)
         if ses and set(filas_jugadores(ses[0][1])[0]) != plantel:
             raise ValueError(f"La plantilla del Microciclo {n_prev} no coincide con la del último con "

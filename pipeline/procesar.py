@@ -32,8 +32,11 @@ def localizar(key):
                      f"(¿falta abrir el microciclo?)")
 
 
-def localizar_por_fecha(fecha):
-    """Microciclo cuya semana (lunes-domingo) contiene la fecha."""
+def localizar_por_fecha(fecha, o_siguiente=False):
+    """Microciclo cuya semana (lunes-domingo) contiene la fecha.
+    o_siguiente: si es una semana de parón sin microciclo, el primero que empieza después (las
+    Extra de esos días van ahí: cuentan en el ACWR por su fecha, no en el Acumulado de la semana)."""
+    siguientes = []
     for n, ruta in microciclos_existentes().items():
         wb = openpyxl.load_workbook(ruta, read_only=True)
         fechas = []
@@ -47,6 +50,10 @@ def localizar_por_fecha(fecha):
         if fechas and (min(fechas) - dt.timedelta(days=min(fechas).weekday()) <= fecha
                        <= max(fechas) + dt.timedelta(days=6 - max(fechas).weekday())):
             return n, ruta
+        if fechas and min(fechas) > fecha:
+            siguientes.append((min(fechas), n, ruta))
+    if o_siguiente and siguientes:
+        return min(siguientes)[1:]
     raise ValueError(f"Ningún microciclo cubre el {fecha:%d/%m/%Y}")
 
 
@@ -207,7 +214,7 @@ def procesar(pdfs, override=None, fallos_gps=None, nota="", extra=False, dry_run
     con_codigo = principal is not None and not extra
     key = principal.codigo if con_codigo else f"Extra_{fecha:%d-%m}"
     key = clave_copa(key, fecha)
-    n, ruta = localizar(key) if con_codigo else localizar_por_fecha(fecha)
+    n, ruta = localizar(key) if con_codigo else localizar_por_fecha(fecha, o_siguiente=True)
     wb = openpyxl.load_workbook(ruta)
     wt = openpyxl.load_workbook(C.TIPO_XLSX)
     ref, coefs = referencia.ref_partido(wt), referencia.coeficientes(wt)
@@ -439,11 +446,14 @@ def _procesar_extra(wb, ruta, n, key, fecha, infs, alias, est, res, dry_run, not
     ws = wb.create_sheet(nombre, index=wb.sheetnames.index("Acumulado"))
     dia = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"][fecha.weekday()]
     quien = ", ".join(nombres[d] for d in sorted(datos))
+    previa = fecha < acumulado.lunes_semana(wb)
+    en_acum = (f"NO se suma al Acumulado (es de una semana de parón, anterior al Microciclo {n}). SÍ cuenta "
+               if previa else "SÍ se suma al Acumulado individual y ")
     ws.cell(1, 1, f"SESIÓN EXTRA · {dia} {fecha:%d/%m/%Y} — " +
             (infs[0].titulo if solo or ref_duracion else "fuera de la planificación semanal"))
     ws.cell(2, 1, f"Sesión adicional para {quien.rstrip('.')}. NO cuenta para la media del equipo, NO se compara "
-                  "contra objetivo y NO entra en Disponibilidad y Minutos. SÍ se suma al Acumulado "
-                  f"individual y al ACWR (PL, HSR y Sprint) de estos jugadores. {nota}".strip())
+                  "contra objetivo y NO entra en Disponibilidad y Minutos. " + en_acum +
+                  f"{'en el' if previa else 'al'} ACWR (PL, HSR y Sprint) de estos jugadores. {nota}".strip())
     for j, h in enumerate(["Dorsal", "Jugador", "Grupo", "Distancia (m)", "HMLD (m)", "HSR (m)",
                            "Sprint (#)", "ACC (#)", "DEC (#)", "Vel Máx\n(km/h)", "Player\nLoad",
                            "Duración"], start=1):

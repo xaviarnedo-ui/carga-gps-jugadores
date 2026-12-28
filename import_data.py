@@ -567,6 +567,14 @@ def load_microcycle(path):
             sesiones[key] = parse_session(wb[name])
             orden.append(("sesion", key, sesiones[key]["date"]))
     orden.sort(key=lambda t: (t[2] or "9999"))
+    # Extra de una semana de parón anterior (sin microciclo propio): cuenta en el ACWR por su
+    # fecha, pero no en el acumulado de esta semana (igual que pipeline/acumulado.py)
+    if orden and orden[0][2]:
+        f0 = dt.date.fromisoformat(orden[0][2])
+        lunes = (f0 - dt.timedelta(days=f0.weekday())).isoformat()
+        for ex in extras.values():
+            if ex.get("date") and ex["date"] < lunes:
+                ex["previa"] = True
 
     acu_name = "Acumulado" if "Acumulado" in wb.sheetnames else "CARGAS_OBJETIVO"
     acu = parse_acumulado(wb[acu_name])
@@ -687,6 +695,8 @@ def build_sessions_only(sesiones, ses_keys, acu, extras=None):
                     real += pr[k]["real"]
                     has = True
             for ex in extras.values():
+                if ex.get("previa"):
+                    continue
                 if desde is not None and (ex.get("date") or "") < desde:
                     continue
                 pr = _pr(ex)
@@ -918,6 +928,18 @@ def compute_primera_fecha(micro_data):
                     if dor not in first or d < first[dor]:
                         first[dor] = d
     return first
+
+
+def salidas():
+    """Dorsales que han dejado el equipo (`gps.py salida`): fuera de las listas de plantilla actual;
+    sus datos siguen en los microciclos en los que estuvo."""
+    ruta = os.path.join(GPS_DIR, "estados_jugadores.json")
+    if not os.path.exists(ruta):
+        return set()
+    with open(ruta, encoding="utf-8") as f:
+        sal = json.load(f).get("salidas", {})
+    hoy = dt.date.today().isoformat()
+    return {int(d) for d, x in sal.items() if x["desde"] <= hoy}
 
 
 def compute_dispo(micro_data, ref_players):
@@ -1189,6 +1211,9 @@ def main():
         r["velMax"] = max(vms) if vms else None
         r["partidos"] = partidos_ref.get(dor, partidos_jugados.get(dor, 0))
         ref_players.append(r)
+    todos = ref_players                      # con los que ya no están (nombres de las lesiones)
+    fuera = salidas()
+    ref_players = [r for r in ref_players if r["dorsal"] not in fuera]
     field = ref_players
     tavg = {}
     for k in METRICS + ["velMax"]:
@@ -1255,7 +1280,7 @@ def main():
         "coeficientes": {"nota": "Coeficiente de carga por Tipo de microciclo y día (hoja MICROCICLOS).",
                          "tipos": coef},
         "microciclos": micro_keys,
-        "lesiones": load_lesiones(ref_players),
+        "lesiones": load_lesiones(todos),
         "whoop": load_whoop(),
     }
     for n, m in micro_data.items():
