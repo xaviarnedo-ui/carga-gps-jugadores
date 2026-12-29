@@ -3,13 +3,15 @@
 Exposición = duración que registra Catapult por jugador. Fuente: data.js (hojas de microciclo).
   entrenamiento: sesiones del equipo + readaptación + Extra individuales
   partido: amistosos, Liga, Copa y los del juvenil (Extra marcadas como partido)
-Páginas 1 y 3 en horas; página 2 en minutos.
+Todo en minutos. Dos medidas distintas (corrección del preparador, 29/12/2026):
+  equipo  = lo que duró cada sesión o partido (no la suma de los jugadores)
+  jugador = lo que hizo cada uno
 """
 import base64
 import datetime as dt
 import json
 import os
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 from . import config as C
 from .comparativa import pdf
@@ -27,6 +29,13 @@ DUR_PDF = {
            **{d: "1:03:53" for d in (16, 20, 6, 21, 9, 19, 18, 2)}},
     "S5": {"resto": "1:18:54", 20: "0:43:18", 18: None},
     "S6a": {"resto": "0:22:37", 20: None, **{d: "0:22:45" for d in (16, 23, 19, 2)}},
+}
+
+# Amistosos con un equipo en cada parte: ningún jugador hizo el partido entero. Duración = primera +
+# segunda parte del PDF (sin los bloques Modified, Adaptado y Extra).
+DUR_AMISTOSO = {
+    "PT1": ("0:46:39", "0:48:16"), "PT2": ("0:45:19", "0:45:11"), "PT3": ("0:47:23", "0:44:00"),
+    "PT4": ("0:45:33", "0:44:53"), "PT5": ("0:46:42", "0:48:05"), "PT6": ("0:48:47", "0:45:43"),
 }
 
 
@@ -65,11 +74,39 @@ def registros(D):
     return sorted(out), nombres
 
 
+def equipo(D):
+    """{key: (fecha, "ent"|"par", minutos)}: duración de cada sesión y partido del equipo.
+    Sesión: la del grupo que más tiempo entrenó (la mayor que comparten al menos dos jugadores que
+    no estén en readaptación). Partido: la del jugador que más jugó, o las dos partes en DUR_AMISTOSO."""
+    out = {}
+    for mk in D["microciclos"]:
+        for key, s in D[mk]["sesiones"].items():
+            ms = [_minutos(key, p) for p in s["players"] if p.get("estado") != "rehab" and not p.get("readaptObj")]
+            c = Counter(m for m in ms if m)
+            if c:
+                out[key] = (s["date"], "ent", max([m for m, n in c.items() if n >= 2] or c))
+        for key, s in D[mk]["partidos"].items():
+            ms = [m for m in (_minutos(key, p) for p in s["players"]) if m]
+            if ms:
+                out[key] = (s["date"], "par", sum(map(dur_a_min, DUR_AMISTOSO[key])) if key in DUR_AMISTOSO else max(ms))
+    return out
+
+
 def calcular():
-    regs, nombres = registros(cargar())
+    D = cargar()
+    regs, nombres = registros(D)
     j = {d: defaultdict(float) for d in nombres}
     mes = defaultdict(lambda: [0, 0])
-    ses, par = set(), set()
+    eq = defaultdict(float)
+    for key, (f, t, m) in equipo(D).items():
+        mes[f[:7]][t == "par"] += m
+        eq[t] += m
+        eq["n_" + t] += 1
+        eq["tot"] += m
+        if t == "ent":
+            eq["ent_pre" if f < LIGA_DESDE else "ent_temp"] += m
+        else:
+            eq["amistoso" if key.startswith("PT") else "copa" if key.startswith("COPA") else "liga"] += m
     for f, key, tipo, d, m in regs:
         x = j[d]
         entreno = tipo in ("equipo", "rehab")
@@ -78,12 +115,9 @@ def calcular():
         x["n_ent" if entreno else "n_par"] += 1
         if entreno:
             x["ent_pre" if f < LIGA_DESDE else "ent_temp"] += m
-        mes[f[:7]][0 if entreno else 1] += m
-        if not key.startswith("Extra"):
-            (ses if entreno else par).add(key)
     for x in j.values():
         x["tot"] = x["ent"] + x["par"]
-    return dict(j=j, nombres=nombres, mes=dict(sorted(mes.items())), ses=ses, par=par,
+    return dict(j=j, nombres=nombres, mes=dict(sorted(mes.items())), eq=eq,
                 desde=regs[0][0], hasta=regs[-1][0])
 
 
@@ -91,22 +125,18 @@ def _n(v, dec=0):
     return f"{v:,.{dec}f}".replace(",", " ").replace(".", ",").replace(" ", ".")
 
 
-def _h(m):
-    return _n(m / 60, 1)
-
-
 def _f(iso):
     return f"{dt.date.fromisoformat(iso):%d/%m/%Y}"
 
 
 def _columnas(R, series):
-    """Columnas por mes en horas (suma de jugadores). series: [(índice en mes, clase)] de abajo arriba."""
+    """Columnas por mes en minutos del equipo. series: [(índice en mes, clase)] de abajo arriba."""
     alto = 27                                                   # mm de la columna más alta
-    tot = {k: sum(v[i] for i, _ in series) / 60 for k, v in R["mes"].items()}
+    tot = {k: sum(v[i] for i, _ in series) for k, v in R["mes"].items()}
     tope = max(tot.values())
     cols = ""
     for k, v in R["mes"].items():
-        segs = "".join(f'<i class="{c}" style="height:{v[i] / 60 / tope * alto:.2f}mm"></i>'
+        segs = "".join(f'<i class="{c}" style="height:{v[i] / tope * alto:.2f}mm"></i>'
                        for i, c in reversed(series) if v[i])
         cols += (f'<div class="col"><div class="pl"><b>{_n(tot[k])}</b>{segs}</div>'
                  f'<span>{MESES[int(k[5:])]}</span></div>')
@@ -145,60 +175,58 @@ def _pagina(n, R, titulo, lead, kpis, tit_graf, graf, tabla, nota, leyenda=""):
 
 
 def pagina(R):
-    J = list(R["j"].values())
+    J, Q = list(R["j"].values()), R["eq"]
     N = len(J)
 
-    def S(k):
-        return sum(x[k] for x in J)
-
-    def H(v):
-        return _h(v) if v else "–"
+    def med(k):
+        return sum(x[k] for x in J) / N
 
     def M(v):
         return _n(v) if v else "–"
 
-    pct = f"{S('par') / S('tot') * 100:.0f}"
+    def pct(x):
+        return f"{x['par'] / x['tot'] * 100:.0f} %"
+
+    def fila(x, ks):
+        return [M(x[k]) for k in ks[:-1]] + [f"<b>{M(x[ks[-1]])}</b>"]
+
     t1, t2, t3 = (max(x[k] for x in J) for k in ("ent", "par", "tot"))
-    k1, k2, k3 = ["ent_pre", "ent_temp", "rehab", "ent"], ["amistoso", "liga", "copa", "juvenil", "par"], ["ent", "par", "tot"]
+    k1 = ["n_ent", "ent_pre", "ent_temp", "rehab", "ent"]
+    k2 = ["n_par", "amistoso", "liga", "copa", "juvenil", "par"]
+    k3 = ["ent", "par", "tot"]
+    media = {k: med(k) for k in set(k1 + k2 + k3)}
 
     p1 = _pagina(
-        1, R, "Exposición de entrenamiento", "Tiempo de entrenamiento del equipo y de cada jugador, en horas.",
-        [("Total del equipo", _h(S("ent")), " h"), ("Media por jugador", _h(S("ent") / N), " h"),
-         ("Sesiones del equipo", len(R["ses"]), ""), ("Media por sesión y jugador", _n(S("ent") / S("n_ent")), " min")],
-        "Horas de entrenamiento por mes, suma del equipo", _columnas(R, [(0, "e")]),
-        _tabla(R, "ent", ["Sesiones", "Pretemporada", "Temporada", "Readaptación*", "Total h"],
-               lambda x: [_n(x["n_ent"])] + [H(x[k]) for k in k1[:-1]] + [f"<b>{_h(x['ent'])}</b>"],
-               lambda x: _barra([(x["ent"], "e")], t1),
-               [("Equipo", [_n(S("n_ent"))] + [_h(S(k)) for k in k1]),
-                ("Media", [_n(S("n_ent") / N)] + [_h(S(k) / N) for k in k1])]),
-        "Total del equipo = suma de las horas de todos los jugadores. Pretemporada, hasta el 30/08. "
-        "* Trabajo de readaptación o individual; ya está incluido en el total y en el número de sesiones. De Fontanet no constan los "
-        "entrenamientos con el juvenil.")
+        1, R, "Minutos de entrenamiento", "Lo que ha entrenado el equipo y lo que ha entrenado cada jugador.",
+        [("Ha entrenado el equipo", _n(Q["ent"]), " min"), ("Media por jugador", _n(media["ent"]), " min"),
+         ("Sesiones del equipo", _n(Q["n_ent"]), ""), ("Duración media de la sesión", _n(Q["ent"] / Q["n_ent"]), " min")],
+        "Minutos entrenados por el equipo cada mes", _columnas(R, [(0, "e")]),
+        _tabla(R, "ent", ["Sesiones", "Pretemporada", "Temporada", "Readaptación*", "Total min"],
+               lambda x: fila(x, k1), lambda x: _barra([(x["ent"], "e")], t1),
+               [("Equipo", fila(Q, k1)), ("Media por jugador", fila(media, k1))]),
+        "Equipo = suma de lo que duró cada sesión; si hubo grupos, la del que más tiempo entrenó. Pretemporada, hasta el "
+        "30/08. * Trabajo de readaptación o individual, ya incluido en el total y en las sesiones del jugador. De Fontanet "
+        "no constan los entrenamientos con el juvenil.")
     p2 = _pagina(
-        2, R, "Exposición de partido", "Tiempo de partido del equipo y de cada jugador, en minutos.",
-        [("Total del equipo", _h(S("par")), " h"), ("Media por jugador", _n(S("par") / N), " min"),
-         ("Partidos del equipo", len(R["par"]), ""), ("Media por partido jugado", _n(S("par") / S("n_par")), " min")],
-        "Horas de partido por mes, suma del equipo", _columnas(R, [(1, "p")]),
+        2, R, "Minutos de partido", "Lo que ha jugado el equipo y lo que ha jugado cada jugador.",
+        [("Ha jugado el equipo", _n(Q["par"]), " min"), ("Media por jugador", _n(media["par"]), " min"),
+         ("Partidos del equipo", _n(Q["n_par"]), ""), ("Duración media del partido", _n(Q["par"] / Q["n_par"]), " min")],
+        "Minutos jugados por el equipo cada mes", _columnas(R, [(1, "p")]),
         _tabla(R, "par", ["Partidos", "Amistosos", "Liga", "Copa", "Juvenil", "Total min"],
-               lambda x: [_n(x["n_par"])] + [M(x[k]) for k in k2[:-1]] + [f"<b>{_n(x['par'])}</b>"],
-               lambda x: _barra([(x["par"], "p")], t2),
-               [("Equipo", [_n(S("n_par"))] + [_n(S(k)) for k in k2]),
-                ("Media", [_n(S("n_par") / N)] + [_n(S(k) / N) for k in k2])]),
-        "Minutos con el descuento incluido. En la J1 (GPS extraviado) se usan los minutos jugados. Los partidos con el "
-        "juvenil son de Fontanet y no cuentan en «Partidos del equipo»; el del 19/12 no llevó GPS y está estimado en 95 min.")
+               lambda x: fila(x, k2), lambda x: _barra([(x["par"], "p")], t2),
+               [("Equipo", fila(Q, k2)), ("Media por jugador", fila(media, k2))]),
+        "Equipo = suma de lo que duró cada partido, con el descuento. En la J1 (GPS extraviado) se usan los minutos "
+        "jugados. Los partidos con el juvenil son solo de Fontanet; el del 19/12 no llevó GPS y está estimado en 95 min.")
     p3 = _pagina(
-        3, R, "Exposición total", "Entrenamiento más partido del equipo y de cada jugador, en horas.",
-        [("Total del equipo", _h(S("tot")), " h"), ("Media por jugador", _h(S("tot") / N), " h"),
-         ("Partido sobre el total", pct, " %"),
-         ("Entreno por hora de partido", _n(S("ent") / S("par"), 1), " h")],
-        "Horas totales por mes, suma del equipo", _columnas(R, [(0, "e"), (1, "p")]),
-        _tabla(R, "tot", ["Entrenamiento", "Partido", "Total h", "% partido"],
-               lambda x: [_h(x["ent"]), _h(x["par"]), f"<b>{_h(x['tot'])}</b>", f"{x['par'] / x['tot'] * 100:.0f} %"],
-               lambda x: _barra([(x["ent"], "e"), (x["par"], "p")], t3),
-               [("Equipo", [_h(S(k)) for k in k3] + [pct + " %"]),
-                ("Media", [_h(S(k) / N) for k in k3] + [pct + " %"])]),
+        3, R, "Minutos totales", "Entrenamiento más partido, del equipo y de cada jugador.",
+        [("Total del equipo", _n(Q["tot"]), " min"), ("Media por jugador", _n(media["tot"]), " min"),
+         ("Entrenamiento del equipo", _n(Q["ent"]), " min"), ("Partido del equipo", _n(Q["par"]), " min")],
+        "Minutos totales del equipo cada mes", _columnas(R, [(0, "e"), (1, "p")]),
+        _tabla(R, "tot", ["Entrenamiento", "Partido", "Total min", "% partido"],
+               lambda x: fila(x, k3) + [pct(x)], lambda x: _barra([(x["ent"], "e"), (x["par"], "p")], t3),
+               [("Equipo", fila(Q, k3) + [pct(Q)]), ("Media por jugador", fila(media, k3) + [pct(media)])]),
         "Jugadores de campo con GPS, sin porteros. Montcheu dejó el equipo el 28/12. "
-        "Las sumas pueden variar 0,1 h por el redondeo.",
+        "Las sumas pueden variar 1 min por el redondeo.",
         '<div class="ley"><span><i class="e"></i>Entrenamiento</span><span><i class="p"></i>Partido</span></div>')
     return (f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Exposición</title>'
             f"<style>{CSS}</style></head><body>{p1}{p2}{p3}</body></html>")

@@ -87,9 +87,10 @@ repetirla a lo largo de la temporada (p. ej. cada pocas jornadas o cuando lo pid
 
 ## Informe de exposición (29/12/2026)
 
-`python3 gps.py exposicion` → `GPS/Informes/Exposición entrenamiento y partido DD-MM-AAAA.pdf` (3 páginas A4: entrenamiento
-en horas, partido en minutos, suma), del equipo y por jugador, desde la S1 hasta el último dato. Sale de `data.js`; las
-duraciones de S1-S6a, que no están en el Excel, van en `pipeline/exposicion.py` (leídas de sus PDF).
+`python3 gps.py exposicion` → `GPS/Informes/Exposición entrenamiento y partido DD-MM-AAAA.pdf` (3 páginas A4: entrenamiento,
+partido y suma), TODO EN MINUTOS, desde la S1 hasta el último dato. «Equipo» = lo que duró cada sesión/partido, NO la suma de los
+jugadores (corrección del preparador). Sale de `data.js`; las duraciones de S1-S6a y de los amistosos PT1-PT6, que no están en
+el Excel, van en `pipeline/exposicion.py` (leídas de sus PDF).
 
 ## Reglas de negocio (resumen de la especificación del preparador, 23/09/2026)
 
