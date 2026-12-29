@@ -85,6 +85,12 @@ repetirla a lo largo de la temporada (p. ej. cada pocas jornadas o cuando lo pid
 - Reglas: ver la cabecera de `pipeline/comparativa.py` (filtro de sesión completa 60 % de la mediana,
   partido 75 % del máximo, MD+1 solo suplentes, ACC+DEC sumados, tipo de día por etiqueta o calendario).
 
+## Informe de exposición (29/12/2026)
+
+`python3 gps.py exposicion` → `GPS/Informes/Exposición entrenamiento y partido DD-MM-AAAA.pdf` (3 páginas A4: entrenamiento
+en horas, partido en minutos, suma), del equipo y por jugador, desde la S1 hasta el último dato. Sale de `data.js`; las
+duraciones de S1-S6a, que no están en el Excel, van en `pipeline/exposicion.py` (leídas de sus PDF).
+
 ## Reglas de negocio (resumen de la especificación del preparador, 23/09/2026)
 
 - Objetivo del día = `round(REF_PARTIDO × coeficiente, 1)` (hoja MICROCICLOS). MD+1: titular

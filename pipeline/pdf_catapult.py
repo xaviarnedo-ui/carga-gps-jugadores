@@ -74,15 +74,15 @@ def dur_a_min(texto):
         return round(texto.total_seconds() / 60, 1)
     partes = str(texto).strip().split(":")
     try:
+        if len(partes) == 1:        # "78.9": ya son minutos, con su decimal
+            return round(float(partes[0]), 1)
         nums = [int(float(x)) for x in partes]
     except ValueError:
         return None
     if len(nums) == 3:
         h, m, s = nums
-    elif len(nums) == 2:        # "MM:SS" en algunas hojas antiguas
+    else:                       # "MM:SS" en algunas hojas antiguas
         h, (m, s) = 0, nums
-    else:
-        return round(float(nums[0]), 1)
     return round(h * 60 + m + s / 60, 1)
 
 

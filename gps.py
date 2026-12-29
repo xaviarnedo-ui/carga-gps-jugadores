@@ -147,6 +147,7 @@ def main():
                    help="titulares (≥60' en el último partido) y suplentes por separado (en MD+1 siempre)")
     a.add_argument("--nota-jugador", action="append",
                    help="nota en la columna Notas de un jugador (repetible): 26=\"Tope 3-4 sprints\"")
+    sub.add_parser("exposicion", help="PDF de 3 páginas: horas de entrenamiento, de partido y suma")
     a = sub.add_parser("comparativa")
     a.add_argument("--hasta", type=int, help="última jornada (por defecto, la última jugada)")
     a = sub.add_parser("publicar")
@@ -270,6 +271,10 @@ def main():
 
     elif args.cmd == "disponibilidad":
         print(disponibilidad.generar())
+
+    elif args.cmd == "exposicion":
+        from pipeline import exposicion
+        print(exposicion.generar()[1])
 
     elif args.cmd == "comparativa":
         from pipeline import comparativa
