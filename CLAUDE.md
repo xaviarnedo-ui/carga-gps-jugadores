@@ -92,6 +92,11 @@ partido y suma), TODO EN MINUTOS, desde la S1 hasta el último dato. «Equipo» 
 jugadores (corrección del preparador). Sale de `data.js`; las duraciones de S1-S6a y de los amistosos PT1-PT6, que no están en
 el Excel, van en `pipeline/exposicion.py` (leídas de sus PDF).
 
+## Informe de lesiones con pérdida de partido (02/01/2027)
+
+`python3 gps.py informe-lesiones` → `GPS/Informes/Lesiones con pérdida de partido DD-MM-AAAA.pdf` (1 página). Grupos decididos por el
+preparador: musculares, por contusión (fracturas, edema óseo) y articulares (esguinces); la de Bonet (20/09) cuenta como muscular.
+
 ## Reglas de negocio (resumen de la especificación del preparador, 23/09/2026)
 
 - Objetivo del día = `round(REF_PARTIDO × coeficiente, 1)` (hoja MICROCICLOS). MD+1: titular
