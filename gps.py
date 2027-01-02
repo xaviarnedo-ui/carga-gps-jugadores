@@ -153,6 +153,7 @@ def main():
     a.add_argument("--nota-jugador", action="append",
                    help="nota en la columna Notas de un jugador (repetible): 26=\"Tope 3-4 sprints\"")
     sub.add_parser("informe-lesiones", help="PDF de 1 página: lesiones que han costado partidos, por grupo")
+    sub.add_parser("lesiones-estudios", help="PDF de 2 páginas: lesiones del equipo frente a la literatura")
     sub.add_parser("exposicion", help="PDF de 3 páginas: horas de entrenamiento, de partido y suma")
     a = sub.add_parser("comparativa")
     a.add_argument("--hasta", type=int, help="última jornada (por defecto, la última jugada)")
@@ -287,6 +288,10 @@ def main():
     elif args.cmd == "informe-lesiones":
         from pipeline import informe_lesiones
         print(informe_lesiones.generar()[1])
+
+    elif args.cmd == "lesiones-estudios":
+        from pipeline import lesiones_estudios
+        print(lesiones_estudios.generar()[1])
 
     elif args.cmd == "exposicion":
         from pipeline import exposicion

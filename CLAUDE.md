@@ -97,6 +97,12 @@ el Excel, van en `pipeline/exposicion.py` (leídas de sus PDF).
 `python3 gps.py informe-lesiones` → `GPS/Informes/Lesiones con pérdida de partido DD-MM-AAAA.pdf` (1 página). Grupos decididos por el
 preparador: musculares, por contusión (fracturas, edema óseo) y articulares (esguinces); la de Bonet (20/09) cuenta como muscular.
 
+## Lesiones frente a los estudios (02/01/2027)
+
+`python3 gps.py lesiones-estudios` → `GPS/Informes/Lesiones frente a los estudios DD-MM-AAAA.pdf` (2 páginas): incidencia, días de baja por
+1.000 h, % de baja por partido e isquiotibiales frente a UEFA, Inglaterra (2ª-3ª) y Segunda B. Referencias y criterios en
+`pipeline/lesiones_estudios.py`. Los números se recalculan solos; los textos de lectura son de enero de 2027: revisarlos al repetirlo.
+
 ## Reglas de negocio (resumen de la especificación del preparador, 23/09/2026)
 
 - Objetivo del día = `round(REF_PARTIDO × coeficiente, 1)` (hoja MICROCICLOS). MD+1: titular
