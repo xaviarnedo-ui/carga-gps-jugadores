@@ -20,6 +20,7 @@
   python3 gps.py abrir --tipo B --partido J5 --rival "Rival" --lunes 2026-09-28
   python3 gps.py abrir --tipo A --partido J9 --rival "Penya" --lunes 2026-10-26 \\
       --dias MD+1,MD-2,MD-1,COPA1,MD-2,MD-1,J9 --rival-de COPA1=Eldense   (semana con Copa)
+  python3 gps.py entreno 24 S112 --fecha 2027-01-02  añade un entreno a una semana sin objetivos ya abierta
   python3 gps.py tipo 12 A                            cambia el Tipo de un microciclo y recalcula objetivos
   python3 gps.py estado [4=lesion ...] [--desde F --nota T]  ver / fijar estado vigente (+ ajusta objetivos pendientes)
   python3 gps.py lesiones [--abrir D --tipo T --baja F | --cerrar D --alta F]   registro de lesiones
@@ -115,6 +116,10 @@ def main():
     a.add_argument("--dias", help="semana distinta, lunes a domingo separados por comas: día (MD+1...), "
                                   "'-' descanso o clave de partido. P. ej. MD+1,MD-2,MD-1,COPA1,MD-2,MD-1,J9")
     a.add_argument("--rival-de", action="append", help="rival de otro partido de la semana: COPA1=Eldense")
+    a = sub.add_parser("entreno", help="añade un entreno a una semana sin objetivos ya abierta")
+    a.add_argument("n", type=int, help="microciclo")
+    a.add_argument("clave", help="S112")
+    a.add_argument("--fecha", required=True)
     a = sub.add_parser("tipo")
     a.add_argument("n", type=int)
     a.add_argument("tipo")
@@ -208,6 +213,12 @@ def main():
             print(f"  {pk} {pf:%a %d/%m}")
         if not args.sin_objetivos:
             print("  Titulares MD+1:", sorted(d for d, r in roles.items() if r == "T"))
+        disponibilidad.generar()
+
+    elif args.cmd == "entreno":
+        microciclo.backup([microciclo.ruta_microciclo(args.n)])
+        r = microciclo.anadir_entreno(args.n, args.clave.upper(), dt.date.fromisoformat(args.fecha))
+        print(f"  {args.clave.upper()} añadida a {r}")
         disponibilidad.generar()
 
     elif args.cmd == "salida":

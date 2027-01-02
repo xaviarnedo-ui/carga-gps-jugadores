@@ -324,6 +324,43 @@ def abrir(tipo, partido_key, rival, lunes, estados=None, ref=None, coefs=None,
     return destino, claves, [(k, f) for k, f, _ in info_p], roles
 
 
+def anadir_entreno(n, key, fecha, destino=None):
+    """Añade un entreno a una semana SIN OBJETIVOS ya abierta (se decide sobre la marcha, p. ej. la
+    S112 del 02/01/2027): hoja nueva, su columna en CARGA_AC y la línea de SESIONES del Acumulado."""
+    ruta = ruta_microciclo(n)
+    wb = openpyxl.load_workbook(ruta)
+    ses = sesion.hojas_sesion(wb)
+    if not ses or not all(sesion.sin_objetivos(w) for _, w, _ in ses):
+        raise ValueError(f"El Microciclo {n} tiene objetivos: el día se fija al abrirlo (o va con --extra)")
+    if f"{key}_GPS" in wb.sheetnames:
+        raise ValueError(f"El Microciclo {n} ya tiene la hoja {key}_GPS")
+    ult_k, ult_ws, ult_f = ses[-1]
+    lunes = ult_f - dt.timedelta(days=ult_f.weekday())
+    if not ult_f < fecha <= lunes + dt.timedelta(days=6):
+        raise ValueError(f"{fecha:%d/%m/%Y} no es posterior a la {ult_k} dentro de la semana del {lunes:%d/%m/%Y}")
+    ws = wb.copy_worksheet(ult_ws)
+    ws.title = f"{key}_GPS"
+    ws.cell(1, 1).value = f"SESIÓN {key} ({DIAS_SEMANA[fecha.weekday()]} {fecha:%d/%m/%Y}) — OBJETIVO vs REAL"
+    filas, media = filas_jugadores(ws)
+    cols = [c + k for c in C.SES_OBJ_COL.values() for k in (1, 2)] + [C.SES_VMAX, C.SES_PL, C.SES_DUR, C.SES_DSPRINT]
+    _limpia_filas(ws, cols, min(filas.values()), media)
+    for rr in range(media + 2, media + 6):
+        vaciar(ws.cell(rr, 1))
+    wb.move_sheet(ws, wb.sheetnames.index(ult_ws.title) + 1 - wb.sheetnames.index(ws.title))
+
+    wa = wb["Acumulado"]
+    wa.cell(3, 1).value = str(wa.cell(3, 1).value).replace(f"Descanso ({DIAS_SEMANA[fecha.weekday()]})", key)
+
+    wc = wb["CARGA_AC"]
+    hdr = [r for r in range(1, 10) if wc.cell(r, 1).value == "Dorsal"][0]
+    _ajusta_carga_ac(wc, hdr, len(ses) + 1)
+    for b in carga_ac._bloques(wc, hdr):
+        pref = {"pl": "PL", "hsr": "HSR", "sprint": "Sprint"}[b["metrica"]]
+        wc.cell(hdr, b["dias"][-1][0]).value = f"{pref} {key}\n{fecha:%d/%m}"
+    wb.save(destino or ruta)
+    return destino or ruta
+
+
 def cambiar_tipo(n, tipo, estados=None):
     """Cambia el Tipo (A/B/C) de un microciclo ya abierto: recalcula los Objetivos de todas sus
     sesiones (solo a quien ya tenía objetivo ese día) y, en las ya cargadas, Dif/semáforo/media.
